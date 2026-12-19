@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T15:54:07+00:00",
+ "actualizado": "2026-12-19T20:15:33+00:00",
  "areas": {
   "agricultura": "Agricultura y agroecología",
   "ganaderia": "Ganadería y sanidad animal",
@@ -12,6 +12,50 @@
   "centro": "El centro y la FP"
  },
  "noticias": [
+  {
+   "id": "8e5b480455873fba",
+   "titulo": "La Policía Local atiende una docena de incidencias por el temporal",
+   "resumen": "",
+   "fecha": "2026-12-19T18:11:21+00:00",
+   "area": "jardineria",
+   "ambito": "cantabria",
+   "fuente": "Europa Press",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQalpabDZQYWtwa21uZmxOVUZvV2JtQVk4V1pGek5Pa2NqNHd2MWdKRjhJalBFZWtlLWZMMU5ZYnhnTFgzNGZlUWR5bXgzZzdkS203TDVWem0wUzVTWm5VUld3VUtYMXo0WGxXUi0zZklYeXZaSHpHamRUY0UtYUtCMUh5QWMwcGhvRTJHTEVLZTItNHJURVVqZDJqci1xdnY1YXlveEk5X2V2eXZOY2JhenVQOA?oc=5",
+   "imagen": null
+  },
+  {
+   "id": "34a0042b76b6fdb5",
+   "titulo": "La XIV Copa de Navidad de Córdoba Ecuestre reúne público en jornada de Doma Vaquera",
+   "resumen": "",
+   "fecha": "2026-12-19T17:49:19+00:00",
+   "area": "ecuestre",
+   "ambito": "nacional",
+   "fuente": "Diario en Positivo",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPZE90b2R3THM1U2dhQ3JLa1FhSUlMOWhDR2NnaDZxOS1GclJyZ3hvZ1pfZVVIaWNwNkdsU08yODl6MGo2R0dTRXpDbXY0dERLZmRVQm5WZ2J2LW1IM3BsTVZNWnktTG5MTU5SekZ0d0xwck9XdHJhWEZ1Q2E0aVJzYUhsV0Z3bkZHV2tKMkpFeWk0bWxoOWZ3OG9lenlzWEVBTmxFNE9BVVlTc0FObnNQalR3Wm1scXF0bEp4Wk9SS0I1amEybFVnVHo4VkQ4SGNvRFllS3pkR25OMkU2UEdoSmkyMnBfOThuaDc0Rm5LVnNaVzBS0gH6AUFVX3lxTFB0NTN0Q3ZNVThhZTNuSTJ1MDlzX05UbDZNbFMtYlZTMy16WVF1Y2dITVpJdms4WDFEVmtVQ0JwRGdabFNHSXB6d0UyZy1hNW9kQjhVaWlmaTdvcl9XOUdFTDd4aVd0TGFWX0l1eFdON2JkeHhrSnRYaGdNdVpQcjFQWk9sc3c2dUpxYVp2b3FENE9OSEdUbjBoOHE4azBsaG83Mm1XMUJKeXhCalNkMS1lUUkyczlFcTM5UEFPbVVtaU5SUVhRVUQ3YnRtdFVjSUI2SHlreWV3d0tEX2FxQlJFWERkM0FhbU1nMUpYX0NRR2NBUURhZkxJSFE?oc=5",
+   "imagen": null
+  },
+  {
+   "id": "c6ee8fc961402950",
+   "titulo": "Reportaje | Estudiantes de la Facultad de Ciencias UCSC fortalecen su formación científica mediante pasantía de investigación en España",
+   "resumen": "",
+   "fecha": "2026-12-19T17:35:58+00:00",
+   "area": "quimica",
+   "ambito": "nacional",
+   "fuente": "Portal Educa",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVjJXUnRUOWRvZGRpc0NJR2x2ZjV1ajY1VjVqWlRfay1xWTJtMmdsaGtSYnNPSUFzVFlxVEFSbGRRV2NNSmlUVG1mYXJyLWxYQTJYSVFobkE5SmFaMFU1R203SFk5SjZTYnRXYnBHZzBEcExYM052Ui12LUkxSDVnLW9ockt6bjNXTkRtUFZaMkFnSV9yQ3A1eHNYVkFBWkM1UVZ5TXU5R2FoTVhWczZ4cWRENEhaaWQ2VWJkWUVoc0lnank1ZG5ESlhFU3g2WlFCSFVULUQtaENocGtRa1dPY0FMUkRFdUpma0tpSE13?oc=5",
+   "imagen": null
+  },
+  {
+   "id": "39b2008e2b09baae",
+   "titulo": "Castilla y León lidera los grandes incendios en un año que deja 302.000 hectáreas calcinadas",
+   "resumen": "",
+   "fecha": "2026-12-19T16:10:30+00:00",
+   "area": "forestal",
+   "ambito": "nacional",
+   "fuente": "Tribuna de Salamanca.",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLUxUS3VDZ1BubzBQMlhXbmZueFV4SGdfMjN0TloxMUhfWjBVNmxlME84Y0RkejZEaUJtbFdtcWVfN1VZYnJDTEhlWFJvQy0xUVJvVy1VSkRrZnByQV82aXM5UWVpOXk5ZGZQMW5IZ3phSGZYT0w1aFFiaVlKZG42UUpUc2hPSXpKVDN1Z2lsOElBa2xrUHMyZnVvb2RvMzFzaGg4V1I2Z1o0cDdzQ0tSczFtUEh1SGVkT3RvVmNNTG92QU55SGlhUi1jS0ozUjZhSHBIdzYxcEU?oc=5",
+   "imagen": null
+  },
   {
    "id": "c1051297cdd0248f",
    "titulo": "Bruselas desvela su reforma PAC: menos cargas y ayudas reorientadas para los agricultores españoles",
@@ -76,17 +120,6 @@
    "ambito": "nacional",
    "fuente": "Infobae",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd2xrUUU1Qkdvc19PVTB2ajJab1M1RXhTMF9IODBtSnZ5ODJoMTZ6d2VoVy0yQndsOFZUbkMwVWhaZFVfQ05tb2pFSDFsVFB2TG1aMDlNRWsyY2lRVFowVGg5Yk12VGRDblpac0RkZjAzOUFrRHlPeE5iM3BiTXhVU2JMMlRoMTNWdkFQdG1QUnQzYUwxZGEtWVIzcEpwbE9IdF9IX09lNnBTQ3pQXzZWY3JhekhSckxNeXREM2tOc2pfVmFka0F2LVV3REs5Nnk2UzRQUXF4bk9Pd9IB9AFBVV95cUxQRzhIR1I1bERrc2xWNjl2N0FNcVZpQWJwV1NoNEJBS3ZJQ1ZTOFJkZUlTWVBQYWlaNk53NFZDQnY0VWZhdDI0ckR6cGxlM0N5SnZ4SW5hcVRBUjVhX2NubEVpcmI2ZlNNVUprRGV2bF9GeWt2OG1BQ3JFem55cGtTczJNSy1VRnFTMEFPMGhDbG1adkFpY3NLQmoyYVM1NkNPYzNYSW5ueEtlVUJwVWdncXU4ZndqTzdDRzhaNE9NWnZXekNJS2xrc2dpMXU4R3Z3WGQ2YXYtc1JaemMxc0ZaWVptZjFYVVFGV0puMzhJQzh3ZU9R?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "39b2008e2b09baae",
-   "titulo": "Castilla y León lidera los grandes incendios en un año que deja 302.000 hectáreas calcinadas",
-   "resumen": "",
-   "fecha": "2026-12-19T11:51:20+00:00",
-   "area": "forestal",
-   "ambito": "nacional",
-   "fuente": "Tribuna de Salamanca.",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLUxUS3VDZ1BubzBQMlhXbmZueFV4SGdfMjN0TloxMUhfWjBVNmxlME84Y0RkejZEaUJtbFdtcWVfN1VZYnJDTEhlWFJvQy0xUVJvVy1VSkRrZnByQV82aXM5UWVpOXk5ZGZQMW5IZ3phSGZYT0w1aFFiaVlKZG42UUpUc2hPSXpKVDN1Z2lsOElBa2xrUHMyZnVvb2RvMzFzaGg4V1I2Z1o0cDdzQ0tSczFtUEh1SGVkT3RvVmNNTG92QU55SGlhUi1jS0ozUjZhSHBIdzYxcEU?oc=5",
    "imagen": null
   },
   {
@@ -244,6 +277,28 @@
    "imagen": null
   },
   {
+   "id": "cc03729db009588d",
+   "titulo": "El tiempo en Bádames hoy, sábado 19 de diciembre",
+   "resumen": "",
+   "fecha": "2026-12-19T03:00:30+00:00",
+   "area": "quimica",
+   "ambito": "cantabria",
+   "fuente": "La Vanguardia",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yYmRTdW03Zi1sRVhxc0xMUW5CRnRCSWdTcVpxMHFlblhrTm5oV0QtRVVMQkVlREMwNjZleVl5UUctb2E2dVBuWnRveHpCN2JfVnpvLXQzUmU?oc=5",
+   "imagen": null
+  },
+  {
+   "id": "1ffa31c0127e0a7f",
+   "titulo": "El tiempo en Ucieda de Arriba hoy, sábado 19 de diciembre",
+   "resumen": "",
+   "fecha": "2026-12-19T02:32:32+00:00",
+   "area": "quimica",
+   "ambito": "cantabria",
+   "fuente": "La Vanguardia",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EcjJ5UlpJMUNua0ROQjdSdndsZkltcHBVb01FbGpnYXJFOUxqM0pjclI4OUVxN2owb19pUmNrYTlZOFBmTjRtX3FNVkVLZWFKM003VW50N2EwRXR5Y3lsaXVsWk4?oc=5",
+   "imagen": null
+  },
+  {
    "id": "c2d3e361ff6ec02f",
    "titulo": "De los oficios tradicionales a los drones: El Puesto cerró el año y proyecta nuevos cursos para 2027 en Plottier",
    "resumen": "",
@@ -274,6 +329,17 @@
    "ambito": "nacional",
    "fuente": "La pauta",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNM1dtaGpMVlg1cXVTaGdJRzBUWmpsc3ZKSFdRTnFNeUJNT3AwVmNFeHF1NFA3aHRxSDRxbEduODY4V3dxQzJQUWpyZFFiWG9NZ05BQ04tLXZQZktQYVhxaEgxdHBYSTN5Skc5TXVkTTlhb1NGcjJhNmZKdzV0NDRSRzZVSDdDMnNKelFjQm1jTWtOaXpCUElWNXlzYUFYR1V3Q3hYbVdhckxNVVBlT3lOaDZfMjUxNzZVSEdvRWNpYw?oc=5",
+   "imagen": null
+  },
+  {
+   "id": "c89dc6e7f35a9540",
+   "titulo": "El tiempo en Cóbreces hoy, viernes 18 de diciembre",
+   "resumen": "",
+   "fecha": "2026-12-18T22:41:28+00:00",
+   "area": "quimica",
+   "ambito": "cantabria",
+   "fuente": "La Vanguardia",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83ejEwTzQ2b1ljQkN2VTNjTW80T3hDdDl4Slkwa1R0ODlsbWY0RE1nVmZ1dk5kZDRwN2N1Q3I1MXFNOWNPZHc3aHNsMjE4ZHpoVVZPbzJ4aUs0UQ?oc=5",
    "imagen": null
   },
   {
@@ -893,6 +959,17 @@
    "imagen": null
   },
   {
+   "id": "8d67fb6da309adf7",
+   "titulo": "IFEMA MADRID y PROVACUNO impulsan el vacuno español en Anuga",
+   "resumen": "",
+   "fecha": "2026-12-18T09:28:21+00:00",
+   "area": "ganaderia",
+   "ambito": "nacional",
+   "fuente": "IFEMA Madrid",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWWRnS2xHeGRhdWxRLXNLakt1OG5aekhpbzhfazJBUDFCS21PamlJNnM1WXpFNGpFVE9Bb1BXcGRaa2YxWHlaOENVdXVQdzhQbXY4bmFvbTk4X1JZZjc5emNYRHhmdy0yMTVVNS10N2VEb3BNZWQ3VGVKTWxiTFJWUHlYXzM?oc=5",
+   "imagen": null
+  },
+  {
    "id": "144562c98e6e4a0d",
    "titulo": "Europa propone cambios en la actual PAC para flexibilizar y utilizar sus fondos para amortiguar el aumento de los costes energéticos",
    "resumen": "La Comisión Europea propuso este jueves 18 una serie de cambios en el marco de la actual PAC para ayudar a los agricultores ante la subida de los precios de la energía y otros retos que han enfrentado este año, incluido el coste de los fertilizantes, las…",
@@ -1011,6 +1088,17 @@
    "ambito": "nacional",
    "fuente": "EFEAgro",
    "url": "https://efeagro.com/la-ue-propone-modificar-las-ayudas-de-la-pac-para-apoyar-al-sector-ante-los-costes-energeticos/",
+   "imagen": null
+  },
+  {
+   "id": "29b01b3d32708603",
+   "titulo": "El tiempo en Mirones hoy, viernes 18 de diciembre",
+   "resumen": "",
+   "fecha": "2026-12-18T07:51:32+00:00",
+   "area": "quimica",
+   "ambito": "cantabria",
+   "fuente": "La Vanguardia",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IdlowbkdyS3RwX3VWVGZiZ0oyT2dKTV9EWlo4eTdyU3lmLTJwVlhpWHlWQ1pqaUVlSzAxQk5IZEFlR1FnR2JrdjlKWWxoc0g0TS1BTjdoWDc?oc=5",
    "imagen": null
   },
   {
@@ -1146,6 +1234,17 @@
    "imagen": null
   },
   {
+   "id": "0cb6f186e9bbfbf3",
+   "titulo": "«El mejor misil es la alimentación»: ASAJA defiende en Bruselas una PAC común",
+   "resumen": "",
+   "fecha": "2026-12-18T05:20:48+00:00",
+   "area": "agricultura",
+   "ambito": "nacional",
+   "fuente": "Agrodigital",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0zSVJMR051UmNXQUhNNVBCbUV5YkZKMVc5Uy1Hc1lST2J0emhwU3VyR3l2eDlpTkJuZjRQdzFTRi1HMTlIbGRteVJ0dkNsbVRoeWVKOTVyblJiaFFQVmNTMWRyaUtXM0NKR21XS1ZLeFl6Zlk5eWx4ajNB?oc=5",
+   "imagen": null
+  },
+  {
    "id": "1f0d0e69a464bb8f",
    "titulo": "El \"bus de la biomasa\" llega a Almansa para favorecer el ahorro energético de los hogares",
    "resumen": "",
@@ -1212,17 +1311,6 @@
    "imagen": null
   },
   {
-   "id": "0cb6f186e9bbfbf3",
-   "titulo": "«El mejor misil es la alimentación»: ASAJA defiende en Bruselas una PAC común",
-   "resumen": "",
-   "fecha": "2026-12-18T03:08:34+00:00",
-   "area": "agricultura",
-   "ambito": "nacional",
-   "fuente": "Agrodigital",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE81RTRyX292dEJGaE1pb0JZaW5MS25Bc21IUTJPeWtPZmQyS0d6Z0lKM3JxWXRZaU8wam9lTEVRbXZhT285bDNueVkzb21LUHpISFowRmRnQWpaRkh0MlZUdHAtdERTSWo1cF95U3pQdkJuc0x2Y2NrR0hlV2Jwdw?oc=5",
-   "imagen": null
-  },
-  {
    "id": "dc827e60495ea517",
    "titulo": "Ceuta prorroga el refuerzo de jardinería con Tragsa",
    "resumen": "",
@@ -1275,6 +1363,17 @@
    "ambito": "nacional",
    "fuente": "La Razón",
    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQN19wTUdGRXRNQUNzamRlcVMtZ3k2Mm13dC1TSXI3d2kwdi1qYzhFQmZuQ3lGRnVXU3hwV1hMc0tyeDMyd21veVpqeHVoaGZfakR1ZHFaU3pJaUo3aFA0VWNuMjk2aVJudDBLenNxQ1RuQ09qUHo3TmNuR2g3QjRmejhvdGM0clp5TlYtdkxsR1ZaSXlHeDZlRTBEYUpfVF9FeXRCblJNSHFiTElDb0pqbDhPckU2N2NwNW9xUXExdzA5TF9XM1dTMHd4RlF4bEZQTG5sVFY3QTZ5cUl1OXpfQ25NcTlVRmZjREt0Qnp1S3VpTlp5QXE00gGLAkFVX3lxTFAzM3R6Y1FlMmxSRllDM3NBNEtxSzU0aTRPdHBtb3N0eHRadXhJQTl1bG1aeUZSOFFJd09JTF9uR1BNeDRYdzNCZmNHNmxoQ2dyelBYdDhRNERkQ0Y4c1RFYzhhWVdBQkxFWnZITUpBZlJ1eUtncHV2SmVEenlfV0liaTdJYVp0M1VRWm9abS1PQ2ZXZEszbFRwd1IxcDJlOFpPOElXa19xRkZwZG1zQ1RGekZRdkZIdnhZRU1YQS1QREdibjAtZkhvU3V0b3Vwd0czNVptajNTU0JBNjh0TmZvbkUwUmNfZGZkVkFqSG8xVnJRTnJ0MDJ1TmR1R0JkTVk5a21GUlVfVmxiMA?oc=5",
+   "imagen": null
+  },
+  {
+   "id": "a21bf4f158bcbe77",
+   "titulo": "La industria alimentaria dispara su empleo hasta los 487.300 trabajadores pese a elevar un 16,7 % su robotización",
+   "resumen": "",
+   "fecha": "2026-12-17T20:51:57+00:00",
+   "area": "alimentarias",
+   "ambito": "nacional",
+   "fuente": "el mundo financiero",
+   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPdDdJS3NoaVBET1QxbjlJMHZUZmtLSmJzenkyMU53Yk41eU1PNnNuM2RDUlhxLWlXWDBxX0pSM1Q5MThqNWpsd1pDT25xZml3aXhqXzVYSWxRQS1kRXcxQ2FiMXB2STBDeHB3a2VVeXIwMXhVMU5GWURDZ0MtZExKa1R6NzV2ZVNMR2kzR2syU2F6RjlfcFJZSThScEpWZ3B5MWVqQ2dsYWNWRzhLNVZEMmFVZ1V3QnVabWlRX0UyVGRUaWlnempuT2ZiZG14blQ2SURVZ3llSUUwSXp0elFOcVUyU2Y4NEZmbWVSU1RUUVdxcDk5NHpfSndBYl96UEU2aUFleGxsOXIyTHlKUDUtWnhpdXN0SjZx?oc=5",
    "imagen": null
   },
   {
@@ -1630,17 +1729,6 @@
    "imagen": null
   },
   {
-   "id": "a68d87816acab548",
-   "titulo": "El Gobierno inicia hoy el pago de cerca de 11 millones en ayudas agroganaderas para más de 8.600 profesionales del sector en Cantabria",
-   "resumen": "",
-   "fecha": "2026-12-17T15:43:53+00:00",
-   "area": "ganaderia",
-   "ambito": "cantabria",
-   "fuente": "Claudio Acebo",
-   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNUTloMmVzS1ROcnc0Vi1kNzZRYXBCVmRJMkJFVVQ2bjdnb0NocFpwV2FOWGE1YW9JSkVwWXFBTXY0MWZ0dC0wb2FqS0tKUW9DU1p4NUtDS0tIM1c3cU5PQXZCZ0V0ZHg2cFJYcTBlVlNZRmkxV3hYR3pDdkl6eWlpQmRPMGZOWEY5Qzk4N0dLNjMzbGhISEJwN2VsLWduNFFHTXU4cFVsTk5mSEFEMzlfNEg2cWVHM1V0c0lsYkc2dHNVVjlGeUlFcXQwRi0xMWpiVlVtbi0zSmxNdnZMVUc2S1BkY2ZZSFI4dnN4Uk9PZDUyYm5XSEFJaElSR1N6TE1kdm8zenVqaG1zalhJU3R0UHBVU21GeW5rel92SEVINWtiMzhpQVE?oc=5",
-   "imagen": null
-  },
-  {
    "id": "ba93a3aa39b23a1e",
    "titulo": "Juan Antonio Jiménez cierra el top-10 en el Gran Premio del CDI-W de Londres",
    "resumen": "",
@@ -1968,6 +2056,17 @@
    "ambito": "nacional",
    "fuente": "Haro Digital",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdV9GVk52d3VWVlFad3J1UUFBdTc5QkhWQ1Brc3I4Y2o1NDFlOE1XRUZ4dHFra0IzM2JhQk1kb2dfVlhYcXZMSXpqT05leXpxcElJRmtiNzlkM3FBU0VQUnhhWXdwWUJ2aG8zVGE4VnEtMzZqVWVWenhtMWlOb0tjVWNMSzY4Rmhxb29EU0xPRVA0QkNmaVE1SXM3VVprYjlLdFJJM1c4TXYzVWNqQWdySHBMVW4yU2lBREg4ZWYyWTl3Ui1HVDZja3pYamd0bThySjBFTg?oc=5",
+   "imagen": null
+  },
+  {
+   "id": "a68d87816acab548",
+   "titulo": "El Gobierno inicia hoy el pago de cerca de 11 millones en ayudas agroganaderas para más de 8.600 profesionales del sector en Cantabria",
+   "resumen": "",
+   "fecha": "2026-12-17T12:01:07+00:00",
+   "area": "ganaderia",
+   "ambito": "cantabria",
+   "fuente": "Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE41eHhwaG9SQ1A1Nl9OU1RCQmlmRGw3eHVLbURNOXJhQzV2M011TXlETndvMVNWenBhcWFJ?oc=5",
    "imagen": null
   },
   {
@@ -2595,105 +2694,6 @@
    "ambito": "nacional",
    "fuente": "20 Minutos",
    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNTnFubEV3RVJOSmxjZk1zeWVLTUQwZ1pWR1NFMzBoc0otbjNqZUpuZHJZWk5mMjRsWno4QmtWOS1wblEzLTVVeFJZOTdwZDdIRU4tbFNPYjVneHY0OFh5bWNHVzdwbXpDMm5SSlBad1c1TXA4ZExFaVNnWVZackEyT3ZGaWJaSktVYkphUW1OeGFYd1l5QzZuZkEtSVZwVWNmenRxSmZLXzhOSnVqYkRwUEpOb0QxZXk0N0NfVVd6ajk4dmJzaXpOSGM2NFZROE8ycEh0WmJIQjJFbEFEZ1BqNUViOWhQc3FJd0kzOS16T3c5YUk?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "96859fd32637142a",
-   "titulo": "El tiempo en Potes hoy, jueves 17 de diciembre",
-   "resumen": "",
-   "fecha": "2026-12-17T03:39:52+00:00",
-   "area": "quimica",
-   "ambito": "cantabria",
-   "fuente": "La Vanguardia",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vRWo4ZHRBNnMyZXVkRUNxZDhnSlJTMlYxM09TbjNhYVdLVDdnY2dXS2M1UmtGSlRUbVV0V0o1UEFpaXlmaDlzdWVMMGNuZ2J3Y3B0MmFR?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "c59a074dedef904e",
-   "titulo": "La plaza de auxiliar en la Secretaría de Agricultura queda desierta",
-   "resumen": "",
-   "fecha": "2026-12-17T03:35:01+00:00",
-   "area": "agricultura",
-   "ambito": "cantabria",
-   "fuente": "boletinbien.com",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWW9EeEtRVUl3X3JwMFZXN1RaQW91WUJKS0VkdnRUMHJUTmlVdks3VVJDaFE4eWdtckk3aUtvSV9QLTBES3lSX3ZYRjBhZlJTb014ZS03ZElfc2kzd1Z2alhtQVc3N3EtTmdFMk1SYlRpXy1DNVN2SlFhNDB3MklTSjQ0NFlEc1ZXaGhoZGI0QllOMkdUQS00R3JnWlNXTGxRdUZsT041X0pqeld4czZDMm5tMHRxQUFCR2FadDhZVlVZZ09HMEJBNG1ZWUFnTUVtcklxaS1JR2FIYV9iREZtVzRrU2JKMElkY2dHTQ?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "5fc11f7eed5e7eb1",
-   "titulo": "Curso de bienestar animal en Valderrobres: 25 plazas en enero",
-   "resumen": "",
-   "fecha": "2026-12-17T03:29:57+00:00",
-   "area": "ganaderia",
-   "ambito": "nacional",
-   "fuente": "boletinbien.com",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeENUWEN4QzhsN0dZTU42ZXE3Qnh1SlBmLUliejZ5X3NGTjRfX0tBelF4LUl1Q2E5eDJGaFZGUzdCS0dmbm4xclRacnZJSi11U244VGN4RU9LQ0JqWkhUMUFTWWlhQkRDVmNRSTFGN29UVkU2NWpzMGZSNjRua3V0enNzSWhJaGt4SXlhTkZXVlgzbWwyYk5GY1lVODhuRkRjWUxGWW13U2FNYXlndEF2ZFZqR0Q2Mjg?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "fe5d26c1a3e44c11",
-   "titulo": "El tiempo en Queveda hoy, jueves 17 de diciembre",
-   "resumen": "",
-   "fecha": "2026-12-17T03:04:50+00:00",
-   "area": "quimica",
-   "ambito": "cantabria",
-   "fuente": "La Vanguardia",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5heHRteHJHY2tLY3JFdl9ldllhWW9ZcmUyQjhhZ0NBWDB0VFlEZ284OHUxMWJRek80OW9PVW9FbFpOTnVjQnNkLTN4TF94UnRoRC0xSTlrcGc?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "06b040ac2e5dd33c",
-   "titulo": "Almendralejo pone en marcha su nuevo Foro Sectorial Agrario",
-   "resumen": "",
-   "fecha": "2026-12-17T01:46:11+00:00",
-   "area": "agricultura",
-   "ambito": "cantabria",
-   "fuente": "boletinbien.com",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTk5Ia2dIelJvOG1ncDktbWRCbHdjMzIyc1I1Q0xnZGh0NWphTUR5SWxKS05oRkkzN1BRMGs4bmRjWHJVQXF4a3JrZTZJZWRYOEZlZDU4VThpQmMtcF9MWnk3SDVmVUJSdFduUlhyYnBVZWxEckhqN24wN2tZOEoweXJMSDlmTldvNV94d3FpZXN1NFBvN05WUFhHcG91ejdSbGVvTzdB?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "67f6851a7bbf4284",
-   "titulo": "El tiempo en Cudón hoy, jueves 17 de diciembre",
-   "resumen": "",
-   "fecha": "2026-12-17T01:16:33+00:00",
-   "area": "quimica",
-   "ambito": "cantabria",
-   "fuente": "La Vanguardia",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnZnNJZlpxN0lsS1VsT3UzTkdIUVpqTnVjeldHRWc3X1BTdlBuaVdFeTJLYW9QaTBXTzdUN3hBVm50VGlaSkYxbjVyOVFkWlN6Z2lMQjZ3?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "9cf1d4994ce96d17",
-   "titulo": "El tiempo en Treto (Cantabria) hoy, jueves 17 de diciembre",
-   "resumen": "",
-   "fecha": "2026-12-17T00:32:39+00:00",
-   "area": "quimica",
-   "ambito": "cantabria",
-   "fuente": "La Vanguardia",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53NVBsaW5nZWx5X0FVSVV6UDhrUEFMeVN3YmhJVTIxZFhjZ2pyUGZrbnhoclNSYzVtV2lSOUpUM1hmN0ZMdGNwa3lVNkp1TGc5ZmJfVFB3?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "25cd636728573816",
-   "titulo": "‘Las Cinco Cantabrias On Tour’ culmina su gira gastronómica en Madrid",
-   "resumen": "",
-   "fecha": "2026-12-16T23:16:03+00:00",
-   "area": "alimentarias",
-   "ambito": "cantabria",
-   "fuente": "Vive Campoo",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZzl1OXdaVjZLRWtOZU4tOU5YWlVTbDZqUVdfWXpsZFYzOG9EckJOUDdfMGxwTE1DdjlWdDJiZFhLdDF0Nnk5dVhILVJjb1Q4NjMtSEdGaXozUnlhNlZfSDZ3RVgtVUVTYThxTk9BbWZOV2JkZzJFWkNrcFFTemZlVU5RYU9zYmNzTExvOUpidmFrcm56WXlNaWFPNWQzYjljUC1kYm0yVDE?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "68cdb144f6a2467a",
-   "titulo": "España se mantiene como el país de la UE con mayor superficie de producción ecológica",
-   "resumen": "",
-   "fecha": "2026-12-16T23:11:57+00:00",
-   "area": "agricultura",
-   "ambito": "nacional",
-   "fuente": "Alcantarilla Digital",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQkdyLW5Hakdfb18xVExOcjFjeUR3ZFlCM3pTcXM1cEtTeU44OXVodDFVMlRNTzN4TE9DYmpjSnJ0ZGNjZ3NkeVE4N09Sb1JfcDVIR2VwclJST0tmVm9yVlAxbTllQ0ZRUjc3bDRpX2NVRDhWZkZ6VVVqLUVOQnh3RG9mMTFqeXlvcWF2TmQ0M2JUMUVXazI4SVlWOUhMbFMtRjVFbWRWRXo2MnhmSDFEcmlwZE1DZFlvODlMcmlLRktYMjdDNE9yNA?oc=5",
    "imagen": null
   },
   {
