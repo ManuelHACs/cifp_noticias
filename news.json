@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T20:15:33+00:00",
+ "actualizado": "2026-12-19T23:05:51+00:00",
  "areas": {
   "agricultura": "Agricultura y agroecología",
   "ganaderia": "Ganadería y sanidad animal",
@@ -12,6 +12,39 @@
   "centro": "El centro y la FP"
  },
  "noticias": [
+  {
+   "id": "b4fe941a7d326a59",
+   "titulo": "El desconocido pueblo de Cantabria donde Adriana Ugarte ha encontrado la paz",
+   "resumen": "",
+   "fecha": "2026-12-19T21:35:03+00:00",
+   "area": "alimentarias",
+   "ambito": "cantabria",
+   "fuente": "Noticias del Vino",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYThtVlhfTDd5NmtZR1Q5bE9IUlljMEJTdFdnNS0tcTZfRjIyU01BU01KUWE0TXI3dDVUZEswVm9TZmszWkZoWVNfMTVTVFN6UUdoVkwyQnA3cXFKSVRHR1d0UE9YeVhuZlpTcy10YWtjM0RnV25kbHpuOUE3T1BxUTV3LUltX2VkQlI5UHRGS0ptQnBIVUc4LUlidEJXQ1c4TVBTT01aWGFTRzRJSzdNLVpGOE80M3NwQ1pQVmdDQ2JRN1FVTmFoaXZDNTBBcmlLcUE?oc=5",
+   "imagen": null
+  },
+  {
+   "id": "867b5d636e0ba3e7",
+   "titulo": "Rescataron una fábrica de tractores cuando estaba quebrada, llegaron a controlar el 21% del mercado y hoy enfrentan una nueva crisis",
+   "resumen": "",
+   "fecha": "2026-12-19T20:51:14+00:00",
+   "area": "maquinaria",
+   "ambito": "nacional",
+   "fuente": "TeleSol Diario",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQSjMyZ180Rnd6SDZxdVFYWjFFenR2cnk5UW9zNW1ETW9TVmI3S0JoczRnY0huSkRyVXRTeTUwRnM0R1JvUHhncUZCaDFCMmNxWE1sV09PUzA5eWdDTzBUNGkyS2VpMkpNc2Rfa3lnb1o5MDNxMUtkZW0xNVFPQUNEemlKenE3TlpjRy1CUGtlaDloc3JnaWtabEdfQjN4MFNyU1lxaFNhQWdoeV9PS056bGxDcm12dXI0X3JSZm5HMUVfZGx0RVl1QWhIbWJRMEtIZUZSMEZGN1Y2VTVZOHdzOHZORlhyTDJfQzFUaHVGbzlwYV9hOHFRYmN5LVVGdw?oc=5",
+   "imagen": null
+  },
+  {
+   "id": "39b2008e2b09baae",
+   "titulo": "Castilla y León lidera los grandes incendios en un año que deja 302.000 hectáreas calcinadas",
+   "resumen": "",
+   "fecha": "2026-12-19T19:02:00+00:00",
+   "area": "forestal",
+   "ambito": "nacional",
+   "fuente": "Tribuna de Salamanca.",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLUxUS3VDZ1BubzBQMlhXbmZueFV4SGdfMjN0TloxMUhfWjBVNmxlME84Y0RkejZEaUJtbFdtcWVfN1VZYnJDTEhlWFJvQy0xUVJvVy1VSkRrZnByQV82aXM5UWVpOXk5ZGZQMW5IZ3phSGZYT0w1aFFiaVlKZG42UUpUc2hPSXpKVDN1Z2lsOElBa2xrUHMyZnVvb2RvMzFzaGg4V1I2Z1o0cDdzQ0tSczFtUEh1SGVkT3RvVmNNTG92QU55SGlhUi1jS0ozUjZhSHBIdzYxcEU?oc=5",
+   "imagen": null
+  },
   {
    "id": "8e5b480455873fba",
    "titulo": "La Policía Local atiende una docena de incidencias por el temporal",
@@ -46,14 +79,14 @@
    "imagen": null
   },
   {
-   "id": "39b2008e2b09baae",
-   "titulo": "Castilla y León lidera los grandes incendios en un año que deja 302.000 hectáreas calcinadas",
+   "id": "d5ebce1e333e7637",
+   "titulo": "El tiempo en Mirones hoy, sábado 19 de diciembre",
    "resumen": "",
-   "fecha": "2026-12-19T16:10:30+00:00",
-   "area": "forestal",
-   "ambito": "nacional",
-   "fuente": "Tribuna de Salamanca.",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLUxUS3VDZ1BubzBQMlhXbmZueFV4SGdfMjN0TloxMUhfWjBVNmxlME84Y0RkejZEaUJtbFdtcWVfN1VZYnJDTEhlWFJvQy0xUVJvVy1VSkRrZnByQV82aXM5UWVpOXk5ZGZQMW5IZ3phSGZYT0w1aFFiaVlKZG42UUpUc2hPSXpKVDN1Z2lsOElBa2xrUHMyZnVvb2RvMzFzaGg4V1I2Z1o0cDdzQ0tSczFtUEh1SGVkT3RvVmNNTG92QU55SGlhUi1jS0ozUjZhSHBIdzYxcEU?oc=5",
+   "fecha": "2026-12-19T15:28:49+00:00",
+   "area": "quimica",
+   "ambito": "cantabria",
+   "fuente": "La Vanguardia",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IdlowbkdyS3RwX3VWVGZiZ0oyT2dKTV9EWlo4eTdyU3lmLTJwVlhpWHlWQ1pqaUVlSzAxQk5IZEFlR1FnR2JrdjlKWWxoc0g0TS1BTjdoWDc?oc=5",
    "imagen": null
   },
   {
@@ -365,6 +398,17 @@
    "imagen": null
   },
   {
+   "id": "59e0f559f33b1018",
+   "titulo": "La agricultura ecológica gana terreno: así se reivindica el futuro del campo mallorquín",
+   "resumen": "",
+   "fecha": "2026-12-18T21:23:45+00:00",
+   "area": "agricultura",
+   "ambito": "nacional",
+   "fuente": "Ara Balears",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeFViUFFPTmRKUGVKTVJNbTVXWWdyMFluRktVenhEa2FvMm85X1lEZzgya09lc1EzTllubzczcTJOMUppLXU4X1hYcWVDcDhJTlhBb1RpSF9jdm1tUVRkcDN3M1RSaXgxbXNNUW9UZG5wQU00VzlMRHdKcXRiOFBCZXdhUXhSREpkMl8tU01KMmI1TEhjWWIxMnlQU3U3NWVCVGlvZGFnNHNIQQ?oc=5",
+   "imagen": null
+  },
+  {
    "id": "661e3327abe4ed4b",
    "titulo": "Castilla-La Mancha estrecha la colaboración entre la FP agraria y las empresas de John Deere",
    "resumen": "",
@@ -417,6 +461,17 @@
    "ambito": "nacional",
    "fuente": "Cadena SER",
    "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOa1Z5RDRsZk5DWHhLQ01OVTl6T3ZTM1B0T2ZvVTVRbDNsYy1oVTR5OUNONmtxb0dsNUlGNUREWldIRWZwRklHSk9LYnhWU0tDX2tISGVRQUY4azFiUERSbnZKR0dRcHhOQ2xuOE1zWmcwczdpSXJJZkRuYnpQT2tEUVFNRU9iRWxsR0lRUW1qTmEtdUI2aV9GVGhMeDZZTDNmMlBONE5XbGxVYVhHNFJ3U0VicHJDaHhKRGdYcUFNX2wzai1NMWRxZUFFdWdXb054TGF1SmNLU0xncDlOY2RRaE1vaURsU1BCMzJuWHQ0NmRMZHJDMGE2Z2VZNXE2SHhJWHVDQU13Y1J4cmVnYUtmcWR3LTJtS3ZEMC1makRxQmpmWVRwOVHSAaYCQVVfeXFMTmtWeUQ0bGZOQ1h4S0NNTlU5ek92UzNQdE9mb1U1UWwzbGMtaFU0eTlDTjZrcW9HbDVJRjVERFpXSEVmcEZJR0pPS2J4VlNLQ19rSEhlUUFGOGsxYlBEUm52SkdHUXB4TkNsbjhNc1pnMHM3aUlySWZEbmJ6UE9rRFFRTUVPYkVsbEdJUVFtak5hLXVCNmlfRlRoTHg2WUwzZjJQTjROV2xsVWFYRzRSd1NFYnByQ2h4SkRnWHFBTV9sM2otTTFkcWVBRXVnV29OeExhdUpjS1NMZ3A5TmNkUWhNb2lEbFNQQjMyblh0NDZkTGRyQzBhNmdlWTVxNkh4SVh1Q0FNd2NSeHJlZ2FLZnFkdy0ybUt2RDAtZmpEcUJqZllUcDlR?oc=5",
+   "imagen": null
+  },
+  {
+   "id": "f11763a5f4e0955e",
+   "titulo": "El tiempo en Pechón hoy, viernes 18 de diciembre",
+   "resumen": "",
+   "fecha": "2026-12-18T18:16:53+00:00",
+   "area": "quimica",
+   "ambito": "cantabria",
+   "fuente": "La Vanguardia",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0yNkFWTmNsXzdHbmdTZ0tfR2hqSWhNY1BTZHJVUXZzMkhOT3JXaW9fMmZOY1lSVDNTZkNkQ1E1T2R2cjU4eUhITFhKRVp5bDhPcmdDcjUyNA?oc=5",
    "imagen": null
   },
   {
@@ -1198,6 +1253,17 @@
    "ambito": "cantabria",
    "fuente": "boletinbien.com",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWG5VVU45QldILUpLYTNLZVNWWk44aWRZMXdJT2NKYnNLcFdQbTk4d3lCMjV4NW4yV3NuN1I2bjhnTWlZRzVmS2JLS3BKWHBjZTZUdjhaQzc4UjVhVVlVWUJTOXdrNnpBTTBKSk1mZUpoNW5MVXVJTE1mTWZER2FwMlRaOTl5X2VxTlhsY2JyUQ?oc=5",
+   "imagen": null
+  },
+  {
+   "id": "b9e0fdf968e4b499",
+   "titulo": "Bizkaia reajusta el presupuesto de las ayudas agrícolas 2026",
+   "resumen": "",
+   "fecha": "2026-12-18T05:43:21+00:00",
+   "area": "agricultura",
+   "ambito": "cantabria",
+   "fuente": "boletinbien.com",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQmtSYnY0UGlrcndSSVhwdWxlaHNKWF83VVdaYnBVcFJETzI0UW5yek9CajN6QjQteWZmVnY1ZjdPbXVSanZRWF8zT1htb3hvRnd5OXItY3Jlc1pGNU9TSGFZVFNaRmRrQWxwMzdSZFE5cTVaa0czWjdwNEkydGYxUHZCZlp2THdCODAydzNzdlBpaE9fX1BPYU5JM3FZQWVfdG9zVWd3?oc=5",
    "imagen": null
   },
   {
@@ -2015,6 +2081,17 @@
    "imagen": null
   },
   {
+   "id": "a59eccf584045974",
+   "titulo": "El pueblo medieval de Cantabria que tienes que ver al menos una vez en la vida",
+   "resumen": "",
+   "fecha": "2026-12-17T12:31:03+00:00",
+   "area": "alimentarias",
+   "ambito": "cantabria",
+   "fuente": "Noticias del Vino",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNd1NwMlBBVGlPbXdsMnlNaVpyR3hfU1QxWVpmbEZNYnFkZ1JWZENTd2R3X3FOOGRVOERWMTZCdFVqQm9zRzZ1VlRIT0U5Z2tFTW5heVh6dTItVGdZRkZISUt4UlJwU0JWRDI3Ql9NeExiTm9GZkZhTGNhNjR3SFpjTWY1X1llOXZ5dHlJdF9YZTcxREVfUWVEU1hveEtNSHY3N2JYQ2xKZ2FxVGlMYUo0MGNBaXFNekFJcVhOWENXdi1ZVjlES1poelUzM25hRzlsT3kyOQ?oc=5",
+   "imagen": null
+  },
+  {
    "id": "36ea3e9966b29cd0",
    "titulo": "Actualizan la situación de la peste porcina africana en España",
    "resumen": "",
@@ -2617,83 +2694,6 @@
    "ambito": "cantabria",
    "fuente": "OcioCaballo",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa1BiOGc2aEpCbmNpdTRTaHRCNDhnRTlhcHotYXpvek9LQjR4Z1BzeFhNSUFKYW9NWHhDTVVucnlKZWVjbzBqY2ZOWTBvTDBmSmMtdUdTeUxLanBYNnZFTl9tUVIzbGJTMlI2UG9RdDUxSUpYdWs2dVNfYUFGbDJCS1V5bU5vQ0lzakY2X3c3QlU3NFd3b18tMVp4U2dfMHV2Tmh2MjZ3WjFLSnRxZUVYZEZuVVE5WFZz?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "9e3db2ff9b091460",
-   "titulo": "El tiempo en Soano hoy, jueves 17 de diciembre",
-   "resumen": "",
-   "fecha": "2026-12-17T05:27:35+00:00",
-   "area": "quimica",
-   "ambito": "cantabria",
-   "fuente": "La Vanguardia",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwblpXQWxrcXMxclF0ODRDZzVmOXJCMzJhbnEycmpnaWJ4aFhmSjUwNzEtcE5IanlGcGgwM3lSaWZ2Qm12eDlndGFwZUY3YklKeTZvdVNB?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "f7343b8582831f2b",
-   "titulo": "Unicaja publica su informe sobre el sector agrario y la industria alimentaria en España en 2025",
-   "resumen": "",
-   "fecha": "2026-12-17T04:40:00+00:00",
-   "area": "alimentarias",
-   "ambito": "nacional",
-   "fuente": "Territorio Fintech",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMHdPTDdjMGsyNElTTmE5b0dDd1JZeG12WFlwS1M3cWhGZ0xQTEZQeVc4M19HNnJmajVGUm5qLURkU3lrSHBYdHJ0NnVDdnFQVjJ3MGFLbzZWMm40SkdfNUZ3RU9kS1NhejZYakNCdzdQeFlDYi1ycjBGZVJNSmVZQ3hUaGMzSU02QmtPeE9ITVBBYUM1SExtZnZPclFVSEI2TFBzWVZxUFVCR0FxYWVB?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "ab7c751da2d9a4e6",
-   "titulo": "Lousada y Ribasaltas amplían sus montes vecinales en Lugo",
-   "resumen": "",
-   "fecha": "2026-12-17T04:20:51+00:00",
-   "area": "forestal",
-   "ambito": "cantabria",
-   "fuente": "boletinbien.com",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOFNvYlh2ek9RV2N3cFdBVUc5QXFuYUg1NGdqMElhOWFOMEs3S0o1RWlkYmpZTFlQa1JsYm1GUXBUbGxoQTEtbU9SYWJRNlVpM2ZrazU3VWNRY3RySzhHYkNheWF3MHRWRXZfNzctSlBEcWlYZkxqUk84MFhIM2hjZlhNbWtWeWtjX1JNUW9GT3lfaVZCY1hzR2F3UFQzbzd2NWhsbGd3?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "8903eb7d12ec4972",
-   "titulo": "Crecente: Rebordechán y Ameixeira cierran su deslinde de montes",
-   "resumen": "",
-   "fecha": "2026-12-17T04:20:51+00:00",
-   "area": "forestal",
-   "ambito": "cantabria",
-   "fuente": "boletinbien.com",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNXzZoTzRSUVZhODBwS0tVLXMxT2hXRmFzZUR5RnY3N2VUNEtuSzFmOWlHNWJDM1NHb3p1SXlKbjhtTC1STXhMd2FSRllIMjQ0Uzl3cHl5Tk1YQ0JoWHZNWTlOY2d6aTgtVUNaeGxPV3I1Zk8tTklmVHlTUEktZG0zWFdqd0RRTktTMHVWRXR0OVR6TXZ0a3liaDF4T0h0dUFIU05N?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "27ba988bcfd5f8a7",
-   "titulo": "El tiempo en Isla hoy, jueves 17 de diciembre",
-   "resumen": "",
-   "fecha": "2026-12-17T04:09:32+00:00",
-   "area": "quimica",
-   "ambito": "cantabria",
-   "fuente": "La Vanguardia",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56YTBYVk1JUGxjTUI3cjdub1Z1a3RDU21QZXM4UXpLS3dfMkZlbHRwXzBVbXR2MUt3RVBqaUNGZXpQRjVwenRQMURENU5SVDBCV2ltQg?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "4f72340c4d8f8b46",
-   "titulo": "La Escuela Alberich i Casas de Reus apuesta por la agroecología en los menús del comedor y el proyecto educativo",
-   "resumen": "",
-   "fecha": "2026-12-17T04:00:00+00:00",
-   "area": "agricultura",
-   "ambito": "nacional",
-   "fuente": "diarimes.com",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMzBfaUxCd3VUSk9sZjdpV0QzTmJQMG1icmNUVTltUG9jaTNzcjg1QXdtcXV1LVBER3Zqemh3WjNuTEpvUXB5SWVTUWRZbEEzd0tOS2JuaW5kX0Y0QVBKSkRuZmZIVVJYcWY2djMwQmZ6YktMMU1SMXZkanNLNGZzLVI3SFB0STVNWlhrZkNZSUJtd3ZvSjVZbXd1aU1MNlZVOU8yejM4RXpveE50dWlMLXFvdG91RzhaMXd6MzBjeXZMUG90WjBTM0dHbFo4VnhN?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "e7e4cfbe409e0f48",
-   "titulo": "El campo apuesta por retrasar la puesta en marcha de la nueva PAC ante el ciclo electoral y los cambios políticos en España",
-   "resumen": "",
-   "fecha": "2026-12-17T04:00:00+00:00",
-   "area": "agricultura",
-   "ambito": "nacional",
-   "fuente": "20 Minutos",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNTnFubEV3RVJOSmxjZk1zeWVLTUQwZ1pWR1NFMzBoc0otbjNqZUpuZHJZWk5mMjRsWno4QmtWOS1wblEzLTVVeFJZOTdwZDdIRU4tbFNPYjVneHY0OFh5bWNHVzdwbXpDMm5SSlBad1c1TXA4ZExFaVNnWVZackEyT3ZGaWJaSktVYkphUW1OeGFYd1l5QzZuZkEtSVZwVWNmenRxSmZLXzhOSnVqYkRwUEpOb0QxZXk0N0NfVVd6ajk4dmJzaXpOSGM2NFZROE8ycEh0WmJIQjJFbEFEZ1BqNUViOWhQc3FJd0kzOS16T3c5YUk?oc=5",
    "imagen": null
   },
   {
