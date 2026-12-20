@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T10:49:44+00:00",
+ "actualizado": "2026-12-20T16:09:04+00:00",
  "areas": {
   "agricultura": "Agricultura y agroecología",
   "ganaderia": "Ganadería y sanidad animal",
@@ -12,6 +12,50 @@
   "centro": "El centro y la FP"
  },
  "noticias": [
+  {
+   "id": "1576a7d8c12028b8",
+   "titulo": "El Gobierno de Aragón autoriza a Redeia acciones de gestión forestal en un monte de utilidad pública de Uncastillo",
+   "resumen": "",
+   "fecha": "2026-12-20T15:59:56+00:00",
+   "area": "forestal",
+   "ambito": "cantabria",
+   "fuente": "Europa Press",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQTU0Q3lKWkFSa3hWUmlpbm8zaURVT2NabnpudFBReEZ6Zkl6RVdUMVBIemd3QVNLNDh3bHZUVThNRTBLSHh1WnM2Q2lRSkFWRmZTdkFtQ29jdlUtSVZFYnB2TWFTQlFUN1RfQUFLeWw0ODlaNHZKUWpHa3h3dWRqX2NRX3pRRWxqWTBBeVJTdDY2bEJjXzlYZnI5bUhoY2pfSVR3X05ZczYtZlZaUUY4RExLRmtodFdFYUJjMENiSzYxRllJSXhCb2FyQlNUSk9zOEt3MFZVZEQtMnZMYVZYakx6bnBRYTg1?oc=5",
+   "imagen": null
+  },
+  {
+   "id": "2fc1ee7fdc4c37cf",
+   "titulo": "Continúan las labores de vigilancia y observación en el dique norte del Puerto de Gijón",
+   "resumen": "",
+   "fecha": "2026-12-20T12:23:47+00:00",
+   "area": "quimica",
+   "ambito": "cantabria",
+   "fuente": "Europa Press",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNS3hUT0ZlMXhZNDBfT2NkWTM1Umlac0o3RG1wMGlPWkJWX2FiSUxPMS1nSzlkN1ZPMlJLWDVXYk9WS2xtRWlmX0g5eUE2Vkc3cVNOZEdYVk50ZkxHWGdJX2c5MDhScEhKazZtMXViZEF0TVJGTWdnVkJiVkNDRkVaMVNCQ3M2a0d3ZXdBUTJzYmJOOWJpa3c2LWQ0OTBiUHV4cW9uaFgtZ2pkNG4tUC05aVEyb1YyN2xtQURfNFQ1NTczTFZjdldQcA?oc=5",
+   "imagen": null
+  },
+  {
+   "id": "fe911d2f1c03cdd6",
+   "titulo": "Sedes y Fechas para los Campeonatos de España 2027.",
+   "resumen": "",
+   "fecha": "2026-12-20T12:19:39+00:00",
+   "area": "ecuestre",
+   "ambito": "nacional",
+   "fuente": "Lily Forado",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb1pPV1FZWERlbFZPbjE1cVRPbmIxRDQwTzRQNDNHZkk5VTZ0cTJhOTRYdjk2NDRTZ3NGVXJPcWQyVDAxV01hSGdaN3dWdHBqMnhqZW5jaU8xSW5GbjJ1VWRhQ1gwUV9malVUV0tGejVBWUppVDZHOWp6N0hVeTBrcGx3?oc=5",
+   "imagen": null
+  },
+  {
+   "id": "078d2c44715f48a8",
+   "titulo": "Melilla, sin grandes incendios forestales en un año negro para España - El Faro de Melilla",
+   "resumen": "",
+   "fecha": "2026-12-20T10:48:56+00:00",
+   "area": "forestal",
+   "ambito": "nacional",
+   "fuente": "El Faro de Melilla",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN0o5SUVfbDZHXzNIR1NHZDVVRHJTVWh6QVNhVDJpSnFpSmFiZDRhNWhpWGJ6bGtYbnRDSWR4UHlsYi1hVWF0WlRnX2Nwb2JTbjVRRXR2WnBrcUZycXJiWjdDN2lXaDc5d3AxVHIxUjF0N1JDX1kzM2dVdXM5dE93UnlsWEdQcXh3VVJQdmwyQVpfeldYZXRwejJabWzSAaIBQVVfeXFMUE5ueGltRmNDc0dRcjlIbWs1WXJ0ckp5c0JrRUkxN21PZWhnVi04dVBKUXUwclZVcGxYb3BKbVJLZk94VVJFSGcxeUZBaDVoczV6d1F2RnBRZGlxdVNHREtuM3JMTi1wZEc5eHg3d2Q1V2dfUGVuTnVLaGRDblJ0TDAxLW5jUVA1dHp6LWRrWkV5YUVnSTRNU2FRWnN2RFI3dldn?oc=5",
+   "imagen": null
+  },
   {
    "id": "2a29ffa03bb8eb95",
    "titulo": "Victoriano del Río gana el Trofeo Taurino 2026 - Agronews",
@@ -32,6 +76,28 @@
    "ambito": "nacional",
    "fuente": "EFEAgro",
    "url": "https://efeagro.com/iniciativas-solidarias-alimentacion-navidad/",
+   "imagen": null
+  },
+  {
+   "id": "efc6dc8d743b53a5",
+   "titulo": "El tiempo en Mogro hoy, domingo 20 de diciembre",
+   "resumen": "",
+   "fecha": "2026-12-20T09:18:04+00:00",
+   "area": "quimica",
+   "ambito": "cantabria",
+   "fuente": "La Vanguardia",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XVjF2d1BhUW03WFhnWG1vWVFqZjZMd05ZOWVEZ3QzYzZsaV9GT1JZRGRrU3BvWXFQR1RmMmRCc083UEh0T2d2ckg5V29aeWlLREdQMU93?oc=5",
+   "imagen": null
+  },
+  {
+   "id": "104ff0faf6a1543b",
+   "titulo": "El tiempo en Guarnizo hoy, domingo 20 de diciembre",
+   "resumen": "",
+   "fecha": "2026-12-20T09:16:49+00:00",
+   "area": "quimica",
+   "ambito": "cantabria",
+   "fuente": "La Vanguardia",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoQ0pHRC14R2NtMk9EZU1ITGRTVnZyMklRTXRiZTd2N2FXWWh6TlVuODRSWEVwREF4VHkwbWhYcThxUDIyVS1TOTRpdUtUUl90T0xkWmxDamprdw?oc=5",
    "imagen": null
   },
   {
@@ -98,6 +164,17 @@
    "ambito": "nacional",
    "fuente": "diariodelsur.com.co",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWF90NlZsTDJSaThrcGkxMTdBQURiSkd6SGJuRjA1X1g1am9VZGNQcDlya1pXTUZ5bFhob1M2bjlFRWo3OHBNVkg4OThfZkpUMTkwQmcyd05IT2cycVJyaVo0UmZuNFVCMmtuSmdmbEh1UHZPZ3h0bkkzM0tDS2E2dlRSVDJuLVh3aWFFd1lYTnhkeWJoVlRqQm1YVWRfZGp6TUVMV3Y5TVBlNVNYd2pjeXNLdC1Gd2NNdVhoY2NrLVc2T2RC?oc=5",
+   "imagen": null
+  },
+  {
+   "id": "dc0b1e8d73dd4d23",
+   "titulo": "El tiempo en Hinojedo hoy, sábado 19 de diciembre",
+   "resumen": "",
+   "fecha": "2026-12-19T22:52:40+00:00",
+   "area": "quimica",
+   "ambito": "cantabria",
+   "fuente": "La Vanguardia",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HcWx1Q3YzQ1JYTk03NUJJWmJKZVpEOEFVN1hGanFpWnBNbUVJbHVsYnEyWWJHUlpNaFZORjZUMW8tOC1aY1gyS2RzY2NXeGNac253ZUYyVzJVQQ?oc=5",
    "imagen": null
   },
   {
@@ -241,6 +318,17 @@
    "ambito": "nacional",
    "fuente": "Diario El Libertador de Corrientes",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWGJ3TjBIRzNHaU5sUkFrSXRiTWtuYWRDVmM3Z1JteTZSMVVmTkpDMHNJZm9LQ3ZjbFFTZTdJcml0aWI4VlQ1Tm4xdWVjdW9jV3pVNExZYXNnMHJoQlAtbHdEVGk5S25SQWV5U29UdWxyVmQwSEdDb2JnaW5YWVhjN3pSSk5NX3R3M0hhakJNYnZYUktsY3NUZjk2bnFYWlRsZ1NjXzIxVFJ2UWs5Z3ZqU0d3?oc=5",
+   "imagen": null
+  },
+  {
+   "id": "3e29747d1524b817",
+   "titulo": "La quesería Fuente La Sierra, de Los Pedroches, logra el sexto puesto mundial en los World Cheese Awards y Los Peña, de Baena, suma tres medallas",
+   "resumen": "",
+   "fecha": "2026-12-19T14:13:43+00:00",
+   "area": "alimentarias",
+   "ambito": "nacional",
+   "fuente": "https://cancionero.es/",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNSEFYS21EeHJBTDBHc0NmNGJkX0dLT2V5SVpHcTRWWWdNVVdjZ1pmQ3Y3YjFwMlZHYXk2Q2ZlRDFpbGh0ZGxoVFYxOEZTQWtsQnNtR0dKM1BOTzQ3aERybGVfMnROWFBXUkdjUnZENEN3QXJtbnItMExyaHZLYVRuS0tvOEZHejZTNEJpOTBELS1FeklyWmlQZGVaZTBpRUtucC1YVFFFZ0hlZlVzdXpjN1Z0ekZnYXlBcDhLVVo4ZTlFZjNLWGh6c2hNdy1VajVFc3QtRTVjaE9FMDV3TFdnZG5hWlVrX3J4aXRDdDFlQmFSd1NMNGN3?oc=5",
    "imagen": null
   },
   {
@@ -1361,7 +1449,7 @@
    "fecha": "2026-12-18T06:01:34+00:00",
    "area": "alimentarias",
    "ambito": "nacional",
-   "fuente": "Clarín",
+   "fuente": "Clarin.com",
    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNdUVnZVdYT0tnb1liQWZGcVp1ZWRlYnF5WjFTZ1lZSUFULUc5QzRvaXdtN255SXJMem9ibGJEVE5IMG1ZZUo5V2JKaEpDOWVHSWxRWmcteW14bWJ6Ylh5bUpCVmdYN2NjR1gyUDRZUUplOWs2MjdIeXJfaVBzei1VX3dnQTFqZmVtX3JOY05ZVTJINktIWUhUQXYzVFBLLU1KOXpCOFlqTWNuRlp3b2FFNGZPcXVUcHhCc1l0UjlGeUhvQWFnLUlrd09jVldCRkhtTjdDaTJPX294aE5nT05XUHl5bGZ6ODdoU3Z6QklFanVURTA?oc=5",
    "imagen": null
   },
@@ -2606,94 +2694,6 @@
    "ambito": "nacional",
    "fuente": "EcoAvant.com",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUldDZThUQW5hb2lSX3QwZkFrX1hsZjhsZUhhYTQ0c1ZOY0JNbUhNaHp4RnBURVBjcFJxRnNEdGpxQS1WYVJIWWRFd3Nqa3dsdWVXNDR2U1VyQnZUajJsWS1pMTNRczJpbUs4YnhRUFZxSFA3LTJ0YlJiczNKdTlwUnlOdDFocXI0alBUYVpjTUdDaHkycXlSclJxS1g3czhFRE50SlpleVA2TnhBd1HSAbMBQVVfeXFMTU52WElXcU5kMTRURjFydXlJTUFEWU43SUZHcHVzTHZIZFVObTVoTnVQbFF0dGMwQWJ0Skc0cUlGWWl0UmtLYTN4dF9zRl85VFhDYm1oQ0t2OFAwNS1FUFpyb2J1bGkyOU03SEFoa2VFbG55Y1BnR1BIMGxaMm4zclU0SFJ4OXBNVFFpZ2t3VWNGcVJLOUdRcjdSWlZDMy1sVXJLZzRBUXBrSlFNdGpVSU5QTDQ?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "5bfc8596f5509865",
-   "titulo": "Sembrar más con menos: la agricultura de conservación y de precisión reduce a la mitad el combustible sin perder cosecha",
-   "resumen": "",
-   "fecha": "2026-12-17T08:57:55+00:00",
-   "area": "agricultura",
-   "ambito": "nacional",
-   "fuente": "Agroinformacion",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcE1Wb3BYMlNwZFdYcDFoM00yMUdfUjdqUnRnTlBtMm1DMXRUMEdyZHdEVkgxTGhmX2ZXOU5yZEJHVGlBZnIwZWtRci1lV2VkM2NXQlZfX3FoalUwZGRvaGh1c2RLUndtbUpzNTZWM2JROFZUN1B3em5yQnBjRUhldE0yemE0aXRFb0dTZWkwVTRmVTM1Umd0WXFSc1R6OHdvNFM1SHpDZWZCeVlOLVdHRkNaS0JmMjRuNjVTWFpFS3VNNlpSbHRxaU5zaWxZb1lPUEM4anZPZjRQN1VUQUR0aVh3?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "4b88b5298930c1e5",
-   "titulo": "Los Cítricos del Guadalhorce inician su campaña 2026",
-   "resumen": "",
-   "fecha": "2026-12-17T08:50:39+00:00",
-   "area": "agricultura",
-   "ambito": "nacional",
-   "fuente": "Onda Cero",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVmw0NjREQ2d6dkg3M0NIT2c0UTZONGIwcWJkY19rVjhIQjdONFVQU2RvOUVoRVNERG1aNmVwZWNVWmxoaTRGWms5UVk1Rm1UZXNEV3VfWFFaR0F4eWdvNUJ3OXJPaTFKbUtRank0aml3VTJrNGp4d21lbldhTXBuVWdiVUFEbEtCeTdETm9MbzNTWWlmRnJrUjdWVWstcmFtMTgxSDNLME85RlR2TmRrNGhaaU9TdDhySTQxWVh2RmdHQ2hiNXRFUmI1VzBGTmNZN0FIUy1Pb3ZqZk1yTWVxTjF0ZGN4d3VHdExj0gHrAUFVX3lxTE5kLVRHVEE4THJoaEgxYVFiekJHak9MblFYeExOZmR2ek5oY3l0WWExMUtIMU5SOXNLMUZGUUg0bHpfLUhlZTNKWWxEUjZWcFRRUkxFOThzYjdoSF90Z1RQN0U5b1U1OWtiazgzcEhSQU55XzF1SWNLdk01S1dfU1I4WVNUVDVHN1RRdlhUYTNTaHhfSWtLVlJ6NkRtVEhvcUR1MUZDSFdnSVJoWlEzbExWVi1tZklqTHJvdE9hZ01nWjJTMUpvV056aW1iOHdSVUhad2pEQVFDTmpCaHl4QkxHbzBCTTdQYTFUbms?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "4c2d7d7da76ba63e",
-   "titulo": "Los incendios forestales provocaron aumento récord CO₂ atmosférico 2024",
-   "resumen": "",
-   "fecha": "2026-12-17T08:42:21+00:00",
-   "area": "forestal",
-   "ambito": "nacional",
-   "fuente": "MUNDIARIO",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSDNRZUFWMVN4MlhfLU1KeThmT1F0NHdpR2Ryd3pBRjg1a01CWWRTQzVRc2o2M0tmbE4yS0M0LWR0N2RKUFo2WVY5aE9JcVVjbWZSd29DSkdRZmN3UzB4bUdmak1vcno5NExyMXFENlBzRGpzYlVMaWczakZ6cDF2aTVMZF91WlNwSmFMRXRzclREaFh4RTdISms2UGZKN3RCSlF3dXRfQXJtNWVuOXhkMTB1dzdaMndQVHBjVWlBdGJYV1pyQmxGU1VkLVFwMHdZQTg2NmxPNS04d296OGln0gHkAUFVX3lxTE0xcDZWNFZDbm1Xb3V4TTd3eWNxR2dzWEpWeEdTTUpVQTYyYklKU3NKTXF6TUZsWVRNZkNuTktrTnZqdmR3R2ptRmdpZjJMcTIwSXEtUkpPTW9JR3U0bXY5aG5xS2p5RkcwcW8tdnJ3NTNiaGtjTl9yd0pSc284Y0tqOTZxazhYcFhyMWMzMDE1UHRacTg0UGFlSkNQNDZaNjM4dy1VaTYxUDNYdnY4YzViYXV6N2FqdUkzSkV5ZmxKQXRNcVJZU2ZFV0oycFlYMGxQeTFKRS1TWnkxQURBdFlTdjlVSg?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "3cd03027613fa0d8",
-   "titulo": "La RFHE aprueba las sedes de los Campeonatos de España de 2027",
-   "resumen": "",
-   "fecha": "2026-12-17T08:39:00+00:00",
-   "area": "ecuestre",
-   "ambito": "nacional",
-   "fuente": "Ecuestre",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPazg2VHVteDk1aU0xd2JrWU9ZaFR3QWp2WW9Fb0ZJVFp4MGdMSXBSN1FicWtEVmhQQkM5MnFfQWFlaTN0V25Tc01WVWdHdElHUmJVeHFURXZKa3VWeEZ2b25RY2VhcDRQalFXOHYxZ3plZXFkaHZjSWhWZmh3aFdaZkdtZGl4dkRPTUFRU1d1V0ZiZkppUG5yd0NwRW1QUlhwNThGVWJFODMtdw?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "0e1fc678d31587f5",
-   "titulo": "Un tractor repleto de luces ilumina la Navidad en Mar",
-   "resumen": "",
-   "fecha": "2026-12-17T08:00:00+00:00",
-   "area": "maquinaria",
-   "ambito": "cantabria",
-   "fuente": "El Diario Montañés",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUnJybUNjZUViVEJGQ2IyR1AxLTBvNXY0UmoyMFJMeDl0aUtEX1dkd211eHZ2SDdtWDZ6QzFGaTNqWnEtbENvRjFjX05tQ0NXRTluaUpOVTZKaGViZG1GLUltZEpVVWRqTUVjd2hMcW1XZ3N3bHJmS2U0UVdwakY5V24tOEVncmJqRnd3VzduSmQwR3BpbGk4Smp1Ql9UMk15TFJuWUF1RWwtQQ?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "0a3de7a3d2469788",
-   "titulo": "Un lobo aparece de noche junto a las viviendas de Oseja de Sajambre mientras Cantabria anuncia que pedirá extraer dos ejemplares en Picos de Europa",
-   "resumen": "",
-   "fecha": "2026-12-17T07:58:00+00:00",
-   "area": "forestal",
-   "ambito": "cantabria",
-   "fuente": "Club de Caza",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3S0VzdzRyOFlhS0VJU1oxYlVCeHlvOVA0VlNSNlFMT3BvUldDYWQ0LXpHaFJGcmdrUW9IZFk1RmxHMTMtWGhpc1JWcVdDeWFRWkVYQy1n0gFaQVVfeXFMTm1CY2VlTHlzcHNnbllMZlc1RU9ObDgxYkx6UmIydnprb205VFpXMEVyY29vSUpFQ0Z4cVpvYk9SeW42a2pwMXgzaktNYmZRTGRMZ2dHQnhzWk13?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "fe17b1156192613f",
-   "titulo": "FADEMUR y ADAMO se unen para mejorar la conectividad y la seguridad digital de las mujeres rurales favoreciendo el acceso a servicios",
-   "resumen": "La Federación de Asociaciones de Mujeres Rurales (Fademur) y la compañía de telecomunicaciones ADAMO han alcanzado un acuerdo de colaboración para impulsar la conectividad y las competencias digitales en el medio rural, facilitando el acceso a servicios de…",
-   "fecha": "2026-12-17T07:51:53+00:00",
-   "area": "jardineria",
-   "ambito": "nacional",
-   "fuente": "Agroinformación",
-   "url": "https://agroinformacion.com/fademur-y-adamo-se-unen-para-mejorar-la-conectividad-y-la-seguridad-digital-de-las-mujeres-rurales-favoreciendo-el-acceso-a-servicios/",
-   "imagen": null
-  },
-  {
-   "id": "765884efee14ed26",
-   "titulo": "Tractores pequeños de segunda mano: precios reales en 2026",
-   "resumen": "",
-   "fecha": "2026-12-17T07:23:58+00:00",
-   "area": "maquinaria",
-   "ambito": "nacional",
-   "fuente": "Cocampo",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13N19NUl9FV0QyRlVRWmJ0dm1jb0RBSWgyWmMtMmdHTjcyTm80clQ3cDl5NF9QdlBfUHdxSUxISHBDWUtJbkRPTFpGTGpac0xFeTRhWl81ZzBadlhmMlFPTElyMlNONXRzY0g0dXNmaS1zLXNKSFFSeFplVnpPRGs?oc=5",
    "imagen": null
   },
   {
