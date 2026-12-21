@@ -5,8 +5,498 @@
   <link>https://manuelhacs.github.io/cifp_noticias/</link>
   <description>Actualidad agraria, ganadera, forestal y agroalimentaria para el CIFP La Granja, Cantabria y España.</description>
   <language>es-ES</language>
-  <lastBuildDate>Sun, 20 Dec 2026 20:34:24 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 12:57:59 +0000</lastBuildDate>
   <atom:link href="https://manuelhacs.github.io/cifp_noticias/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+   <title>La industria alimentaria española se sitúa entre las diez más tecnificadas de Europa</title>
+   <link>https://news.google.com/rss/articles/CBMi9AFBVV95cUxQLU5TN2NraUx3RmxqR2JJUUNVRnRxYzMyMjBVb1pSVHVhcFM5X3Z6YkVDd2xnSjhDUEE1Z19Zd0N4ZkVnVG9OSlJHdTNTVTEzNG1FU1o3TjVDcFVfdVViMFdyZTVZbVBjWTFhZ1RhdTZjOHBQellVTGNkU0pWWlVpSjFXUlhiMmZrZ3pacWpmRzdXS3F6MEdlal94NG85X2w3TmExUzU3bGl5MjlLUWZEY3V0YUVxNF81RG1VWUxZY2lhclhxamhrYUw0TzFLMlJ1ZU1sQ2o0b2RaMDZLUXlEZm5nZTNBdzBpZWdMbm91RkhmY2hM?oc=5</link>
+   <guid isPermaLink="false">8728607e6366f43e</guid>
+   <pubDate>Mon, 21 Dec 2026 12:29:22 +0000</pubDate>
+   <category>Industrias alimentarias (lácteos)</category>
+   <category>Nacional</category>
+   <source url="https://news.google.com/rss/articles/CBMi9AFBVV95cUxQLU5TN2NraUx3RmxqR2JJUUNVRnRxYzMyMjBVb1pSVHVhcFM5X3Z6YkVDd2xnSjhDUEE1Z19Zd0N4ZkVnVG9OSlJHdTNTVTEzNG1FU1o3TjVDcFVfdVViMFdyZTVZbVBjWTFhZ1RhdTZjOHBQellVTGNkU0pWWlVpSjFXUlhiMmZrZ3pacWpmRzdXS3F6MEdlal94NG85X2w3TmExUzU3bGl5MjlLUWZEY3V0YUVxNF81RG1VWUxZY2lhclhxamhrYUw0TzFLMlJ1ZU1sQ2o0b2RaMDZLUXlEZm5nZTNBdzBpZWdMbm91RkhmY2hM?oc=5">Revista infoRETAIL</source>
+   <description>Revista infoRETAIL · Nacional</description>
+  </item>
+  <item>
+   <title>El Gobierno de Cantabria ampliará la "emergencia cinegética" e intensificará el control de la población de jabalíes en Liébana</title>
+   <link>https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNmQxOUl6X3kxRXh0WHc4N3BNYzZ4Yy1oUm9mRlFrNm1LQTFhOTdzQllrVHh5TC1pdVA1X1hTZWlOQzM3ZHcxb0xfa1JMZnZfOWlxS180Rkh2TnA0dlQxNlFyNHBDUV9Ubm1hXzl4aktNcURMUzVnS1E4dU05TjJ3QXE0R1BtX2RGUzZ1bHhkdk5Nam16ZkNHQ0FYWUNTbjNfVjNGb1c2dGw1c2kzS2hvUDhHTEMxX0NlX3hSQlZ4Q2lXWi0zYkcxVllDWUVmYVNHbUVlQW1yYTlhcktpWEE?oc=5</link>
+   <guid isPermaLink="false">b2b8a07c5e720765</guid>
+   <pubDate>Mon, 21 Dec 2026 12:27:18 +0000</pubDate>
+   <category>Ganadería y sanidad animal</category>
+   <category>Cantabria</category>
+   <source url="https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNmQxOUl6X3kxRXh0WHc4N3BNYzZ4Yy1oUm9mRlFrNm1LQTFhOTdzQllrVHh5TC1pdVA1X1hTZWlOQzM3ZHcxb0xfa1JMZnZfOWlxS180Rkh2TnA0dlQxNlFyNHBDUV9Ubm1hXzl4aktNcURMUzVnS1E4dU05TjJ3QXE0R1BtX2RGUzZ1bHhkdk5Nam16ZkNHQ0FYWUNTbjNfVjNGb1c2dGw1c2kzS2hvUDhHTEMxX0NlX3hSQlZ4Q2lXWi0zYkcxVllDWUVmYVNHbUVlQW1yYTlhcktpWEE?oc=5">Vive Campoo</source>
+   <description>Vive Campoo · Cantabria</description>
+  </item>
+  <item>
+   <title>Las obras de un taller ocupacional para formación en jardinería y labores agrícolas comenzarán en febrero</title>
+   <link>https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQlRaRU1ueEhlRGt5VWNNSTdiaHktUjByMVhPNjJvcHRIaEY1UElFbmlqWEV5N1JqTnpsSl9obHUySEgtS3ZNQjdvcXJKa29zbUE1TGVheGQySW45MnFMOW5kWm5zTmR1a3JMVzdKR1BJcnlpWm5NbkVXelVPRjQtT3RlQ2VHUGFqdkg1aGhJRUk0UVl2RFU2Y01OdnozWFRoZVl6TlJ5VXRwc3hZN05NRjQ2MkRJdUVETEYzWXQtcnB4MWlLd3NLdTh4UnA3RHJvdjBPRWNsRlJxU2Y0SFE?oc=5</link>
+   <guid isPermaLink="false">68fe1b3ad0ad616f</guid>
+   <pubDate>Mon, 21 Dec 2026 12:25:55 +0000</pubDate>
+   <category>Jardinería, floristería y paisajismo</category>
+   <category>Cantabria</category>
+   <source url="https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQlRaRU1ueEhlRGt5VWNNSTdiaHktUjByMVhPNjJvcHRIaEY1UElFbmlqWEV5N1JqTnpsSl9obHUySEgtS3ZNQjdvcXJKa29zbUE1TGVheGQySW45MnFMOW5kWm5zTmR1a3JMVzdKR1BJcnlpWm5NbkVXelVPRjQtT3RlQ2VHUGFqdkg1aGhJRUk0UVl2RFU2Y01OdnozWFRoZVl6TlJ5VXRwc3hZN05NRjQ2MkRJdUVETEYzWXQtcnB4MWlLd3NLdTh4UnA3RHJvdjBPRWNsRlJxU2Y0SFE?oc=5">Europa Press</source>
+   <description>Europa Press · Cantabria</description>
+  </item>
+  <item>
+   <title>La Universitat de Barcelona estrenará un grado en Agroecología con 40 plazas</title>
+   <link>https://news.google.com/rss/articles/CBMikAFBVV95cUxNMnR4TUFIb085ZV91ek5IQ1BhaUVLU1RudFhnUFNCTGFXT1NSalA3NWhaTzZfMWQ1Y3JKWEVOekRsUFV6SVZUbGdLZVJlcGppcXFkZzNxNEJIcHNHc2xRUG8yeG5xS1BRLXRiMVl4MkN1THVfZnl1alF0TTFLbjhJdzRHXzlsbjJFczZRYzJJcXU?oc=5</link>
+   <guid isPermaLink="false">97d58ff2813f225b</guid>
+   <pubDate>Mon, 21 Dec 2026 12:20:56 +0000</pubDate>
+   <category>Agricultura y agroecología</category>
+   <category>Nacional</category>
+   <source url="https://news.google.com/rss/articles/CBMikAFBVV95cUxNMnR4TUFIb085ZV91ek5IQ1BhaUVLU1RudFhnUFNCTGFXT1NSalA3NWhaTzZfMWQ1Y3JKWEVOekRsUFV6SVZUbGdLZVJlcGppcXFkZzNxNEJIcHNHc2xRUG8yeG5xS1BRLXRiMVl4MkN1THVfZnl1alF0TTFLbjhJdzRHXzlsbjJFczZRYzJJcXU?oc=5">Bio Eco Actual</source>
+   <description>Bio Eco Actual · Nacional</description>
+  </item>
+  <item>
+   <title>Cantabria ampliará un año el control del jabalí en Liébana al detectarse tuberculosis en un 30% de estos animales</title>
+   <link>https://news.google.com/rss/articles/CBMiywFBVV95cUxNNmpaOXluaVhWLW1td3RxQjdLNWs2c0ZNMWdBbDYydWlrcDZvR0hpczBnZ2szTk56R1RkQjJ4THJydUlGb2dicXo5dWVydzlObU5qT2pzVUk0ak5qRE12cUhmcGhiQjVoUTVRR0JrTXI3U25UYmRiU19WRGQtZ2hjUDlJWmQ1MUU4VTB5RUhBVnVsWVEwMi1EOVVsSXI1WndBZks1VjVxNUtXUVFWRk9DRVVkdDQ5R21GTUhjaDFiOVNyUTh1REt2VVQ4NNIB0AFBVV95cUxQdGxhX0lHdURDQTNjMVY5NG80bDhxRE12UjVtN1oxM2lzd2d3VkZySFFjSkJlZ2pkQXVoTmgyT1BwMTZRZFM5Wm5PQ2g3clAydUJtLXR5QlJLdkMxek5DNnpjZDVFbDAxWEVLeUJsNlBJVHNPem8tSXlvRWJyQzljNjV3S1hjVXZiOGh2ZmwwN2tJUm5odlJaZGJ1THhPTk5aS1B6TmJGUm9UWk5EblRiOTk2RXM3R2xPVkktV0ZQNTY3cWx5MTkxVzY5R2N2ZjZI?oc=5</link>
+   <guid isPermaLink="false">b640202bd7853c23</guid>
+   <pubDate>Mon, 21 Dec 2026 12:19:51 +0000</pubDate>
+   <category>Ganadería y sanidad animal</category>
+   <category>Cantabria</category>
+   <source url="https://news.google.com/rss/articles/CBMiywFBVV95cUxNNmpaOXluaVhWLW1td3RxQjdLNWs2c0ZNMWdBbDYydWlrcDZvR0hpczBnZ2szTk56R1RkQjJ4THJydUlGb2dicXo5dWVydzlObU5qT2pzVUk0ak5qRE12cUhmcGhiQjVoUTVRR0JrTXI3U25UYmRiU19WRGQtZ2hjUDlJWmQ1MUU4VTB5RUhBVnVsWVEwMi1EOVVsSXI1WndBZks1VjVxNUtXUVFWRk9DRVVkdDQ5R21GTUhjaDFiOVNyUTh1REt2VVQ4NNIB0AFBVV95cUxQdGxhX0lHdURDQTNjMVY5NG80bDhxRE12UjVtN1oxM2lzd2d3VkZySFFjSkJlZ2pkQXVoTmgyT1BwMTZRZFM5Wm5PQ2g3clAydUJtLXR5QlJLdkMxek5DNnpjZDVFbDAxWEVLeUJsNlBJVHNPem8tSXlvRWJyQzljNjV3S1hjVXZiOGh2ZmwwN2tJUm5odlJaZGJ1THhPTk5aS1B6TmJGUm9UWk5EblRiOTk2RXM3R2xPVkktV0ZQNTY3cWx5MTkxVzY5R2N2ZjZI?oc=5">elDiario.es</source>
+   <description>elDiario.es · Cantabria</description>
+  </item>
+  <item>
+   <title>Desarticulado un grupo que vendió 8,5 millones de kilos de ajos y cebollas como ecológicos</title>
+   <link>https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSWdsRFBYTVZTOGlTNXZGeGw1N1FVTjYxdnIxdzR0Z01sbkFjUnBlUlI4Zk1Ec3REaVBsbGNQc2pFSkxuZ0oxYkRsMTBFZ1J3MU9YYy1RdFlnTExmOEswaDFaWThaTkxFRC1VQVNObDN4U1N3M1RQd1dMWG9QOXdic3VaU1lEM25ickVfMVU2MEFfZGk0d3ZtOXhBWjBURDk2TXhzS2p6Uy1GUFdTMExRSDhQYkJyQXdtdnEtMXd2Mzllc29RZ3R3bXJFN0lPSUdPb2VyNUZBMnHSAfMBQVVfeXFMUFN6YUEwMTBLeXgza3JfcXVycDJiR0RpYnJ1cHV5Nmg3b3ZlVGJpNWZMcGl4WUprX25mM2MwX01ELThDaXJPNkM1SHl5a2ZScHRNT0hLVmtDUVBXYThHSWYyWTFZdFZLQ2w5YkNLdUJmNXFGM3N4TUJJaEZUVGtOYkFsdnRkalByWjJHR2w3RGtlcklMZXZ4NG9TRURIVnlQcUg1bTdzZ3o0Q0tLam9EV0dhczJIVmVGbFFEY3ZCTzZjOXhwNXZHQ0VqX2NqZkZLZEpqbzRKbFhTN19UZ1dRTVpOX1huZU93aXFidElrMWZJa2RB?oc=5</link>
+   <guid isPermaLink="false">7065a06b76e633db</guid>
+   <pubDate>Mon, 21 Dec 2026 12:19:00 +0000</pubDate>
+   <category>Agricultura y agroecología</category>
+   <category>Nacional</category>
+   <source url="https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSWdsRFBYTVZTOGlTNXZGeGw1N1FVTjYxdnIxdzR0Z01sbkFjUnBlUlI4Zk1Ec3REaVBsbGNQc2pFSkxuZ0oxYkRsMTBFZ1J3MU9YYy1RdFlnTExmOEswaDFaWThaTkxFRC1VQVNObDN4U1N3M1RQd1dMWG9QOXdic3VaU1lEM25ickVfMVU2MEFfZGk0d3ZtOXhBWjBURDk2TXhzS2p6Uy1GUFdTMExRSDhQYkJyQXdtdnEtMXd2Mzllc29RZ3R3bXJFN0lPSUdPb2VyNUZBMnHSAfMBQVVfeXFMUFN6YUEwMTBLeXgza3JfcXVycDJiR0RpYnJ1cHV5Nmg3b3ZlVGJpNWZMcGl4WUprX25mM2MwX01ELThDaXJPNkM1SHl5a2ZScHRNT0hLVmtDUVBXYThHSWYyWTFZdFZLQ2w5YkNLdUJmNXFGM3N4TUJJaEZUVGtOYkFsdnRkalByWjJHR2w3RGtlcklMZXZ4NG9TRURIVnlQcUg1bTdzZ3o0Q0tLam9EV0dhczJIVmVGbFFEY3ZCTzZjOXhwNXZHQ0VqX2NqZkZLZEpqbzRKbFhTN19UZ1dRTVpOX1huZU93aXFidElrMWZJa2RB?oc=5">Infobae</source>
+   <description>Infobae · Nacional</description>
+  </item>
+  <item>
+   <title>“El reto es aumentar la proteína de los lácteos, pero sin que pierdan su sabor y textura tradicional”</title>
+   <link>https://news.google.com/rss/articles/CBMixAFBVV95cUxNbk5rTFpEMlZVOEpSWUhyY0lmS1NxZm5pRXNGTVJhbmI3X2VkT3U0VVhVNWd4T3Z4cmpQUFdwdV9xRktEdm5nd2d6Mk1TODZRblkzX3IxXzdsVlp4ZWh1Z0VHU0tXaFBuX3hPbTRWUzJBS2JYVEtPSEpCOVFRbkd1dEw2eWh1UTY2Q2pWUk0yQUsxLVZWYzF6dFZkekdJTFY0UVU1QUE4bWtJVTFYcUE2eG5BVmd1TUkyWUM0U2VRN08yTUNB?oc=5</link>
+   <guid isPermaLink="false">2d5b22a9e47a35fb</guid>
+   <pubDate>Mon, 21 Dec 2026 12:09:51 +0000</pubDate>
+   <category>Industrias alimentarias (lácteos)</category>
+   <category>Nacional</category>
+   <source url="https://news.google.com/rss/articles/CBMixAFBVV95cUxNbk5rTFpEMlZVOEpSWUhyY0lmS1NxZm5pRXNGTVJhbmI3X2VkT3U0VVhVNWd4T3Z4cmpQUFdwdV9xRktEdm5nd2d6Mk1TODZRblkzX3IxXzdsVlp4ZWh1Z0VHU0tXaFBuX3hPbTRWUzJBS2JYVEtPSEpCOVFRbkd1dEw2eWh1UTY2Q2pWUk0yQUsxLVZWYzF6dFZkekdJTFY0UVU1QUE4bWtJVTFYcUE2eG5BVmd1TUkyWUM0U2VRN08yTUNB?oc=5">Campo Galego</source>
+   <description>Campo Galego · Nacional</description>
+  </item>
+  <item>
+   <title>El Gobierno extiende un mes la ayuda extraordinaria al gasóleo agrícola</title>
+   <link>https://efeagro.com/ayuda-gasoleo-agricola-enero/</link>
+   <guid isPermaLink="false">e67c850a28355150</guid>
+   <pubDate>Mon, 21 Dec 2026 12:02:54 +0000</pubDate>
+   <category>Agricultura y agroecología</category>
+   <category>Nacional</category>
+   <source url="https://efeagro.com/ayuda-gasoleo-agricola-enero/">EFEAgro</source>
+   <description>El Gobierno en funciones ha aprobado este lunes extender un mes, hasta finales de enero de 2027, la ayuda extraordinaria al gasóleo consumido por los productores agrarios, que vencía el 31 de diciembre.</description>
+  </item>
+  <item>
+   <title>BioGraphy pone cara a los productores de manzanas ecológicas de Val Venosta</title>
+   <link>https://news.google.com/rss/articles/CBMiigFBVV95cUxQVEVILVZyUDVYcG1tV251dDlnd3M5ODJnUm93M0Z3RXBnLTBMOFg3ZHhhU0l3SUtoS1NpZllQZFhpa3dTYWZoX2dDYmkxYmczbk5KQXc3VUNHVzVVTDd4OFpyV0xkakZRcmRaQUZsLWVwQnVNSl9jeUVla2RqQm5aREd1aXFnbHVOcGc?oc=5</link>
+   <guid isPermaLink="false">0dbf14c772e3d943</guid>
+   <pubDate>Mon, 21 Dec 2026 12:01:52 +0000</pubDate>
+   <category>Agricultura y agroecología</category>
+   <category>Nacional</category>
+   <source url="https://news.google.com/rss/articles/CBMiigFBVV95cUxQVEVILVZyUDVYcG1tV251dDlnd3M5ODJnUm93M0Z3RXBnLTBMOFg3ZHhhU0l3SUtoS1NpZllQZFhpa3dTYWZoX2dDYmkxYmczbk5KQXc3VUNHVzVVTDd4OFpyV0xkakZRcmRaQUZsLWVwQnVNSl9jeUVla2RqQm5aREd1aXFnbHVOcGc?oc=5">Bio Eco Actual</source>
+   <description>Bio Eco Actual · Nacional</description>
+  </item>
+  <item>
+   <title>Las ayudas de la Xunta para prevenir los ataques de lobo pueden solicitarse desde este martes</title>
+   <link>https://news.google.com/rss/articles/CBMizwFBVV95cUxPYkdORjR6R09mOWVkVkI2OHJuNGdrRVhyTFpVM2lzd3FkLVpFVDBnUGtkSEZiSFlua1FBRVV2cG5XR3huNXFOcHlFSHFmOExRQjNQNWlMQUZiNDZ4VVBpenZiSS1iZ1lYcGU3NVgwVmZOeWRrUHdzYjM3bnZTRUpwcFBnZFVHZGRUUnYzbkNyQWNkd21ITFllaXZNcktIVl9xcld6czZuLVBJLUFjOTBnZEE0MzdVMXI2U1hPamR3VDhtRVc1WF9iNkVKdWtjQnM?oc=5</link>
+   <guid isPermaLink="false">03bf0eca28f0ab7a</guid>
+   <pubDate>Mon, 21 Dec 2026 11:53:19 +0000</pubDate>
+   <category>Forestal y medio natural</category>
+   <category>Cantabria</category>
+   <source url="https://news.google.com/rss/articles/CBMizwFBVV95cUxPYkdORjR6R09mOWVkVkI2OHJuNGdrRVhyTFpVM2lzd3FkLVpFVDBnUGtkSEZiSFlua1FBRVV2cG5XR3huNXFOcHlFSHFmOExRQjNQNWlMQUZiNDZ4VVBpenZiSS1iZ1lYcGU3NVgwVmZOeWRrUHdzYjM3bnZTRUpwcFBnZFVHZGRUUnYzbkNyQWNkd21ITFllaXZNcktIVl9xcld6czZuLVBJLUFjOTBnZEE0MzdVMXI2U1hPamR3VDhtRVc1WF9iNkVKdWtjQnM?oc=5">Europa Press</source>
+   <description>Europa Press · Cantabria</description>
+  </item>
+  <item>
+   <title>La industria alimentaria española, entre las más tecnificadas</title>
+   <link>https://news.google.com/rss/articles/CBMibkFVX3lxTFB3UDJMVV81RUJ0UWRCSlAtNS05WFFEbE0yLVN5eE9HVmhmdXljWGRLNGEzcUJaMU1UM0FKOU9HSF96VWlKdGlEY01iRXZqZ09CREpXbkNmLW9IRUg5VnJxSUhlSDRxRW11bWVoNHZn?oc=5</link>
+   <guid isPermaLink="false">2bc45277d793da9f</guid>
+   <pubDate>Mon, 21 Dec 2026 11:45:33 +0000</pubDate>
+   <category>Industrias alimentarias (lácteos)</category>
+   <category>Nacional</category>
+   <source url="https://news.google.com/rss/articles/CBMibkFVX3lxTFB3UDJMVV81RUJ0UWRCSlAtNS05WFFEbE0yLVN5eE9HVmhmdXljWGRLNGEzcUJaMU1UM0FKOU9HSF96VWlKdGlEY01iRXZqZ09CREpXbkNmLW9IRUg5VnJxSUhlSDRxRW11bWVoNHZn?oc=5">EFEAgro</source>
+   <description>EFEAgro · Nacional</description>
+  </item>
+  <item>
+   <title>La alerta por venta de productos con semillas tóxicas se amplía a tres nuevos países</title>
+   <link>https://efeagro.com/alerta-productos-semillas-toxicas/</link>
+   <guid isPermaLink="false">bd86d489b5948b76</guid>
+   <pubDate>Mon, 21 Dec 2026 11:44:14 +0000</pubDate>
+   <category>Agricultura y agroecología</category>
+   <category>Nacional</category>
+   <source url="https://efeagro.com/alerta-productos-semillas-toxicas/">EFEAgro</source>
+   <description>La Comisión Europea ha informado de que la alerta iniciada por la distribución de patés, pimienta y sal marina procedente de España, pero con materia prima de Brasil, por presencia de semillas tóxicas de la planta "Abrus precatorius" se amplía a Francia…</description>
+  </item>
+  <item>
+   <title>La industria alimentaria en España está más tecnificada que la media europea</title>
+   <link>https://efeagro.com/industria-alimentaria-espana-tecnificada/</link>
+   <guid isPermaLink="false">fd96fecc68136f81</guid>
+   <pubDate>Mon, 21 Dec 2026 11:43:39 +0000</pubDate>
+   <category>Industrias alimentarias (lácteos)</category>
+   <category>Nacional</category>
+   <source url="https://efeagro.com/industria-alimentaria-espana-tecnificada/">EFEAgro</source>
+   <description>La industria española de alimentación y bebidas supera la media europea en cuanto a su nivel de tecnificación y se encuentra entre los diez más tecnificados de los países europeos, por delante de Italia, Francia o Alemania, según FIAB.</description>
+  </item>
+  <item>
+   <title>Cantabria representará a las comunidades autónomas en el Consejo de Pesca de la UE en 2027</title>
+   <link>https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWWd3SmV4NzRkZG54SER2M25ZUXpYS1E5OEwxVFhkQnlicjBEdzFzOUNGcWlyMlJqZFpLanZGMXFMdHpEOGNSSGU2R1BIbXdDYWM0akFMYUJhQUNnZkN4anZqd1RwT3V0S3NGYTJsbWYwSHEwcjZXdHpiRl83SGR1UGR3RFhaMzhDU2VrMTVRSnZQbzhCUjc2Wm9BZHY4cmh2Wnk1V0J1TmpPYmpRanZZRldBQ1VVcTZmMG5RZ1BHODVJQWpFSm5pcjFuZFh5d3lTblg5c2I2WkLSAd4BQVVfeXFMT1pKWDlMSG9wZkJXRXZIc21fRDhXTnFoOGoxY05UNlFiY01JblJWVWdrQ3c5d3paWVZhMDl0clhxakZoUUNFakhwR0NDYXdTS0xFOS1iRFo5RGZ3VXlBU2YyS3p4Nmk5WC1yLWxtZWozSl9sVjFhTm5QcHFfbWZQU0ljVDE5WkFSR0l3T0J2alQ3REo1eFBPQnVqSFJtMFVOY3FKVHhBZUZkVWp4NHFnZkk2ZE5tZ240WGJjT3Z2V2RoMTV6VDNyR2I5dTRQMzU2b01ibjcwWHE0U1l5OTZB?oc=5</link>
+   <guid isPermaLink="false">5cc705baa1fd44cb</guid>
+   <pubDate>Mon, 21 Dec 2026 11:32:47 +0000</pubDate>
+   <category>Agricultura y agroecología</category>
+   <category>Cantabria</category>
+   <source url="https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWWd3SmV4NzRkZG54SER2M25ZUXpYS1E5OEwxVFhkQnlicjBEdzFzOUNGcWlyMlJqZFpLanZGMXFMdHpEOGNSSGU2R1BIbXdDYWM0akFMYUJhQUNnZkN4anZqd1RwT3V0S3NGYTJsbWYwSHEwcjZXdHpiRl83SGR1UGR3RFhaMzhDU2VrMTVRSnZQbzhCUjc2Wm9BZHY4cmh2Wnk1V0J1TmpPYmpRanZZRldBQ1VVcTZmMG5RZ1BHODVJQWpFSm5pcjFuZFh5d3lTblg5c2I2WkLSAd4BQVVfeXFMT1pKWDlMSG9wZkJXRXZIc21fRDhXTnFoOGoxY05UNlFiY01JblJWVWdrQ3c5d3paWVZhMDl0clhxakZoUUNFakhwR0NDYXdTS0xFOS1iRFo5RGZ3VXlBU2YyS3p4Nmk5WC1yLWxtZWozSl9sVjFhTm5QcHFfbWZQU0ljVDE5WkFSR0l3T0J2alQ3REo1eFBPQnVqSFJtMFVOY3FKVHhBZUZkVWp4NHFnZkk2ZE5tZ240WGJjT3Z2V2RoMTV6VDNyR2I5dTRQMzU2b01ibjcwWHE0U1l5OTZB?oc=5">Demócrata</source>
+   <description>Demócrata · Cantabria</description>
+  </item>
+  <item>
+   <title>La industria alimentaria española aspira a situarse entre las cinco más competitivas de Europa mediante la tecnificación</title>
+   <link>https://news.google.com/rss/articles/CBMimwFBVV95cUxPSVpoZmZDbjdpdjFVdkVHbjJzR0hUTGpSNllmcjFVUGNWak1xTnB4YWhFQ0xwcHVKNlRoYkFsdkJnMGlLc21VanhXampWeENHNF9selZfd3d3aF9UVGNOb01FZnMtN3Z5THB6SnllU1dEV3VrYXlvczRTb1M4eFQ1OXJPTXhwZTRBUm9Nci1BNThtV2pLZ0o3VVdRUQ?oc=5</link>
+   <guid isPermaLink="false">924ef24f98f0c67b</guid>
+   <pubDate>Mon, 21 Dec 2026 11:30:38 +0000</pubDate>
+   <category>Industrias alimentarias (lácteos)</category>
+   <category>Nacional</category>
+   <source url="https://news.google.com/rss/articles/CBMimwFBVV95cUxPSVpoZmZDbjdpdjFVdkVHbjJzR0hUTGpSNllmcjFVUGNWak1xTnB4YWhFQ0xwcHVKNlRoYkFsdkJnMGlLc21VanhXampWeENHNF9selZfd3d3aF9UVGNOb01FZnMtN3Z5THB6SnllU1dEV3VrYXlvczRTb1M4eFQ1OXJPTXhwZTRBUm9Nci1BNThtV2pLZ0o3VVdRUQ?oc=5">Retail Actual</source>
+   <description>Retail Actual · Nacional</description>
+  </item>
+  <item>
+   <title>Las embarazadas reciben poca información sobre cómo consumir pescado de forma segura</title>
+   <link>https://news.google.com/rss/articles/CBMixAFBVV95cUxPcmJHX1FtOElLZUMyQU1FYzkwS2hpTElpajBHSEtVNkVyUS1yQXYxaU1nS3VTMUpneC1BWVhfemFLVUlka21hWDd4YUFIMFRYb2N0RTJic20tNnpDVVNEWEI1TmpPQThmVmtFWmc1VkRjOGpCWS0yaXZRUVJoVW1PYmZaMEFBQ0p2WGVtNkpyV01rQndVb1FBNTZuZjhuSmdWbW1NcENhcVo5LXNsdmtXTFNoVEFvbkNDMm5ZNk5FV2dreTI5?oc=5</link>
+   <guid isPermaLink="false">b9b0ddd8aee6ab25</guid>
+   <pubDate>Mon, 21 Dec 2026 10:56:04 +0000</pubDate>
+   <category>Química y salud ambiental</category>
+   <category>Nacional</category>
+   <source url="https://news.google.com/rss/articles/CBMixAFBVV95cUxPcmJHX1FtOElLZUMyQU1FYzkwS2hpTElpajBHSEtVNkVyUS1yQXYxaU1nS3VTMUpneC1BWVhfemFLVUlka21hWDd4YUFIMFRYb2N0RTJic20tNnpDVVNEWEI1TmpPQThmVmtFWmc1VkRjOGpCWS0yaXZRUVJoVW1PYmZaMEFBQ0p2WGVtNkpyV01rQndVb1FBNTZuZjhuSmdWbW1NcENhcVo5LXNsdmtXTFNoVEFvbkNDMm5ZNk5FV2dreTI5?oc=5">Infosalus</source>
+   <description>Infosalus · Nacional</description>
+  </item>
+  <item>
+   <title>Cantabria ampliará la emergencia cinegética e intensificará el control de jabalíes ante la elevada incidencia tuberculosis bovina</title>
+   <link>https://news.google.com/rss/articles/CBMi6gFBVV95cUxOaWh3MXlnaUR2VWpBNFRHU3JRelhUd1FSNDQtR3dpaEkwMHpiVl93NkJiNUxHUTEwUWlaOUl1XzBOU1l0YUN3Yk1NeXBpSEJEbEdnSVZabktKQ2cyODg5a1VnLXJSUlBkZU5oVHBzR2luUXgyU1RoMklEcnhfdExTdTc0cnJmWnFEb0dmNzBmMXNlRk96SmhxeVB6ZkFxakZqVWFLdWFzMl9VWmN5QmlhNnliblZ4YmpYNDM3aWJiSlZkM1UwTUY0Z280MVViYmVFcHFNUDlSVER6dTBISWs5aGhMR0lxR1BkUUHSAe8BQVVfeXFMT2RuYjNpYlBDeElBZ0lDNjh4TGlOTm1mNnR4RTdfRUh0V1ctOUF2YVhIY2JCbzJ2bFpINEZfRnhncHUwaUZQZGgtWFRmM2JZT3JMcjd1MEwwQ0hmcjJBNTdvOUVIYWttZWlFS3hhVmtPTS1IeTFndVNJcGJpUzlWdl9GWG0yb3B1MmJ2Z1JiVjM2TTJLazk3ekx5ai1PcUZYYkx1TFhpLUNpaC04SDJOSGM5ZlFtZnBiOEQ5MjVDeEp5MGQ5VnlXaDQ1d0tqTVJpX19xczlvUGJfbEJZZmViZlZhU1NweWNtRDBBOEJVcm8?oc=5</link>
+   <guid isPermaLink="false">5cbd422726f8f4b6</guid>
+   <pubDate>Mon, 21 Dec 2026 10:39:00 +0000</pubDate>
+   <category>Ganadería y sanidad animal</category>
+   <category>Cantabria</category>
+   <source url="https://news.google.com/rss/articles/CBMi6gFBVV95cUxOaWh3MXlnaUR2VWpBNFRHU3JRelhUd1FSNDQtR3dpaEkwMHpiVl93NkJiNUxHUTEwUWlaOUl1XzBOU1l0YUN3Yk1NeXBpSEJEbEdnSVZabktKQ2cyODg5a1VnLXJSUlBkZU5oVHBzR2luUXgyU1RoMklEcnhfdExTdTc0cnJmWnFEb0dmNzBmMXNlRk96SmhxeVB6ZkFxakZqVWFLdWFzMl9VWmN5QmlhNnliblZ4YmpYNDM3aWJiSlZkM1UwTUY0Z280MVViYmVFcHFNUDlSVER6dTBISWs5aGhMR0lxR1BkUUHSAe8BQVVfeXFMT2RuYjNpYlBDeElBZ0lDNjh4TGlOTm1mNnR4RTdfRUh0V1ctOUF2YVhIY2JCbzJ2bFpINEZfRnhncHUwaUZQZGgtWFRmM2JZT3JMcjd1MEwwQ0hmcjJBNTdvOUVIYWttZWlFS3hhVmtPTS1IeTFndVNJcGJpUzlWdl9GWG0yb3B1MmJ2Z1JiVjM2TTJLazk3ekx5ai1PcUZYYkx1TFhpLUNpaC04SDJOSGM5ZlFtZnBiOEQ5MjVDeEp5MGQ5VnlXaDQ1d0tqTVJpX19xczlvUGJfbEJZZmViZlZhU1NweWNtRDBBOEJVcm8?oc=5">Animal’s Health</source>
+   <description>Animal’s Health · Cantabria</description>
+  </item>
+  <item>
+   <title>UPA apuesta por una política de sanidad animal pública que dé seguridad y confianza y que se sustente sobre la base de criterios técnicos</title>
+   <link>https://agroinformacion.com/upa-apuesta-por-una-politica-de-sanidad-animal-publica-que-de-seguridad-y-confianza-y-que-se-sustente-sobre-la-base-de-criterios-tecnicos/</link>
+   <guid isPermaLink="false">a0841bc4dd8caaea</guid>
+   <pubDate>Mon, 21 Dec 2026 10:20:51 +0000</pubDate>
+   <category>Agricultura y agroecología</category>
+   <category>Nacional</category>
+   <source url="https://agroinformacion.com/upa-apuesta-por-una-politica-de-sanidad-animal-publica-que-de-seguridad-y-confianza-y-que-se-sustente-sobre-la-base-de-criterios-tecnicos/">Agroinformación</source>
+   <description>Ante la divergencia de posturas ante el nuevo protocolo de saneamiento ganadero, la Unión de Pequeños Agricultores y Ganaderos (UPA) ha salido de nuevo al paso para dejar claro que el objetivo de la sanidad animal debe ser garantizar las óptimas condiciones…</description>
+  </item>
+  <item>
+   <title>Córdoba celebró su Copa de Navidad con Alta Escuela y Doma Vaquera</title>
+   <link>https://news.google.com/rss/articles/CBMipgFBVV95cUxOaVdLaGtMQ1JRbmFab0RaUXNsY2N1UnI3Um5SNDY5VUFDVUpxU3lpb2xTUldjSHVzX2FrSk9TRm5icFFnR0dzaHRuRDlXalhqTEtiYWRVRDlrNGZFc3dESjZoM0U3ZnM2NW9iS0t5WS0ySTR0VlQ0a1NJYTRvcFhBRlRLTm5XYlhLdWJaMm5yMU5KNV8zTlJ5YTQ2Q3A2QXlPeEZVTFpB?oc=5</link>
+   <guid isPermaLink="false">b620d0912fa9433b</guid>
+   <pubDate>Mon, 21 Dec 2026 10:20:24 +0000</pubDate>
+   <category>Actividades ecuestres</category>
+   <category>Nacional</category>
+   <source url="https://news.google.com/rss/articles/CBMipgFBVV95cUxOaVdLaGtMQ1JRbmFab0RaUXNsY2N1UnI3Um5SNDY5VUFDVUpxU3lpb2xTUldjSHVzX2FrSk9TRm5icFFnR0dzaHRuRDlXalhqTEtiYWRVRDlrNGZFc3dESjZoM0U3ZnM2NW9iS0t5WS0ySTR0VlQ0a1NJYTRvcFhBRlRLTm5XYlhLdWJaMm5yMU5KNV8zTlJ5YTQ2Q3A2QXlPeEZVTFpB?oc=5">OcioCaballo</source>
+   <description>OcioCaballo · Nacional</description>
+  </item>
+  <item>
+   <title>La definición estadounidense de “ultraprocesado” amenaza con poner en jaque a los productos españoles con denominación de origen</title>
+   <link>https://news.google.com/rss/articles/CBMi_wFBVV95cUxQRFdqeUZpbGFMOWRzRm5YNnZNSEpkaDFscmxwZ2hna1Vnd09CT1VzUlRYRTBpZ2JTZFBVdnRnWk1iaE96ZDBnQ0ZsTkljVEtkTGJEWF9CQlU2R1dwdVZ0TXRBemI0eVFIUmk3UDNxckVhVG5WUENLN1NhdzdyNF9KMmpSV2loakNzQ1Q1dklGdV8zWGgwYWJQUnZKamp2ZnlQTk5KS3U2Y3dZSmJxQnNuek5xNWlDbjhESHVfM0Nfa3had1FfbTI4WGhVU0h1Q0JfWFhGRF8tbUlDcVo1TldpNThXSkV5OEZ3dEc1V1cwc0pnUjZuQXFfTnlGempZWHc?oc=5</link>
+   <guid isPermaLink="false">d93fcf66f6a51ee7</guid>
+   <pubDate>Mon, 21 Dec 2026 10:15:49 +0000</pubDate>
+   <category>Industrias alimentarias (lácteos)</category>
+   <category>Nacional</category>
+   <source url="https://news.google.com/rss/articles/CBMi_wFBVV95cUxQRFdqeUZpbGFMOWRzRm5YNnZNSEpkaDFscmxwZ2hna1Vnd09CT1VzUlRYRTBpZ2JTZFBVdnRnWk1iaE96ZDBnQ0ZsTkljVEtkTGJEWF9CQlU2R1dwdVZ0TXRBemI0eVFIUmk3UDNxckVhVG5WUENLN1NhdzdyNF9KMmpSV2loakNzQ1Q1dklGdV8zWGgwYWJQUnZKamp2ZnlQTk5KS3U2Y3dZSmJxQnNuek5xNWlDbjhESHVfM0Nfa3had1FfbTI4WGhVU0h1Q0JfWFhGRF8tbUlDcVo1TldpNThXSkV5OEZ3dEc1V1cwc0pnUjZuQXFfTnlGempZWHc?oc=5">La Nueva Crónica</source>
+   <description>La Nueva Crónica · Nacional</description>
+  </item>
+  <item>
+   <title>Un error del Ministerio deja muy reducidos los importes de la ayuda por las borrascas a comunidades de bienes y sociedades civiles</title>
+   <link>https://agroinformacion.com/un-error-del-ministerio-deja-muy-reducidos-los-importes-de-la-ayuda-por-las-borrascas-a-comunidades-de-bienes-y-sociedades-civiles/</link>
+   <guid isPermaLink="false">3e448a4d591489fd</guid>
+   <pubDate>Mon, 21 Dec 2026 10:04:04 +0000</pubDate>
+   <category>Agricultura y agroecología</category>
+   <category>Nacional</category>
+   <source url="https://agroinformacion.com/un-error-del-ministerio-deja-muy-reducidos-los-importes-de-la-ayuda-por-las-borrascas-a-comunidades-de-bienes-y-sociedades-civiles/">Agroinformación</source>
+   <description>ASAJA Córdoba muestra su indignación por el tercer listado de beneficiarios de la ayuda extraordinaria por el tren de borrascas, publicado el pasado viernes 18 de diciembre, ya que un error del Ministerio deja muy reducidos los importes de la ayuda a muchos…</description>
+  </item>
+  <item>
+   <title>La C. Valenciana impulsa las quemas prescritas como herramienta de prevención de incendios forestales y gestión sostenible de los montes</title>
+   <link>https://agroinformacion.com/la-c-valenciana-impulsa-las-quemas-prescritas-como-herramienta-de-prevencion-de-incendios-forestales-y-gestion-sostenible-de-los-montes/</link>
+   <guid isPermaLink="false">ff859f39749476b5</guid>
+   <pubDate>Mon, 21 Dec 2026 10:02:32 +0000</pubDate>
+   <category>Forestal y medio natural</category>
+   <category>Nacional</category>
+   <source url="https://agroinformacion.com/la-c-valenciana-impulsa-las-quemas-prescritas-como-herramienta-de-prevencion-de-incendios-forestales-y-gestion-sostenible-de-los-montes/">Agroinformación</source>
+   <description>La Generalitat valenciana avanza en el uso de las quemas prescritas como herramienta de gestión forestal para prevenir incendios de alta intensidad, mejorar la resiliencia de los ecosistemas y favorecer la biodiversidad con la ejecución de trabajos en…</description>
+  </item>
+  <item>
+   <title>Primera edición de los Premios LUZ VERDE Navarra</title>
+   <link>https://news.google.com/rss/articles/CBMi1AFBVV95cUxORm53b0thNEFZSnhJampIR0dxRGQ2eERwQW5IQ2h3X0NDZUFvTWxOQzdCdTNPcDNHdUlQMFdBZHdIekZpV3NPdmhIWXk1UXUwRFV1OTBFQ2FIbDIzLXcwWHlqRksyekgxaUkwNUJBajBJV1F5MEQxRUcyQTB5azl6Q2k1M2xsWGdpYzZ5czYwdzFsellWdWQ3MTBIbEQtb0NkQlB6NHE3Z3k3d3hNOUEyWWRfOXAxU0NKVmhrQ1JyeWZVSDZYZ1lOZzJwYm9VU1B3SnFMTdIB1AFBVV95cUxPZFkzQXRGTF9ENUxzR3U1WXZEUi1zUHNUcDlFYTJNVjRvMHVGSWhKVHk1VXBnckRjTEZTa05ndmpUd3ZlODNaVVpHTUoySm8xSmFKY05oMHJvZXdmQURGRlVub1NxTFZyS1FyU2l3MXh0Zlo2WlpiWXBPMFVRaVI1Z3kxWVFXVEYwazNvVE9EOGpkN0E4d1JKd0ZEWENlWjAwNTBIQ24tMGpxQjlWek0wbFM3eGlGS2dLMzZPNkg4eDh6di1sSndRd2lfdzRWeUhxVl9RaA?oc=5</link>
+   <guid isPermaLink="false">d1be9530fbf79c62</guid>
+   <pubDate>Mon, 21 Dec 2026 10:01:49 +0000</pubDate>
+   <category>Forestal y medio natural</category>
+   <category>Nacional</category>
+   <source url="https://news.google.com/rss/articles/CBMi1AFBVV95cUxORm53b0thNEFZSnhJampIR0dxRGQ2eERwQW5IQ2h3X0NDZUFvTWxOQzdCdTNPcDNHdUlQMFdBZHdIekZpV3NPdmhIWXk1UXUwRFV1OTBFQ2FIbDIzLXcwWHlqRksyekgxaUkwNUJBajBJV1F5MEQxRUcyQTB5azl6Q2k1M2xsWGdpYzZ5czYwdzFsellWdWQ3MTBIbEQtb0NkQlB6NHE3Z3k3d3hNOUEyWWRfOXAxU0NKVmhrQ1JyeWZVSDZYZ1lOZzJwYm9VU1B3SnFMTdIB1AFBVV95cUxPZFkzQXRGTF9ENUxzR3U1WXZEUi1zUHNUcDlFYTJNVjRvMHVGSWhKVHk1VXBnckRjTEZTa05ndmpUd3ZlODNaVVpHTUoySm8xSmFKY05oMHJvZXdmQURGRlVub1NxTFZyS1FyU2l3MXh0Zlo2WlpiWXBPMFVRaVI1Z3kxWVFXVEYwazNvVE9EOGpkN0E4d1JKd0ZEWENlWjAwNTBIQ24tMGpxQjlWek0wbFM3eGlGS2dLMzZPNkg4eDh6di1sSndRd2lfdzRWeUhxVl9RaA?oc=5">Onda Cero</source>
+   <description>Onda Cero · Nacional</description>
+  </item>
+  <item>
+   <title>El tesorero de AVA-ASAJA Miguel Minguet es reelegido presidente de los arroceros europeos para hacer frente a un momento crítico del sector</title>
+   <link>https://agroinformacion.com/el-tesorero-de-ava-asaja-miguel-minguet-es-reelegido-presidente-de-los-arroceros-europeos/</link>
+   <guid isPermaLink="false">9e245e2b12f1aade</guid>
+   <pubDate>Mon, 21 Dec 2026 10:00:19 +0000</pubDate>
+   <category>Agricultura y agroecología</category>
+   <category>Nacional</category>
+   <source url="https://agroinformacion.com/el-tesorero-de-ava-asaja-miguel-minguet-es-reelegido-presidente-de-los-arroceros-europeos/">Agroinformación</source>
+   <description>El representante de ASAJA, Miguel Minguet, ha resultado reelegido presidente del grupo de trabajo del Arroz del Copa-Cogeca , entidad que agrupa a las principales organizaciones profesionales agrarias y cooperativas de la Unión Europea. Minguet, que es…</description>
+  </item>
+  <item>
+   <title>Del bosque a la obra: el CLT puede acelerar la construcción y aportar más valor a la madera de proximidad</title>
+   <link>https://news.google.com/rss/articles/CBMiigFBVV95cUxQUHhJeUdzWjRfQ0JKZ3Q0TzFnbklpRDdEQlZXVkdTYUhMRWlVbWt3a3EzSWtXbFVOQVE1X0NMaURMV2tMdzBuTWkwRnc0ekwxOFZoVTZjeWcxMVBHeHBKc2hqWTRpYWNTQjVydjh4cU9IQktuWk9lWF9vUy1ZN0pTdjJCZGZfcjJabUE?oc=5</link>
+   <guid isPermaLink="false">54e22ebedd29e7d7</guid>
+   <pubDate>Mon, 21 Dec 2026 09:56:20 +0000</pubDate>
+   <category>Forestal y medio natural</category>
+   <category>Nacional</category>
+   <source url="https://news.google.com/rss/articles/CBMiigFBVV95cUxQUHhJeUdzWjRfQ0JKZ3Q0TzFnbklpRDdEQlZXVkdTYUhMRWlVbWt3a3EzSWtXbFVOQVE1X0NMaURMV2tMdzBuTWkwRnc0ekwxOFZoVTZjeWcxMVBHeHBKc2hqWTRpYWNTQjVydjh4cU9IQktuWk9lWF9vUy1ZN0pTdjJCZGZfcjJabUE?oc=5">Comunicae</source>
+   <description>Comunicae · Nacional</description>
+  </item>
+  <item>
+   <title>MÉS per Palma reclama que las galeras eléctricas se implanten en un plazo máximo de tres años</title>
+   <link>https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQUFTRlpVN1Y0aG9GT0daTE9kNDBNUEZWbDVKQjdNWWNGQzFqeldLWVZ3a0twZTU3amZ5d0Z4bkpydVdETXNBTU5zYkFOLXZMSDFKNHRWd2UzRGVVS2RqZ3g1SDI2R2pZdmdBcDR3TFozTm5RVG5BcDByRzhwcUpSUzBjSFJLdHpzX1VDd0RsbDlwb2J5SkJwUjdjZ2hlQUdtMDdfaGExcHJ6bFp0OGlwVmEwZDg1NDVpVjY1WE9ZMHFqNnZFNUFWNHlFNVpKUl9QV1F0cnFIdkZrdw?oc=5</link>
+   <guid isPermaLink="false">c4cda24fd891e649</guid>
+   <pubDate>Mon, 21 Dec 2026 09:31:38 +0000</pubDate>
+   <category>Actividades ecuestres</category>
+   <category>Cantabria</category>
+   <source url="https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQUFTRlpVN1Y0aG9GT0daTE9kNDBNUEZWbDVKQjdNWWNGQzFqeldLWVZ3a0twZTU3amZ5d0Z4bkpydVdETXNBTU5zYkFOLXZMSDFKNHRWd2UzRGVVS2RqZ3g1SDI2R2pZdmdBcDR3TFozTm5RVG5BcDByRzhwcUpSUzBjSFJLdHpzX1VDd0RsbDlwb2J5SkJwUjdjZ2hlQUdtMDdfaGExcHJ6bFp0OGlwVmEwZDg1NDVpVjY1WE9ZMHFqNnZFNUFWNHlFNVpKUl9QV1F0cnFIdkZrdw?oc=5">Europa Press</source>
+   <description>Europa Press · Cantabria</description>
+  </item>
+  <item>
+   <title>UPA cuestiona las decisiones de Castilla y León en sanidad animal y denuncia la inacción de Agricultura</title>
+   <link>https://news.google.com/rss/articles/CBMixgFBVV95cUxObWhFUUV2b2gwU0Q0dUZqc19BUWdKSHRUNHFOQWJwdllESFVmU2hHVTd4N0V5Y2l4c05JR1dwNWFaN2FIYV96aHYxU2d6NUMtdWM1VTRycmRaSkEtUTZVLTBNVGxobFd6c3FvSTdqcHdhUlptWWo3Y21GTWZRU1hBaU9mNzkyU0FQWDQ0MVRoSm5hQnhGcXRHRnhUM2hWOHVnUUZGdUJHdDJTZ3hUMkZLUEdpdm1UUlV4MzZ6UThTZTN6b2ZOcXc?oc=5</link>
+   <guid isPermaLink="false">82ea6e7e593df46a</guid>
+   <pubDate>Mon, 21 Dec 2026 09:30:00 +0000</pubDate>
+   <category>Agricultura y agroecología</category>
+   <category>Nacional</category>
+   <source url="https://news.google.com/rss/articles/CBMixgFBVV95cUxObWhFUUV2b2gwU0Q0dUZqc19BUWdKSHRUNHFOQWJwdllESFVmU2hHVTd4N0V5Y2l4c05JR1dwNWFaN2FIYV96aHYxU2d6NUMtdWM1VTRycmRaSkEtUTZVLTBNVGxobFd6c3FvSTdqcHdhUlptWWo3Y21GTWZRU1hBaU9mNzkyU0FQWDQ0MVRoSm5hQnhGcXRHRnhUM2hWOHVnUUZGdUJHdDJTZ3hUMkZLUEdpdm1UUlV4MzZ6UThTZTN6b2ZOcXc?oc=5">Diario Veterinario</source>
+   <description>Diario Veterinario · Nacional</description>
+  </item>
+  <item>
+   <title>El Ministerio de Agricultura modifica las medidas de protección ante la gripe aviar en CLM, CyL y la Comunidad Valenciana</title>
+   <link>https://agroinformacion.com/el-ministerio-de-agricultura-modifica-las-medidas-de-proteccion-ante-la-gripe-aviar-en-clm-cyl-y-la-comunidad-valenciana/</link>
+   <guid isPermaLink="false">129ba70b715a982b</guid>
+   <pubDate>Mon, 21 Dec 2026 09:23:02 +0000</pubDate>
+   <category>Agricultura y agroecología</category>
+   <category>Nacional</category>
+   <source url="https://agroinformacion.com/el-ministerio-de-agricultura-modifica-las-medidas-de-proteccion-ante-la-gripe-aviar-en-clm-cyl-y-la-comunidad-valenciana/">Agroinformación</source>
+   <description>El Ministerio de Agricultura, Pesca y Alimentación ha publicado este lunes, en el Boletín Oficial del Estado (BOE), una resolución que modifica las medidas de protección frente a la gripe aviar en Castilla-La Mancha, Castilla y León y la Comunidad Valenciana…</description>
+  </item>
+  <item>
+   <title>AHORA en papel: las historias que nos deja 2026</title>
+   <link>https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYktoY2p5eVdWdkJuMjR0bExhWnJCZFZLWXJSYU5SS21vRnYwVTlmUHFnYnEyR2s2YWFfcGhzQ2kyanBIQmxGZWZ3N0pEVmppSDVMaDRzemN1VUxjaWZpYndEdHE2NGFBX2M5Ui1aV2Q2QWxzREcyUXhlVy1HamVLcmd6ZGJUMEp2VXVr?oc=5</link>
+   <guid isPermaLink="false">6af353e5bb81ac14</guid>
+   <pubDate>Mon, 21 Dec 2026 08:50:22 +0000</pubDate>
+   <category>Forestal y medio natural</category>
+   <category>Nacional</category>
+   <source url="https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYktoY2p5eVdWdkJuMjR0bExhWnJCZFZLWXJSYU5SS21vRnYwVTlmUHFnYnEyR2s2YWFfcGhzQ2kyanBIQmxGZWZ3N0pEVmppSDVMaDRzemN1VUxjaWZpYndEdHE2NGFBX2M5Ui1aV2Q2QWxzREcyUXhlVy1HamVLcmd6ZGJUMEp2VXVr?oc=5">Cruz Roja</source>
+   <description>Cruz Roja · Nacional</description>
+  </item>
+  <item>
+   <title>La ganadería de México cierra el año con pérdidas millonarias y espera su recuperación</title>
+   <link>https://efeagro.com/ganaderia-mexico-perdidas/</link>
+   <guid isPermaLink="false">b57e711b08ee53d5</guid>
+   <pubDate>Mon, 21 Dec 2026 08:48:44 +0000</pubDate>
+   <category>Ganadería y sanidad animal</category>
+   <category>Nacional</category>
+   <source url="https://efeagro.com/ganaderia-mexico-perdidas/">EFEAgro</source>
+   <description>La reapertura de los cruces ganaderos entre México y Estados Unidos ha devuelto la esperanza a los productores del estado fronterizo de Chihuahua, tras una crisis sanitaria. Una situación que hasta agosto de 2026, ha representado para México unos 2.800…</description>
+  </item>
+  <item>
+   <title>Lengua azul: nuevo foco del serotipo 8 en Córdoba</title>
+   <link>https://news.google.com/rss/articles/CBMijAFBVV95cUxOZVY3ZjBlQzJ1QVV3djc4amZpWXMwU1RuU1RyYUJweTlMaDdjQmk4SzdpUEVoTVlSMVdMalpnVnF4WlJjVFdUaTBJZTFzNi0yNDJxTU9UU3pPb3JTeTlYWm5GZUtHcEc5ZmpxaEJuczkyd1RRLW1BR3BZdk1xWTB1QmJiSnd1V3lhMWtjOQ?oc=5</link>
+   <guid isPermaLink="false">69b569b6aaec4c74</guid>
+   <pubDate>Mon, 21 Dec 2026 08:00:07 +0000</pubDate>
+   <category>Ganadería y sanidad animal</category>
+   <category>Nacional</category>
+   <source url="https://news.google.com/rss/articles/CBMijAFBVV95cUxOZVY3ZjBlQzJ1QVV3djc4amZpWXMwU1RuU1RyYUJweTlMaDdjQmk4SzdpUEVoTVlSMVdMalpnVnF4WlJjVFdUaTBJZTFzNi0yNDJxTU9UU3pPb3JTeTlYWm5GZUtHcEc5ZmpxaEJuczkyd1RRLW1BR3BZdk1xWTB1QmJiSnd1V3lhMWtjOQ?oc=5">Agronews Castilla y León</source>
+   <description>Agronews Castilla y León · Nacional</description>
+  </item>
+  <item>
+   <title>España actualiza las zonas de riesgo y vigilancia frente a la gripe aviar</title>
+   <link>https://news.google.com/rss/articles/CBMioAFBVV95cUxPbmRCSFk2d0JBdGlWcVlZUm0zbXI4ZC1jbDYtU2pTX0dPV1BJSTNfTlIwcUFxZ1JfSUQ5d0NZZ1pfaWVtS2E5aVRRRVBzOTlxUkhtSG9rc241Nng5bWplWl80bllIMzhxVnNrZWdSX2VoS2F1OXZmMW9FWGhUTkpCMjZjaC16cFVFVUtVcTFIQ3ZCTGh0cm9qY0h5bzRmMVNl0gGmAUFVX3lxTE5nRTZVZ2VDS252cmtWLThyOGJZMXFTd0RkdXlmMlA5YXNHT3pNeXh3ZXlPYzRab29sYjZIUFBFeW5mV3NkSS1WdUlfRGV5Y25TS2pfLVZzTW5ibGR2NW5BUklvR0VCb3BOcTNmV2ZVWGpTbVExalJxdXB0MVNEYnFraDFyMklxUXNoWjA5cTRLV3VoT0ZzbGRGSW1lQmxiZ2M3Rm50YWc?oc=5</link>
+   <guid isPermaLink="false">11fda4732c20cdaa</guid>
+   <pubDate>Mon, 21 Dec 2026 07:53:00 +0000</pubDate>
+   <category>Ganadería y sanidad animal</category>
+   <category>Nacional</category>
+   <source url="https://news.google.com/rss/articles/CBMioAFBVV95cUxPbmRCSFk2d0JBdGlWcVlZUm0zbXI4ZC1jbDYtU2pTX0dPV1BJSTNfTlIwcUFxZ1JfSUQ5d0NZZ1pfaWVtS2E5aVRRRVBzOTlxUkhtSG9rc241Nng5bWplWl80bllIMzhxVnNrZWdSX2VoS2F1OXZmMW9FWGhUTkpCMjZjaC16cFVFVUtVcTFIQ3ZCTGh0cm9qY0h5bzRmMVNl0gGmAUFVX3lxTE5nRTZVZ2VDS252cmtWLThyOGJZMXFTd0RkdXlmMlA5YXNHT3pNeXh3ZXlPYzRab29sYjZIUFBFeW5mV3NkSS1WdUlfRGV5Y25TS2pfLVZzTW5ibGR2NW5BUklvR0VCb3BOcTNmV2ZVWGpTbVExalJxdXB0MVNEYnFraDFyMklxUXNoWjA5cTRLV3VoT0ZzbGRGSW1lQmxiZ2M3Rm50YWc?oc=5">Animal’s Health</source>
+   <description>Animal’s Health · Nacional</description>
+  </item>
+  <item>
+   <title>Agricultores y ganaderos en módulos: la decisión que hay que tomar y que hay que revisar antes del 31 de diciembre</title>
+   <link>https://agroinformacion.com/agricultores-y-ganaderos-en-modulos-la-decision-que-hay-que-tomar-y-que-hay-que-revisar-antes-del-31-de-diciembre/</link>
+   <guid isPermaLink="false">b88791f99b63c8e9</guid>
+   <pubDate>Mon, 21 Dec 2026 07:47:50 +0000</pubDate>
+   <category>Agricultura y agroecología</category>
+   <category>Nacional</category>
+   <source url="https://agroinformacion.com/agricultores-y-ganaderos-en-modulos-la-decision-que-hay-que-tomar-y-que-hay-que-revisar-antes-del-31-de-diciembre/">Agroinformación</source>
+   <description>Diciembre es, para quien tributa por módulos en el campo, el mes en el que se decide cómo se pagará el año siguiente. Este año, además, llega con una novedad que mejora la renta de 2026 pero que todavía no es definitiva. La Orden HAC/1161/2026, publicada en…</description>
+  </item>
+  <item>
+   <title>Sierra Oeste de Madrid, marcada cinco meses tras el incendio</title>
+   <link>https://news.google.com/rss/articles/CBMinwFBVV95cUxNb2hpeTV0dHMtM1FqUU83SFgxQ1pGUUpwcHJrYjhQYWZmUkFtamVSLS1LNi1GSVdaY0JFMjM0aGJ5VXRDdVRfa0ZzaklrSXNHeDdZajJSZEZNb3FCNWhqS0Rhck9mUzhoSkktbDNaWkd4X0VheFlYTmF4ODlOUUVoSHhOZjQ2RWNrZmtKYjBzQXR5aF93TFlkQUcyZWlXT28?oc=5</link>
+   <guid isPermaLink="false">825a5867a21e9926</guid>
+   <pubDate>Mon, 21 Dec 2026 07:41:51 +0000</pubDate>
+   <category>Forestal y medio natural</category>
+   <category>Nacional</category>
+   <source url="https://news.google.com/rss/articles/CBMinwFBVV95cUxNb2hpeTV0dHMtM1FqUU83SFgxQ1pGUUpwcHJrYjhQYWZmUkFtamVSLS1LNi1GSVdaY0JFMjM0aGJ5VXRDdVRfa0ZzaklrSXNHeDdZajJSZEZNb3FCNWhqS0Rhck9mUzhoSkktbDNaWkd4X0VheFlYTmF4ODlOUUVoSHhOZjQ2RWNrZmtKYjBzQXR5aF93TFlkQUcyZWlXT28?oc=5">ECOticias.com</source>
+   <description>ECOticias.com · Nacional</description>
+  </item>
+  <item>
+   <title>Sierra de Yeguas acoge la presentación de ‘Alcàsser. Mi verdad’</title>
+   <link>https://news.google.com/rss/articles/CBMimAFBVV95cUxPZTlfWXNhVEpPWG9IYlpZZG0wcEdFbDMxcURnSXBRLUVGemZlVjRJQUo5TzZWdjMwcllhRTlaemVucGZ1azlTR3lSTXVVZzV4SHZLMjV3dmJwTGtVWWFrbnpOWG5iVGlnQVhtVVlubnBTTDdxbngweWdHNndfRVNpeWxjVG5zMzRNWmJ6a1VWbC1kQnhqUWFoZA?oc=5</link>
+   <guid isPermaLink="false">be9a45ab0325d3e2</guid>
+   <pubDate>Mon, 21 Dec 2026 07:15:00 +0000</pubDate>
+   <category>Actividades ecuestres</category>
+   <category>Nacional</category>
+   <source url="https://news.google.com/rss/articles/CBMimAFBVV95cUxPZTlfWXNhVEpPWG9IYlpZZG0wcEdFbDMxcURnSXBRLUVGemZlVjRJQUo5TzZWdjMwcllhRTlaemVucGZ1azlTR3lSTXVVZzV4SHZLMjV3dmJwTGtVWWFrbnpOWG5iVGlnQVhtVVlubnBTTDdxbngweWdHNndfRVNpeWxjVG5zMzRNWmJ6a1VWbC1kQnhqUWFoZA?oc=5">Andalucía Centro</source>
+   <description>Andalucía Centro · Nacional</description>
+  </item>
+  <item>
+   <title>El nuevo lujo está a caballo y ya cuesta 300 euros al día: "Si abaratas mucho los precios, no cubres el cuidado del caballo"</title>
+   <link>https://news.google.com/rss/articles/CBMigwFBVV95cUxONllOR01QZjFLVERHeng5NUxZNTJPb1IwQnFyYVhOT2VEUFVIYjhHRUhnOFNHcnQxSEludWEyWjlTUFZ4UTB4bllwS1cwS1FKdkMyeFdLRUItRFA2RXlXSXhRRC00Nmx0V2dHV2JPUFQtU201MGRDYkVSNjJUcTVnWXhkNNIBgwFBVV95cUxQU1pZTTd1WHlTQlJ4UEV1R1huci1yd3NkcGdaRFFkRDA5YmRzemowU2h5dkEyTDI1bUZWNTFZcFpxVmtETWFSZ2xzOEJVdVNJNDJEUTN4SHcySThscHhIdjJrT0F3SGprR3FONEdTeC1uQnl4bHNycEtXUHFPdUQ0clNobw?oc=5</link>
+   <guid isPermaLink="false">581a67f9209c7cdb</guid>
+   <pubDate>Mon, 21 Dec 2026 06:41:41 +0000</pubDate>
+   <category>Actividades ecuestres</category>
+   <category>Nacional</category>
+   <source url="https://news.google.com/rss/articles/CBMigwFBVV95cUxONllOR01QZjFLVERHeng5NUxZNTJPb1IwQnFyYVhOT2VEUFVIYjhHRUhnOFNHcnQxSEludWEyWjlTUFZ4UTB4bllwS1cwS1FKdkMyeFdLRUItRFA2RXlXSXhRRC00Nmx0V2dHV2JPUFQtU201MGRDYkVSNjJUcTVnWXhkNNIBgwFBVV95cUxQU1pZTTd1WHlTQlJ4UEV1R1huci1yd3NkcGdaRFFkRDA5YmRzemowU2h5dkEyTDI1bUZWNTFZcFpxVmtETWFSZ2xzOEJVdVNJNDJEUTN4SHcySThscHhIdjJrT0F3SGprR3FONEdTeC1uQnl4bHNycEtXUHFPdUQ0clNobw?oc=5">El Periódico de España</source>
+   <description>El Periódico de España · Nacional</description>
+  </item>
+  <item>
+   <title>Virus Shamonda: investigadores españoles advierten de su impacto</title>
+   <link>https://news.google.com/rss/articles/CBMipgFBVV95cUxNbGJUMUJOR1dDQjVLX0laOTZSeEZWU2N5VzdHb1ZjcGFMQ0V4b3pvVGp1MS0zQjN1Zm1mdjFCbjVhS04xQW10NWFwa0VMbkJKb25jdFI1MHhna0RyTzFqVlFhRWtOM24zRU1WZ19wQy13ZEZ5YVROMnhmclFyYW1zcXRvLU9VVTlPYUV6bFNkYlhXdHhmeUlHeUZiWVVvczAxYVhoZlRB?oc=5</link>
+   <guid isPermaLink="false">aa24e7f808d519cd</guid>
+   <pubDate>Mon, 21 Dec 2026 06:35:00 +0000</pubDate>
+   <category>Ganadería y sanidad animal</category>
+   <category>Nacional</category>
+   <source url="https://news.google.com/rss/articles/CBMipgFBVV95cUxNbGJUMUJOR1dDQjVLX0laOTZSeEZWU2N5VzdHb1ZjcGFMQ0V4b3pvVGp1MS0zQjN1Zm1mdjFCbjVhS04xQW10NWFwa0VMbkJKb25jdFI1MHhna0RyTzFqVlFhRWtOM24zRU1WZ19wQy13ZEZ5YVROMnhmclFyYW1zcXRvLU9VVTlPYUV6bFNkYlhXdHhmeUlHeUZiWVVvczAxYVhoZlRB?oc=5">Diario Veterinario</source>
+   <description>Diario Veterinario · Nacional</description>
+  </item>
+  <item>
+   <title>Notificaciones de la Junta para cuatro ganaderos en Málaga</title>
+   <link>https://news.google.com/rss/articles/CBMiygFBVV95cUxPdWRrTkFaSUp2a2N6UURfQUhqeHFUam1MeW1ScTNieGtPdFV0a3llamJ2MlUwMHh3bmlOSFNLMnlhQkpuY1kxXzYxM0E1d1l0QVRmczZJR2pLODNBSi1aSFRqX1JPdy1iTnAxcHRvbGlIaGpkV2hnd2g3RDNzZHRMSG01SlczQ0dRdnpkUlVwTTd2bVVyUUk2YlpyMlBaYWtjaG04dlZSLVB3N3FYYWNJQUh5OUNsSVhVT1g5VzJ3SFEyem1kSWdzWGNR?oc=5</link>
+   <guid isPermaLink="false">79177c1cc1f22cde</guid>
+   <pubDate>Mon, 21 Dec 2026 05:53:30 +0000</pubDate>
+   <category>Ganadería y sanidad animal</category>
+   <category>Cantabria</category>
+   <source url="https://news.google.com/rss/articles/CBMiygFBVV95cUxPdWRrTkFaSUp2a2N6UURfQUhqeHFUam1MeW1ScTNieGtPdFV0a3llamJ2MlUwMHh3bmlOSFNLMnlhQkpuY1kxXzYxM0E1d1l0QVRmczZJR2pLODNBSi1aSFRqX1JPdy1iTnAxcHRvbGlIaGpkV2hnd2g3RDNzZHRMSG01SlczQ0dRdnpkUlVwTTd2bVVyUUk2YlpyMlBaYWtjaG04dlZSLVB3N3FYYWNJQUh5OUNsSVhVT1g5VzJ3SFEyem1kSWdzWGNR?oc=5">boletinbien.com</source>
+   <description>boletinbien.com · Cantabria</description>
+  </item>
+  <item>
+   <title>La mejora del aire en Madrid contribuye al cierre del expediente de Bruselas contra España por contaminación</title>
+   <link>https://news.google.com/rss/articles/CBMi3wFBVV95cUxORGE2MEhCNEhhSEZCOVRVVGJwUkw3ZWpZaFJzN2lKX29Ebk8tUEtIR21DRUxBMUg2S2JrdmRJRDBUc2cxZWZKNGZ0UXA1bkJOVTBMZkV5SkNqNlpTWk95NjRDbWFNa2lUNTRCUjhUdm4yU052Y20ySVFULWpsUzJjblZYUjh6aUM3N0pNbTZGazFuajNuRXFkTkNQT2U2R1N0OHgyd0NTV2VSMjhDRGF6bGN2aFNyU2VLUmNLZUY2aVZ1SEFxVDZ6aUFscWNPekswM0xGMHZRTTQ1M1ZoVWQw?oc=5</link>
+   <guid isPermaLink="false">49fb5892fd28ac6b</guid>
+   <pubDate>Mon, 21 Dec 2026 05:29:48 +0000</pubDate>
+   <category>Química y salud ambiental</category>
+   <category>Cantabria</category>
+   <source url="https://news.google.com/rss/articles/CBMi3wFBVV95cUxORGE2MEhCNEhhSEZCOVRVVGJwUkw3ZWpZaFJzN2lKX29Ebk8tUEtIR21DRUxBMUg2S2JrdmRJRDBUc2cxZWZKNGZ0UXA1bkJOVTBMZkV5SkNqNlpTWk95NjRDbWFNa2lUNTRCUjhUdm4yU052Y20ySVFULWpsUzJjblZYUjh6aUM3N0pNbTZGazFuajNuRXFkTkNQT2U2R1N0OHgyd0NTV2VSMjhDRGF6bGN2aFNyU2VLUmNLZUY2aVZ1SEFxVDZ6aUFscWNPekswM0xGMHZRTTQ1M1ZoVWQw?oc=5">Europa Press</source>
+   <description>Europa Press · Cantabria</description>
+  </item>
+  <item>
+   <title>Huerta de Abajo aprueba sus presupuestos de 2026: 133.850 €</title>
+   <link>https://news.google.com/rss/articles/CBMinwFBVV95cUxQM1dQeTJXa2NPVmpFYjBfeUVSVHIyQTc2V1ZGazdwMmEzOHMyeHY2UGlHOEJFX2dmZmV5M2tqWU85MElrVVU1a3V3X2NJdVpUdnpISWh1WFkybXhwd3lqQ0V2eDlzZHBDQnFDMnVVNmpIbjZPWnBYMHVSamZyNE10cWdHc2hXVUJVWkcyZUJLVXFfNl8tSVRSb0tFQ1hlU3M?oc=5</link>
+   <guid isPermaLink="false">0cc0f51b9b925d8e</guid>
+   <pubDate>Mon, 21 Dec 2026 05:21:51 +0000</pubDate>
+   <category>Agricultura y agroecología</category>
+   <category>Cantabria</category>
+   <source url="https://news.google.com/rss/articles/CBMinwFBVV95cUxQM1dQeTJXa2NPVmpFYjBfeUVSVHIyQTc2V1ZGazdwMmEzOHMyeHY2UGlHOEJFX2dmZmV5M2tqWU85MElrVVU1a3V3X2NJdVpUdnpISWh1WFkybXhwd3lqQ0V2eDlzZHBDQnFDMnVVNmpIbjZPWnBYMHVSamZyNE10cWdHc2hXVUJVWkcyZUJLVXFfNl8tSVRSb0tFQ1hlU3M?oc=5">boletinbien.com</source>
+   <description>boletinbien.com · Cantabria</description>
+  </item>
+  <item>
+   <title>Carlos Calvo se jubila como director de Producción Agraria</title>
+   <link>https://news.google.com/rss/articles/CBMi7gFBVV95cUxONVFoMUJqQWtvcy1uRUtnLW1KbWR0dFFqZGRJYXBNYU9OVUYwWWs4STlxbWd1c1VwZG82Q2JYdHl0ZWNrRXFPYmdxVWJ2N1E5MnZ1Qy1GQ1VoSHYtQm14bEZTVXljeUxmQl9MRmZlWnNmb3NwQkxxcUg4SjgtaEpBbmNMcW96NUtMYVVqd3BESTRweXN2dlpYTHhfclNlbmc0SFFFV1pTamFhRS1WSnN0c0NXdVBIZTBLV3NYbnhVc19RZERsRVpqeXZIN3pfLS1BMHQ0ZUlxQU1hUkRmbFFQbFBqWllXOGZsMF9FaERn?oc=5</link>
+   <guid isPermaLink="false">aec0a2c62750a02c</guid>
+   <pubDate>Mon, 21 Dec 2026 04:05:29 +0000</pubDate>
+   <category>Agricultura y agroecología</category>
+   <category>Cantabria</category>
+   <source url="https://news.google.com/rss/articles/CBMi7gFBVV95cUxONVFoMUJqQWtvcy1uRUtnLW1KbWR0dFFqZGRJYXBNYU9OVUYwWWs4STlxbWd1c1VwZG82Q2JYdHl0ZWNrRXFPYmdxVWJ2N1E5MnZ1Qy1GQ1VoSHYtQm14bEZTVXljeUxmQl9MRmZlWnNmb3NwQkxxcUg4SjgtaEpBbmNMcW96NUtMYVVqd3BESTRweXN2dlpYTHhfclNlbmc0SFFFV1pTamFhRS1WSnN0c0NXdVBIZTBLV3NYbnhVc19RZERsRVpqeXZIN3pfLS1BMHQ0ZUlxQU1hUkRmbFFQbFBqWllXOGZsMF9FaERn?oc=5">boletinbien.com</source>
+   <description>boletinbien.com · Cantabria</description>
+  </item>
+  <item>
+   <title>Más leche para hacer crecer al sector</title>
+   <link>https://news.google.com/rss/articles/CBMimgFBVV95cUxOam5LV2JxWVdDejVPajdweEpYZkZZaFg0S0JuTUFWdXRkSUFFOUtkNk5yT3ByU0JiekVQYW1wcnJPQjZzMll6QU8tejBjSzBldWZ5SnJXUDEtRXh4alpfZ0kzWnhoMFpyNzQza1NueTFkV19oRnA5b3gyalVGcVZlY2dFYmEzb0JMNktoQ2pfcHI5Q050Nk05VW9R0gG2AUFVX3lxTE1COXJ2VlQxdHRXOXhCZDFXWGh3Vmk4b2VLWk5aY3FzekhBNlBlbE9nVzlxdTdDdV9DMUdDRmQxRjR0bm51LXVZbUtnUnFfYVdGc2VPanNhLWRuQ1JGYUQxRVhNazJfZl9yZExrY3YtamIwVmx1TmxpMGtLV3k0NWlVeUNHS2pXWFNDazFRMjBYVkJ5ZzRyMnBXcThsc0NWTUZwSUF0UzBMNGNDYVNVU3hvUFhhWW93?oc=5</link>
+   <guid isPermaLink="false">c508d2231fae31de</guid>
+   <pubDate>Mon, 21 Dec 2026 04:02:23 +0000</pubDate>
+   <category>Industrias alimentarias (lácteos)</category>
+   <category>Nacional</category>
+   <source url="https://news.google.com/rss/articles/CBMimgFBVV95cUxOam5LV2JxWVdDejVPajdweEpYZkZZaFg0S0JuTUFWdXRkSUFFOUtkNk5yT3ByU0JiekVQYW1wcnJPQjZzMll6QU8tejBjSzBldWZ5SnJXUDEtRXh4alpfZ0kzWnhoMFpyNzQza1NueTFkV19oRnA5b3gyalVGcVZlY2dFYmEzb0JMNktoQ2pfcHI5Q050Nk05VW9R0gG2AUFVX3lxTE1COXJ2VlQxdHRXOXhCZDFXWGh3Vmk4b2VLWk5aY3FzekhBNlBlbE9nVzlxdTdDdV9DMUdDRmQxRjR0bm51LXVZbUtnUnFfYVdGc2VPanNhLWRuQ1JGYUQxRVhNazJfZl9yZExrY3YtamIwVmx1TmxpMGtLV3k0NWlVeUNHS2pXWFNDazFRMjBYVkJ5ZzRyMnBXcThsc0NWTUZwSUF0UzBMNGNDYVNVU3hvUFhhWW93?oc=5">La Voz de Galicia</source>
+   <description>La Voz de Galicia · Nacional</description>
+  </item>
+  <item>
+   <title>La agricultura ecológica multiplica por 20 su superficie</title>
+   <link>https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRzF6aWc1Q25zOW9lOWVwQ3hnYmZwRkszeUlTd0FDQ0FvTllKRTZDN2ZHQU1WQ0xYZGxJOHJLTDNfQ1dQZFVrTHloVzhsV1lsbE9WdU02c0pkdm1vaHFhYUgtMHU5cElfaEI4Z0gzTU5temR6bzdoOHZrY0JfdUlxdFdzYkY3c3RXSVdYX0FPaTdzRGwyZ1FwZ2FWMGt5c1NBY3FPbTgxcVhGeWgxSkpNR1NKbThqTTRfU1k3YnpTTWNpYzBzbU9JcXRobXRWNjBFTFhpdEJEWlI?oc=5</link>
+   <guid isPermaLink="false">9aa44b4ec58ecedc</guid>
+   <pubDate>Mon, 21 Dec 2026 04:00:00 +0000</pubDate>
+   <category>Agricultura y agroecología</category>
+   <category>Nacional</category>
+   <source url="https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRzF6aWc1Q25zOW9lOWVwQ3hnYmZwRkszeUlTd0FDQ0FvTllKRTZDN2ZHQU1WQ0xYZGxJOHJLTDNfQ1dQZFVrTHloVzhsV1lsbE9WdU02c0pkdm1vaHFhYUgtMHU5cElfaEI4Z0gzTU5temR6bzdoOHZrY0JfdUlxdFdzYkY3c3RXSVdYX0FPaTdzRGwyZ1FwZ2FWMGt5c1NBY3FPbTgxcVhGeWgxSkpNR1NKbThqTTRfU1k3YnpTTWNpYzBzbU9JcXRobXRWNjBFTFhpdEJEWlI?oc=5">La Tribuna de Cuenca</source>
+   <description>La Tribuna de Cuenca · Nacional</description>
+  </item>
+  <item>
+   <title>Revisión de explotaciones agrarias en Almería: 4 afectados</title>
+   <link>https://news.google.com/rss/articles/CBMi1wFBVV95cUxPM1NpWDE5bzRoeEcyVW5xZGJLT1RJVVJPRW0tbXl1MzBaMllSNklGcHkzdWF1aFZydjNaWEUzS19QX2llT0VhWU9nYlJKVU9GVElfZEFURE5ZS1RuSzk3emYyVEpkZTlhOXhZb3RqUUxYMi1OU20zNm9MMTZSb3FRbnBSNWNza3VYMXNXdWRBT0dwVTNTd1JfMnIwX3QtNGdCenRuc0xBdVcxR041a0hKNXd6em16bVZZNWdTdWp0dWdoYjdvR19LWjBJdzhnQWNkamNyTHp6WQ?oc=5</link>
+   <guid isPermaLink="false">a507f1c6f58d4f0a</guid>
+   <pubDate>Mon, 21 Dec 2026 03:21:05 +0000</pubDate>
+   <category>Agricultura y agroecología</category>
+   <category>Cantabria</category>
+   <source url="https://news.google.com/rss/articles/CBMi1wFBVV95cUxPM1NpWDE5bzRoeEcyVW5xZGJLT1RJVVJPRW0tbXl1MzBaMllSNklGcHkzdWF1aFZydjNaWEUzS19QX2llT0VhWU9nYlJKVU9GVElfZEFURE5ZS1RuSzk3emYyVEpkZTlhOXhZb3RqUUxYMi1OU20zNm9MMTZSb3FRbnBSNWNza3VYMXNXdWRBT0dwVTNTd1JfMnIwX3QtNGdCenRuc0xBdVcxR041a0hKNXd6em16bVZZNWdTdWp0dWdoYjdvR19LWjBJdzhnQWNkamNyTHp6WQ?oc=5">boletinbien.com</source>
+   <description>boletinbien.com · Cantabria</description>
+  </item>
+  <item>
+   <title>El tiempo en Revilla hoy, lunes 21 de diciembre</title>
+   <link>https://news.google.com/rss/articles/CBMiWEFVX3lxTFBmZ3FrTVMxd09ZTXR5WUVrdG1GVlpKY0pRZzdlczZOX0IweDZkaWZNc1NLckdmdEFsRWc2ZlJ2OU1TZVpfOXNjMFRHdTZPbHZRZjcyLVVONjg?oc=5</link>
+   <guid isPermaLink="false">5f685f802d67cd0d</guid>
+   <pubDate>Mon, 21 Dec 2026 02:19:17 +0000</pubDate>
+   <category>Química y salud ambiental</category>
+   <category>Cantabria</category>
+   <source url="https://news.google.com/rss/articles/CBMiWEFVX3lxTFBmZ3FrTVMxd09ZTXR5WUVrdG1GVlpKY0pRZzdlczZOX0IweDZkaWZNc1NLckdmdEFsRWc2ZlJ2OU1TZVpfOXNjMFRHdTZPbHZRZjcyLVVONjg?oc=5">La Vanguardia</source>
+   <description>La Vanguardia · Cantabria</description>
+  </item>
+  <item>
+   <title>Ayudas para contratar cuidadores de ganado contra el lobo 2027</title>
+   <link>https://news.google.com/rss/articles/CBMiswFBVV95cUxNWDBFdHNJdS1OVjhyNEpPTElja1hiVVJtLVlSc251WkUxb1VTM3dsRkNaQ08xblhmdkNQa3owekV3ZFlMQmluU3Yxbk1RV2xXclBhV1RvejZPTFVsd2RNSWxrTk9xbUJOaV9VRWNKUEo5eXBrSkFXXy1KRWlvM19aWk8wWG1qZDFPM3ZsaGxvVENta0tscl9rcTVTdHlSbDdZMHBySHczWG9IX3hXQnhwMF9kcw?oc=5</link>
+   <guid isPermaLink="false">a1b4e2c41d5ee962</guid>
+   <pubDate>Mon, 21 Dec 2026 01:16:47 +0000</pubDate>
+   <category>Forestal y medio natural</category>
+   <category>Cantabria</category>
+   <source url="https://news.google.com/rss/articles/CBMiswFBVV95cUxNWDBFdHNJdS1OVjhyNEpPTElja1hiVVJtLVlSc251WkUxb1VTM3dsRkNaQ08xblhmdkNQa3owekV3ZFlMQmluU3Yxbk1RV2xXclBhV1RvejZPTFVsd2RNSWxrTk9xbUJOaV9VRWNKUEo5eXBrSkFXXy1KRWlvM19aWk8wWG1qZDFPM3ZsaGxvVENta0tscl9rcTVTdHlSbDdZMHBySHczWG9IX3hXQnhwMF9kcw?oc=5">boletinbien.com</source>
+   <description>boletinbien.com · Cantabria</description>
+  </item>
+  <item>
+   <title>Lactogal y Pascual podrían concentrar el 15% de la producción de leche en España</title>
+   <link>https://news.google.com/rss/articles/CBMihwFBVV95cUxPSmJwaklSY2xVQTRLSzJSeEt6LTFRZ2xCZ1RkdGdNZUpVRFQ0QmFaR1lQVV9pVUo3T01veUtsZXJYN3lXWnJScXdfQW01MVB5U1BUZXNXUFkweHYtZWY3VTRvSkYyRVVQVzV1YW1vX2VLbVhMSDJGdlpmWThkcV9OWGxjQ0FiV0U?oc=5</link>
+   <guid isPermaLink="false">e57d08420d8350f7</guid>
+   <pubDate>Mon, 21 Dec 2026 00:25:23 +0000</pubDate>
+   <category>Industrias alimentarias (lácteos)</category>
+   <category>Nacional</category>
+   <source url="https://news.google.com/rss/articles/CBMihwFBVV95cUxPSmJwaklSY2xVQTRLSzJSeEt6LTFRZ2xCZ1RkdGdNZUpVRFQ0QmFaR1lQVV9pVUo3T01veUtsZXJYN3lXWnJScXdfQW01MVB5U1BUZXNXUFkweHYtZWY3VTRvSkYyRVVQVzV1YW1vX2VLbVhMSDJGdlpmWThkcV9OWGxjQ0FiV0U?oc=5">Agrodigital</source>
+   <description>Agrodigital · Nacional</description>
+  </item>
+  <item>
+   <title>Los 10 principales acontecimientos mundiales que marcaron 2026</title>
+   <link>https://news.google.com/rss/articles/CBMisAFBVV95cUxQWTRMaVFXeTlQSERBWjBuMmdBRnQ0VnVDWEQyQWxBUG5zMFdvZVRranRsOXNqbFhUbWFxcGhVR1lzLTRvV2l6VDEtNmROVWVtWkVJbHgwQzFra0l4TXNQWWRMVndjNGpjcXdqUDVqak9raGtWSW03U3ZsRXF4QjJfRXVYVjJHV0ZtVUtpc2g5Y1g1QUl1dEl3X1hyUmZOTURlN1RwRmpVejVtMVRHa1RZMNIBtgFBVV95cUxNai1lUGVqRldYMjVzVzcwZHFmb3Y0U2R0LU50cWE0V1NpbF8wVVFQTmhFdVV5d0VubDZQX25HRFNMT25qZW1zLXo3eFQ1X2J3Q1JqYTVPbnRnYnVqa290YXRqXzhIamlPMmpGZGJOdlktbllQYVpENmZ5eE95bFV4aEU0b0pQWC0wTk00NjJzcjNobzVTdWxwNzdLOGJPV2dvVk1GcU5sZjhwRlRmaFgxMm15eWp5UQ?oc=5</link>
+   <guid isPermaLink="false">d40e89ed21f17a81</guid>
+   <pubDate>Sun, 20 Dec 2026 23:02:00 +0000</pubDate>
+   <category>Forestal y medio natural</category>
+   <category>Nacional</category>
+   <source url="https://news.google.com/rss/articles/CBMisAFBVV95cUxQWTRMaVFXeTlQSERBWjBuMmdBRnQ0VnVDWEQyQWxBUG5zMFdvZVRranRsOXNqbFhUbWFxcGhVR1lzLTRvV2l6VDEtNmROVWVtWkVJbHgwQzFra0l4TXNQWWRMVndjNGpjcXdqUDVqak9raGtWSW03U3ZsRXF4QjJfRXVYVjJHV0ZtVUtpc2g5Y1g1QUl1dEl3X1hyUmZOTURlN1RwRmpVejVtMVRHa1RZMNIBtgFBVV95cUxNai1lUGVqRldYMjVzVzcwZHFmb3Y0U2R0LU50cWE0V1NpbF8wVVFQTmhFdVV5d0VubDZQX25HRFNMT25qZW1zLXo3eFQ1X2J3Q1JqYTVPbnRnYnVqa290YXRqXzhIamlPMmpGZGJOdlktbllQYVpENmZ5eE95bFV4aEU0b0pQWC0wTk00NjJzcjNobzVTdWxwNzdLOGJPV2dvVk1GcU5sZjhwRlRmaFgxMm15eWp5UQ?oc=5">Diario Las Américas</source>
+   <description>Diario Las Américas · Nacional</description>
+  </item>
+  <item>
+   <title>El reto de convertir la conciencia alimentaria en un cambio real</title>
+   <link>https://news.google.com/rss/articles/CBMiugFBVV95cUxNT3k0Zmg5NUt5WXp1VWludmxzRlJ2WFNod29uR2ZJRFdzTGNmb0tOT0p5SXlhR09nQU9SaEJURDAtajEyS09DVXk0dlgyNFVxUmpwZGQ2ai1PbTFHMmZpeW1yZnkxMFQyNk80bi1lejN4TkNsS3NndlNpWS1iaXR1VTE1a0FBNDNuLVBabF9SS1pGeXp5RGdnTEdaYmVsSGxPYkJLdklqMjFrYk1OZmpQZzhZbi1TMVVzelE?oc=5</link>
+   <guid isPermaLink="false">844a9b36e1ef1131</guid>
+   <pubDate>Sun, 20 Dec 2026 23:00:40 +0000</pubDate>
+   <category>Industrias alimentarias (lácteos)</category>
+   <category>Nacional</category>
+   <source url="https://news.google.com/rss/articles/CBMiugFBVV95cUxNT3k0Zmg5NUt5WXp1VWludmxzRlJ2WFNod29uR2ZJRFdzTGNmb0tOT0p5SXlhR09nQU9SaEJURDAtajEyS09DVXk0dlgyNFVxUmpwZGQ2ai1PbTFHMmZpeW1yZnkxMFQyNk80bi1lejN4TkNsS3NndlNpWS1iaXR1VTE1a0FBNDNuLVBabF9SS1pGeXp5RGdnTEdaYmVsSGxPYkJLdklqMjFrYk1OZmpQZzhZbi1TMVVzelE?oc=5">Interempresas Media</source>
+   <description>Interempresas Media · Nacional</description>
+  </item>
   <item>
    <title>Las aventuras más espectaculares de Marta González, experta en viajes a caballo: "España es uno de los países más demandados a nivel mundial en turismo ecuestre"</title>
    <link>https://news.google.com/rss/articles/CBMilAFBVV95cUxNM28wMkNHVV9FTFN2TUJfTk8tRWdNc19mbEh1aVpFMk5EbWJoS0M4TklKRVhsVTZJdUNuOVFTMXAxclg5amxja2hMenBISDRZSkg1X2t4aWhwYjhpX1pNS1JxM1diVGl1T1ozZXYySVR4ekVGNnAwbm12MWVpTDlWYTBBQjhqZFBNM0J6WjExNFQ3eG9Z?oc=5</link>
@@ -28,6 +518,26 @@
    <description>Agronews Castilla y León · Nacional</description>
   </item>
   <item>
+   <title>La PAC reparte 5.716 millones en pagos FEAGA: así queda cada comunidad autónoma</title>
+   <link>https://news.google.com/rss/articles/CBMikAFBVV95cUxNMjlYcHBIeEdkWkpzZ1NfXzhlRkl2YmlmYzJVQlZ4SXNORUs2cXlXS2RTYlJEOTNSXzR1ZzVLYXJTOXRYN0FwUGRZSzB4Q2dLT3k3RnQ1Tm1pbC1sTndTWkpZMF9pRDlvS0xUNDFpYmwzYWtkcnZJWU9VSlNrODkzTUQ5enp4Y3IxZmxEY1hHYVA?oc=5</link>
+   <guid isPermaLink="false">486195be8c4d79ec</guid>
+   <pubDate>Sun, 20 Dec 2026 18:00:41 +0000</pubDate>
+   <category>Agricultura y agroecología</category>
+   <category>Nacional</category>
+   <source url="https://news.google.com/rss/articles/CBMikAFBVV95cUxNMjlYcHBIeEdkWkpzZ1NfXzhlRkl2YmlmYzJVQlZ4SXNORUs2cXlXS2RTYlJEOTNSXzR1ZzVLYXJTOXRYN0FwUGRZSzB4Q2dLT3k3RnQ1Tm1pbC1sTndTWkpZMF9pRDlvS0xUNDFpYmwzYWtkcnZJWU9VSlNrODkzTUQ5enp4Y3IxZmxEY1hHYVA?oc=5">Agronews Castilla y León</source>
+   <description>Agronews Castilla y León · Nacional</description>
+  </item>
+  <item>
+   <title>El pueblo escondido en la montaña riojana donde manda el queso</title>
+   <link>https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQnR1aDVrcG03V0lqM0szSnZoZFY1OGhvUWN6UGx6eU5LdHpCaTRJV1Z6cnRlZ0hGTDNBbGc5VDNoYzdtc3c2YzFjR0pGSmwyRlVBTEc0enZiMEQtWG1KUWlOMHBMTVhmMXBhbWFzeDFtbkRKbGRlQ3NGb1dIbWNVVVVWUUdVaTZ1UzFOLWZyTDlubWlZZkRvdUxPQkRaUkRTa0JWcU5CWXNrbWsxYzdibGhaaUJYTjk0MTdTd1dQb3VMX0h3VFF3bE5MSXRTY1dhdHpjNA?oc=5</link>
+   <guid isPermaLink="false">ca6dfc4fdace410b</guid>
+   <pubDate>Sun, 20 Dec 2026 18:00:26 +0000</pubDate>
+   <category>Industrias alimentarias (lácteos)</category>
+   <category>Nacional</category>
+   <source url="https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQnR1aDVrcG03V0lqM0szSnZoZFY1OGhvUWN6UGx6eU5LdHpCaTRJV1Z6cnRlZ0hGTDNBbGc5VDNoYzdtc3c2YzFjR0pGSmwyRlVBTEc0enZiMEQtWG1KUWlOMHBMTVhmMXBhbWFzeDFtbkRKbGRlQ3NGb1dIbWNVVVVWUUdVaTZ1UzFOLWZyTDlubWlZZkRvdUxPQkRaUkRTa0JWcU5CWXNrbWsxYzdibGhaaUJYTjk0MTdTd1dQb3VMX0h3VFF3bE5MSXRTY1dhdHpjNA?oc=5">Noticias del Vino</source>
+   <description>Noticias del Vino · Nacional</description>
+  </item>
+  <item>
    <title>El Gobierno de Aragón autoriza a Redeia acciones de gestión forestal en un monte de utilidad pública de Uncastillo</title>
    <link>https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQTU0Q3lKWkFSa3hWUmlpbm8zaURVT2NabnpudFBReEZ6Zkl6RVdUMVBIemd3QVNLNDh3bHZUVThNRTBLSHh1WnM2Q2lRSkFWRmZTdkFtQ29jdlUtSVZFYnB2TWFTQlFUN1RfQUFLeWw0ODlaNHZKUWpHa3h3dWRqX2NRX3pRRWxqWTBBeVJTdDY2bEJjXzlYZnI5bUhoY2pfSVR3X05ZczYtZlZaUUY4RExLRmtodFdFYUJjMENiSzYxRllJSXhCb2FyQlNUSk9zOEt3MFZVZEQtMnZMYVZYakx6bnBRYTg1?oc=5</link>
    <guid isPermaLink="false">1576a7d8c12028b8</guid>
@@ -36,6 +546,26 @@
    <category>Cantabria</category>
    <source url="https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQTU0Q3lKWkFSa3hWUmlpbm8zaURVT2NabnpudFBReEZ6Zkl6RVdUMVBIemd3QVNLNDh3bHZUVThNRTBLSHh1WnM2Q2lRSkFWRmZTdkFtQ29jdlUtSVZFYnB2TWFTQlFUN1RfQUFLeWw0ODlaNHZKUWpHa3h3dWRqX2NRX3pRRWxqWTBBeVJTdDY2bEJjXzlYZnI5bUhoY2pfSVR3X05ZczYtZlZaUUY4RExLRmtodFdFYUJjMENiSzYxRllJSXhCb2FyQlNUSk9zOEt3MFZVZEQtMnZMYVZYakx6bnBRYTg1?oc=5">Europa Press</source>
    <description>Europa Press · Cantabria</description>
+  </item>
+  <item>
+   <title>El tiempo en Bádames hoy, domingo 20 de diciembre</title>
+   <link>https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yYmRTdW03Zi1sRVhxc0xMUW5CRnRCSWdTcVpxMHFlblhrTm5oV0QtRVVMQkVlREMwNjZleVl5UUctb2E2dVBuWnRveHpCN2JfVnpvLXQzUmU?oc=5</link>
+   <guid isPermaLink="false">a4b072da60b06366</guid>
+   <pubDate>Sun, 20 Dec 2026 15:27:24 +0000</pubDate>
+   <category>Química y salud ambiental</category>
+   <category>Cantabria</category>
+   <source url="https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yYmRTdW03Zi1sRVhxc0xMUW5CRnRCSWdTcVpxMHFlblhrTm5oV0QtRVVMQkVlREMwNjZleVl5UUctb2E2dVBuWnRveHpCN2JfVnpvLXQzUmU?oc=5">La Vanguardia</source>
+   <description>La Vanguardia · Cantabria</description>
+  </item>
+  <item>
+   <title>Solicitantes de asilo recogen semillas para recuperar los montes incendiados</title>
+   <link>https://news.google.com/rss/articles/CBMiowFBVV95cUxNYmVnU2g3akVzdDZJWlg0QVJjdXFtdjJ3a3lsV3o4VUszclNkbWlTd0RoR2RqQ0hteFVZSEljYTVyTE1idFhGS2o4ak1RTnNrTzB5cHJNcHB5bk9mdjl0SS11UXVXRzl0b1hkbzhzUWJHaU1GMlNYd1dlYUNBbkRVY28wUTl3SzlUakdJbWpTc21rNlVFOEdNQ21SLWlka3ZEZVpJ?oc=5</link>
+   <guid isPermaLink="false">8d8ed27c667f506f</guid>
+   <pubDate>Sun, 20 Dec 2026 12:32:34 +0000</pubDate>
+   <category>Forestal y medio natural</category>
+   <category>Nacional</category>
+   <source url="https://news.google.com/rss/articles/CBMiowFBVV95cUxNYmVnU2g3akVzdDZJWlg0QVJjdXFtdjJ3a3lsV3o4VUszclNkbWlTd0RoR2RqQ0hteFVZSEljYTVyTE1idFhGS2o4ak1RTnNrTzB5cHJNcHB5bk9mdjl0SS11UXVXRzl0b1hkbzhzUWJHaU1GMlNYd1dlYUNBbkRVY28wUTl3SzlUakdJbWpTc21rNlVFOEdNQ21SLWlka3ZEZVpJ?oc=5">Avilared</source>
+   <description>Avilared · Nacional</description>
   </item>
   <item>
    <title>Continúan las labores de vigilancia y observación en el dique norte del Puerto de Gijón</title>
@@ -76,540 +606,6 @@
    <category>Nacional</category>
    <source url="https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQWxkRVRUV1lhNHVSZXVlbnVOMDhHQkM0aU50YzdyXzdtNkVKLXZlVkRQRFNrZTdfN3JVNXBCM2c0ZjR6Y2VXVUFGaURPdU55UnR0SWlNTW9CcGZtcEg5ZlJuRDZ6bWUybE1DcllOR19McWR0a3N2UHdRNEJ6OVpqeFhEbkItQlB6VWdrWHY5TFlzNkRfc3BHLXNYeHl4YXJzZ2pGdXdnTDJ2dDczeU9QVU5Pd1lmTHlHWEF3dkFoR1U0bUo2V24yRTFMMTIxNnkz?oc=5">Agronews Castilla y León</source>
    <description>Agronews Castilla y León · Nacional</description>
-  </item>
-  <item>
-   <title>Victoriano del Río conquista el 38.º Trofeo Taurino de los veterinarios con un toro de 572 kilos</title>
-   <link>https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQWxkRVRUV1lhNHVSZXVlbnVOMDhHQkM0aU50YzdyXzdtNkVKLXZlVkRQRFNrZTdfN3JVNXBCM2c0ZjR6Y2VXVUFGaURPdU55UnR0SWlNTW9CcGZtcEg5ZlJuRDZ6bWUybE1DcllOR19McWR0a3N2UHdRNEJ6OVpqeFhEbkItQlB6VWdrWHY5TFlzNkRfc3BHLXNYeHl4YXJzZ2pGdXdnTDJ2dDczeU9QVU5Pd1lmTHlHWEF3dkFoR1U0bUo2V24yRTFMMTIxNnkz?oc=5</link>
-   <guid isPermaLink="false">bd0f7f29466da792</guid>
-   <pubDate>Sun, 20 Dec 2026 10:00:57 +0000</pubDate>
-   <category>Ganadería y sanidad animal</category>
-   <category>Nacional</category>
-   <source url="https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQWxkRVRUV1lhNHVSZXVlbnVOMDhHQkM0aU50YzdyXzdtNkVKLXZlVkRQRFNrZTdfN3JVNXBCM2c0ZjR6Y2VXVUFGaURPdU55UnR0SWlNTW9CcGZtcEg5ZlJuRDZ6bWUybE1DcllOR19McWR0a3N2UHdRNEJ6OVpqeFhEbkItQlB6VWdrWHY5TFlzNkRfc3BHLXNYeHl4YXJzZ2pGdXdnTDJ2dDczeU9QVU5Pd1lmTHlHWEF3dkFoR1U0bUo2V24yRTFMMTIxNnkz?oc=5">Agronews Castilla y León</source>
-   <description>Agronews Castilla y León · Nacional</description>
-  </item>
-  <item>
-   <title>La cadena alimentaria lleva cenas, donaciones y compañía a los más desfavorecidos por Navidad</title>
-   <link>https://efeagro.com/iniciativas-solidarias-alimentacion-navidad/</link>
-   <guid isPermaLink="false">29131386f8a72140</guid>
-   <pubDate>Sun, 20 Dec 2026 09:20:49 +0000</pubDate>
-   <category>Industrias alimentarias (lácteos)</category>
-   <category>Nacional</category>
-   <source url="https://efeagro.com/iniciativas-solidarias-alimentacion-navidad/">EFEAgro</source>
-   <description>La cadena alimentaria saca su cara más solidaria en Navidad con iniciativas que organizan comidas festivas para personas sin hogar o en riesgo de pobreza, donaciones de alimentos y juguetes, visitas a residencias de ancianos y acciones para promover el…</description>
-  </item>
-  <item>
-   <title>El tiempo en Mogro hoy, domingo 20 de diciembre</title>
-   <link>https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XVjF2d1BhUW03WFhnWG1vWVFqZjZMd05ZOWVEZ3QzYzZsaV9GT1JZRGRrU3BvWXFQR1RmMmRCc083UEh0T2d2ckg5V29aeWlLREdQMU93?oc=5</link>
-   <guid isPermaLink="false">efc6dc8d743b53a5</guid>
-   <pubDate>Sun, 20 Dec 2026 09:18:04 +0000</pubDate>
-   <category>Química y salud ambiental</category>
-   <category>Cantabria</category>
-   <source url="https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XVjF2d1BhUW03WFhnWG1vWVFqZjZMd05ZOWVEZ3QzYzZsaV9GT1JZRGRrU3BvWXFQR1RmMmRCc083UEh0T2d2ckg5V29aeWlLREdQMU93?oc=5">La Vanguardia</source>
-   <description>La Vanguardia · Cantabria</description>
-  </item>
-  <item>
-   <title>El tiempo en Guarnizo hoy, domingo 20 de diciembre</title>
-   <link>https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoQ0pHRC14R2NtMk9EZU1ITGRTVnZyMklRTXRiZTd2N2FXWWh6TlVuODRSWEVwREF4VHkwbWhYcThxUDIyVS1TOTRpdUtUUl90T0xkWmxDamprdw?oc=5</link>
-   <guid isPermaLink="false">104ff0faf6a1543b</guid>
-   <pubDate>Sun, 20 Dec 2026 09:16:49 +0000</pubDate>
-   <category>Química y salud ambiental</category>
-   <category>Cantabria</category>
-   <source url="https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoQ0pHRC14R2NtMk9EZU1ITGRTVnZyMklRTXRiZTd2N2FXWWh6TlVuODRSWEVwREF4VHkwbWhYcThxUDIyVS1TOTRpdUtUUl90T0xkWmxDamprdw?oc=5">La Vanguardia</source>
-   <description>La Vanguardia · Cantabria</description>
-  </item>
-  <item>
-   <title>Santander enfrenta una Navidad bajo alerta por riesgo de incendios forestales</title>
-   <link>https://news.google.com/rss/articles/CBMiugFBVV95cUxQb1VacVZLSXBEZUZLWTFsc2h5d0FtWDd1bnE1cU56dkJIdDVqZUg4c3hBSmlYeHVNMHY5Rk1LSXppN0NQdEZHQkduVTM3VGtrMkNzeDFaMmFBYUVSTV9WanpQSlhYQjFKbjg5ejNsMWh3ZmdUbGVXOE5TdFY2bk41Q0NPUHEyN25wZS1vZ0E4NzlWWjN5LWZQNGQ1T3VXLXZ0bGN5ejJfVmh0c0JGUEc3ZlAtNmVmSEllcUE?oc=5</link>
-   <guid isPermaLink="false">75b5311c5e11dbf3</guid>
-   <pubDate>Sun, 20 Dec 2026 09:11:05 +0000</pubDate>
-   <category>Forestal y medio natural</category>
-   <category>Cantabria</category>
-   <source url="https://news.google.com/rss/articles/CBMiugFBVV95cUxQb1VacVZLSXBEZUZLWTFsc2h5d0FtWDd1bnE1cU56dkJIdDVqZUg4c3hBSmlYeHVNMHY5Rk1LSXppN0NQdEZHQkduVTM3VGtrMkNzeDFaMmFBYUVSTV9WanpQSlhYQjFKbjg5ejNsMWh3ZmdUbGVXOE5TdFY2bk41Q0NPUHEyN25wZS1vZ0E4NzlWWjN5LWZQNGQ1T3VXLXZ0bGN5ejJfVmh0c0JGUEc3ZlAtNmVmSEllcUE?oc=5">www.diariodelsur.com.co</source>
-   <description>www.diariodelsur.com.co · Cantabria</description>
-  </item>
-  <item>
-   <title>Bodegas Robles seguirá representando al sector del vino ecológico en Ecovalia</title>
-   <link>https://news.google.com/rss/articles/CBMijAFBVV95cUxNVjRDb0NBVXVrY2hsU2cxc2cyMmVvS3FHUlpTOW83UF9QenVHYXh6RXFjMlJPRUc0TXkyeFVsQjFPd1QxS0RrM0RZamZXd3RmMzNrdTcxMUxQcW9mTG01SE5WQnpWTGdWMzVzVUVWUUNvVjZWRTFjY3d5Wmw1YnRXemM0YW1ZUkpLZl9wZg?oc=5</link>
-   <guid isPermaLink="false">3ffebae0969cd6a8</guid>
-   <pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
-   <category>Agricultura y agroecología</category>
-   <category>Nacional</category>
-   <source url="https://news.google.com/rss/articles/CBMijAFBVV95cUxNVjRDb0NBVXVrY2hsU2cxc2cyMmVvS3FHUlpTOW83UF9QenVHYXh6RXFjMlJPRUc0TXkyeFVsQjFPd1QxS0RrM0RZamZXd3RmMzNrdTcxMUxQcW9mTG01SE5WQnpWTGdWMzVzVUVWUUNvVjZWRTFjY3d5Wmw1YnRXemM0YW1ZUkpLZl9wZg?oc=5">Montilla Digital</source>
-   <description>Montilla Digital · Nacional</description>
-  </item>
-  <item>
-   <title>Queso francés madurado en fortaleza gana el World Cheese Awards 2026 y ya llega a España</title>
-   <link>https://news.google.com/rss/articles/CBMinAFBVV95cUxPX29hdmNqbjF0eFNXWnN1T2ZvVGxhdnJGTGU4RlVyQWlBM2dLZ21MSzk4eWVhNThtOHU3d1RlOUZMLWFJcDlKQXJJTllIQ3NfYWx5X21nNEV4eG1OQXpSbUQ5UmhWZUVlZ0xfM1VhdUxuOFE2bG5Ea2NWZVNYcDFMSFpzR19GcDJBaUN4V0JQY3pnQWRRUG9XaGllVkY?oc=5</link>
-   <guid isPermaLink="false">f88835605f972720</guid>
-   <pubDate>Sun, 20 Dec 2026 07:01:10 +0000</pubDate>
-   <category>Industrias alimentarias (lácteos)</category>
-   <category>Nacional</category>
-   <source url="https://news.google.com/rss/articles/CBMinAFBVV95cUxPX29hdmNqbjF0eFNXWnN1T2ZvVGxhdnJGTGU4RlVyQWlBM2dLZ21MSzk4eWVhNThtOHU3d1RlOUZMLWFJcDlKQXJJTllIQ3NfYWx5X21nNEV4eG1OQXpSbUQ5UmhWZUVlZ0xfM1VhdUxuOFE2bG5Ea2NWZVNYcDFMSFpzR19GcDJBaUN4V0JQY3pnQWRRUG9XaGllVkY?oc=5">Columna Digital</source>
-   <description>Columna Digital · Nacional</description>
-  </item>
-  <item>
-   <title>Rhin Garden: para comer bien y sin prisas</title>
-   <link>https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ091OVVHMWtkaTd6bjdnY3YzVW1tOEFJdmNfLVFtcEVCb0JjWkN1dXZac2VrT0FrejFsa1ZWRkRudHZWZW80SHFrVzNYWHVEMEY5aERDVE50T3F5UXZsQTdNMjAwRVkxR1hhaWZqUlhEejFtZzhyNGFKSHNTbVI3MGltUklnVEdHUUg3b3lzd3ZmUXhydW9OOFA5Y2w4Qmk0?oc=5</link>
-   <guid isPermaLink="false">7ba47dc05df01fcf</guid>
-   <pubDate>Sun, 20 Dec 2026 06:51:59 +0000</pubDate>
-   <category>Industrias alimentarias (lácteos)</category>
-   <category>Cantabria</category>
-   <source url="https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ091OVVHMWtkaTd6bjdnY3YzVW1tOEFJdmNfLVFtcEVCb0JjWkN1dXZac2VrT0FrejFsa1ZWRkRudHZWZW80SHFrVzNYWHVEMEY5aERDVE50T3F5UXZsQTdNMjAwRVkxR1hhaWZqUlhEejFtZzhyNGFKSHNTbVI3MGltUklnVEdHUUg3b3lzd3ZmUXhydW9OOFA5Y2w4Qmk0?oc=5">El Diario Montañés</source>
-   <description>El Diario Montañés · Cantabria</description>
-  </item>
-  <item>
-   <title>Antonio Sanz, el político del año en Andalucía en el año más catastrófico: adiós a un 2026 con el 70% de los días con emergencias</title>
-   <link>https://news.google.com/rss/articles/CBMi_gFBVV95cUxNRHYyN2NYSk53NExsOUdPSkx6S21Xb0FTdVRBUWNNZVN4eTRZMXV4RFpSWW16Mkg1WmNaQkkwaUdPNld3YjRJVXh1QzN4MXNEYk5uc2g5Z1hiOUhVQm9SZ2tDQlhyVW82ZjlURWY5REtET2txZXBUVUFCaVlvVGpKb1JCSWRhcGg4LTVvR3gzdllXeDM2RG5nd1c2LUNyOGlWZllqdlA1VEx0S0toTDJydnNaTUx0c3dmQjFkbkxONmFwZUswTTl5clc0Undpd3YzSUJBZ0dLZUF0QWNHX2Nma3pPOG0yd09RWTFldEtIYzdfOXY4RENGUTdKZWZTUQ?oc=5</link>
-   <guid isPermaLink="false">35effdf8215596d8</guid>
-   <pubDate>Sun, 20 Dec 2026 06:27:10 +0000</pubDate>
-   <category>Forestal y medio natural</category>
-   <category>Nacional</category>
-   <source url="https://news.google.com/rss/articles/CBMi_gFBVV95cUxNRHYyN2NYSk53NExsOUdPSkx6S21Xb0FTdVRBUWNNZVN4eTRZMXV4RFpSWW16Mkg1WmNaQkkwaUdPNld3YjRJVXh1QzN4MXNEYk5uc2g5Z1hiOUhVQm9SZ2tDQlhyVW82ZjlURWY5REtET2txZXBUVUFCaVlvVGpKb1JCSWRhcGg4LTVvR3gzdllXeDM2RG5nd1c2LUNyOGlWZllqdlA1VEx0S0toTDJydnNaTUx0c3dmQjFkbkxONmFwZUswTTl5clc0Undpd3YzSUJBZ0dLZUF0QWNHX2Nma3pPOG0yd09RWTFldEtIYzdfOXY4RENGUTdKZWZTUQ?oc=5">lavozdelsur.es</source>
-   <description>lavozdelsur.es · Nacional</description>
-  </item>
-  <item>
-   <title>Altas temperaturas ponen en alerta a varias regiones de Colo</title>
-   <link>https://news.google.com/rss/articles/CBMixAFBVV95cUxNWF90NlZsTDJSaThrcGkxMTdBQURiSkd6SGJuRjA1X1g1am9VZGNQcDlya1pXTUZ5bFhob1M2bjlFRWo3OHBNVkg4OThfZkpUMTkwQmcyd05IT2cycVJyaVo0UmZuNFVCMmtuSmdmbEh1UHZPZ3h0bkkzM0tDS2E2dlRSVDJuLVh3aWFFd1lYTnhkeWJoVlRqQm1YVWRfZGp6TUVMV3Y5TVBlNVNYd2pjeXNLdC1Gd2NNdVhoY2NrLVc2T2RC?oc=5</link>
-   <guid isPermaLink="false">442527a6f82637cc</guid>
-   <pubDate>Sun, 20 Dec 2026 01:33:00 +0000</pubDate>
-   <category>Forestal y medio natural</category>
-   <category>Nacional</category>
-   <source url="https://news.google.com/rss/articles/CBMixAFBVV95cUxNWF90NlZsTDJSaThrcGkxMTdBQURiSkd6SGJuRjA1X1g1am9VZGNQcDlya1pXTUZ5bFhob1M2bjlFRWo3OHBNVkg4OThfZkpUMTkwQmcyd05IT2cycVJyaVo0UmZuNFVCMmtuSmdmbEh1UHZPZ3h0bkkzM0tDS2E2dlRSVDJuLVh3aWFFd1lYTnhkeWJoVlRqQm1YVWRfZGp6TUVMV3Y5TVBlNVNYd2pjeXNLdC1Gd2NNdVhoY2NrLVc2T2RC?oc=5">diariodelsur.com.co</source>
-   <description>diariodelsur.com.co · Nacional</description>
-  </item>
-  <item>
-   <title>El tiempo en Hinojedo hoy, sábado 19 de diciembre</title>
-   <link>https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HcWx1Q3YzQ1JYTk03NUJJWmJKZVpEOEFVN1hGanFpWnBNbUVJbHVsYnEyWWJHUlpNaFZORjZUMW8tOC1aY1gyS2RzY2NXeGNac253ZUYyVzJVQQ?oc=5</link>
-   <guid isPermaLink="false">dc0b1e8d73dd4d23</guid>
-   <pubDate>Sat, 19 Dec 2026 22:52:40 +0000</pubDate>
-   <category>Química y salud ambiental</category>
-   <category>Cantabria</category>
-   <source url="https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HcWx1Q3YzQ1JYTk03NUJJWmJKZVpEOEFVN1hGanFpWnBNbUVJbHVsYnEyWWJHUlpNaFZORjZUMW8tOC1aY1gyS2RzY2NXeGNac253ZUYyVzJVQQ?oc=5">La Vanguardia</source>
-   <description>La Vanguardia · Cantabria</description>
-  </item>
-  <item>
-   <title>El desconocido pueblo de Cantabria donde Adriana Ugarte ha encontrado la paz</title>
-   <link>https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYThtVlhfTDd5NmtZR1Q5bE9IUlljMEJTdFdnNS0tcTZfRjIyU01BU01KUWE0TXI3dDVUZEswVm9TZmszWkZoWVNfMTVTVFN6UUdoVkwyQnA3cXFKSVRHR1d0UE9YeVhuZlpTcy10YWtjM0RnV25kbHpuOUE3T1BxUTV3LUltX2VkQlI5UHRGS0ptQnBIVUc4LUlidEJXQ1c4TVBTT01aWGFTRzRJSzdNLVpGOE80M3NwQ1pQVmdDQ2JRN1FVTmFoaXZDNTBBcmlLcUE?oc=5</link>
-   <guid isPermaLink="false">b4fe941a7d326a59</guid>
-   <pubDate>Sat, 19 Dec 2026 21:35:03 +0000</pubDate>
-   <category>Industrias alimentarias (lácteos)</category>
-   <category>Cantabria</category>
-   <source url="https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYThtVlhfTDd5NmtZR1Q5bE9IUlljMEJTdFdnNS0tcTZfRjIyU01BU01KUWE0TXI3dDVUZEswVm9TZmszWkZoWVNfMTVTVFN6UUdoVkwyQnA3cXFKSVRHR1d0UE9YeVhuZlpTcy10YWtjM0RnV25kbHpuOUE3T1BxUTV3LUltX2VkQlI5UHRGS0ptQnBIVUc4LUlidEJXQ1c4TVBTT01aWGFTRzRJSzdNLVpGOE80M3NwQ1pQVmdDQ2JRN1FVTmFoaXZDNTBBcmlLcUE?oc=5">Noticias del Vino</source>
-   <description>Noticias del Vino · Cantabria</description>
-  </item>
-  <item>
-   <title>Grupo Silvoturismo cierra un 2026 clave, expandiendo la economía circular por toda España</title>
-   <link>https://news.google.com/rss/articles/CBMiswFBVV95cUxNNEVjcDdRSEdzWUdaYkFjN2dLYUY4azdENmpfdWVGM2dodFNjVldIYnVQZVltTFFIOGZlZHJESzFjS2RjelRhMlc0VlMtUXpYR2xHWGFOUUp1bHgwUVVKZFBRNWx3aUdaZkVycVZ0V1AzcmY3WmQybTJIc3VDVC1TWVVFeTVlMHFIMWJCWkFzTmtNMV9QdnM0U1RFd2hOWlVOSEF3dTN5dEhoV2hjWFpDOENFUdIBuAFBVV95cUxQeEtadjFEenpBWTkwZjdTVV8zYjVZbVpGLVBhc0Z4ZWhsTFcwamgydWR4OFZEN1hyb2ZpdUNxTkZ1MHp0bWxLUHJsWl9haXpHOFhfZlQ0TTdFZGZ1UTFDd19KTmlPQXVEY19xYU12RmJOa1cwMU9GZE1sc2VQT1NrV1N6bG9MTTlvY1RsVzJFZHdOQjFZY2p0NUJTU09QS3N4VC0tUmZjY29SRW1uOGlyY2hmajdZdlBE?oc=5</link>
-   <guid isPermaLink="false">83c55344b5b89f03</guid>
-   <pubDate>Sat, 19 Dec 2026 21:30:29 +0000</pubDate>
-   <category>Forestal y medio natural</category>
-   <category>Nacional</category>
-   <source url="https://news.google.com/rss/articles/CBMiswFBVV95cUxNNEVjcDdRSEdzWUdaYkFjN2dLYUY4azdENmpfdWVGM2dodFNjVldIYnVQZVltTFFIOGZlZHJESzFjS2RjelRhMlc0VlMtUXpYR2xHWGFOUUp1bHgwUVVKZFBRNWx3aUdaZkVycVZ0V1AzcmY3WmQybTJIc3VDVC1TWVVFeTVlMHFIMWJCWkFzTmtNMV9QdnM0U1RFd2hOWlVOSEF3dTN5dEhoV2hjWFpDOENFUdIBuAFBVV95cUxQeEtadjFEenpBWTkwZjdTVV8zYjVZbVpGLVBhc0Z4ZWhsTFcwamgydWR4OFZEN1hyb2ZpdUNxTkZ1MHp0bWxLUHJsWl9haXpHOFhfZlQ0TTdFZGZ1UTFDd19KTmlPQXVEY19xYU12RmJOa1cwMU9GZE1sc2VQT1NrV1N6bG9MTTlvY1RsVzJFZHdOQjFZY2p0NUJTU09QS3N4VC0tUmZjY29SRW1uOGlyY2hmajdZdlBE?oc=5">Información</source>
-   <description>Información · Nacional</description>
-  </item>
-  <item>
-   <title>Rescataron una fábrica de tractores cuando estaba quebrada, llegaron a controlar el 21% del mercado y hoy enfrentan una nueva crisis</title>
-   <link>https://news.google.com/rss/articles/CBMi_gFBVV95cUxQSjMyZ180Rnd6SDZxdVFYWjFFenR2cnk5UW9zNW1ETW9TVmI3S0JoczRnY0huSkRyVXRTeTUwRnM0R1JvUHhncUZCaDFCMmNxWE1sV09PUzA5eWdDTzBUNGkyS2VpMkpNc2Rfa3lnb1o5MDNxMUtkZW0xNVFPQUNEemlKenE3TlpjRy1CUGtlaDloc3JnaWtabEdfQjN4MFNyU1lxaFNhQWdoeV9PS056bGxDcm12dXI0X3JSZm5HMUVfZGx0RVl1QWhIbWJRMEtIZUZSMEZGN1Y2VTVZOHdzOHZORlhyTDJfQzFUaHVGbzlwYV9hOHFRYmN5LVVGdw?oc=5</link>
-   <guid isPermaLink="false">867b5d636e0ba3e7</guid>
-   <pubDate>Sat, 19 Dec 2026 20:51:14 +0000</pubDate>
-   <category>Electromecánica de maquinaria</category>
-   <category>Nacional</category>
-   <source url="https://news.google.com/rss/articles/CBMi_gFBVV95cUxQSjMyZ180Rnd6SDZxdVFYWjFFenR2cnk5UW9zNW1ETW9TVmI3S0JoczRnY0huSkRyVXRTeTUwRnM0R1JvUHhncUZCaDFCMmNxWE1sV09PUzA5eWdDTzBUNGkyS2VpMkpNc2Rfa3lnb1o5MDNxMUtkZW0xNVFPQUNEemlKenE3TlpjRy1CUGtlaDloc3JnaWtabEdfQjN4MFNyU1lxaFNhQWdoeV9PS056bGxDcm12dXI0X3JSZm5HMUVfZGx0RVl1QWhIbWJRMEtIZUZSMEZGN1Y2VTVZOHdzOHZORlhyTDJfQzFUaHVGbzlwYV9hOHFRYmN5LVVGdw?oc=5">TeleSol Diario</source>
-   <description>TeleSol Diario · Nacional</description>
-  </item>
-  <item>
-   <title>Castilla y León lidera los grandes incendios en un año que deja 302.000 hectáreas calcinadas</title>
-   <link>https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLUxUS3VDZ1BubzBQMlhXbmZueFV4SGdfMjN0TloxMUhfWjBVNmxlME84Y0RkejZEaUJtbFdtcWVfN1VZYnJDTEhlWFJvQy0xUVJvVy1VSkRrZnByQV82aXM5UWVpOXk5ZGZQMW5IZ3phSGZYT0w1aFFiaVlKZG42UUpUc2hPSXpKVDN1Z2lsOElBa2xrUHMyZnVvb2RvMzFzaGg4V1I2Z1o0cDdzQ0tSczFtUEh1SGVkT3RvVmNNTG92QU55SGlhUi1jS0ozUjZhSHBIdzYxcEU?oc=5</link>
-   <guid isPermaLink="false">39b2008e2b09baae</guid>
-   <pubDate>Sat, 19 Dec 2026 19:02:00 +0000</pubDate>
-   <category>Forestal y medio natural</category>
-   <category>Nacional</category>
-   <source url="https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLUxUS3VDZ1BubzBQMlhXbmZueFV4SGdfMjN0TloxMUhfWjBVNmxlME84Y0RkejZEaUJtbFdtcWVfN1VZYnJDTEhlWFJvQy0xUVJvVy1VSkRrZnByQV82aXM5UWVpOXk5ZGZQMW5IZ3phSGZYT0w1aFFiaVlKZG42UUpUc2hPSXpKVDN1Z2lsOElBa2xrUHMyZnVvb2RvMzFzaGg4V1I2Z1o0cDdzQ0tSczFtUEh1SGVkT3RvVmNNTG92QU55SGlhUi1jS0ozUjZhSHBIdzYxcEU?oc=5">Tribuna de Salamanca.</source>
-   <description>Tribuna de Salamanca. · Nacional</description>
-  </item>
-  <item>
-   <title>🐶 La Guardia Civil rescata a dos cachorros que se encontrabanen una parcela sin acceso a agua y en condiciones de alimentación inadecuadas en Sueca, Valencia
-
-🎥 Guardia Civil
-
-#GuardiaCivil #Perros #Rescate #Animales #Valencia</title>
-   <link>https://news.google.com/rss/articles/CBMi3AFBVV95cUxQczZYeVBKVjlqeHJubGhLVnJZS1pfUFRGRXlfeTBJb0N2MFY5ZHRfRXJfQ2JuSHk5SlBjOGpoZEowTDk5MVExZGlaVnMxUlVkM1J1ZzNBZzc3ZHVSTHJMNkZ3cFVEeHRpR0wwdUdMb1UyaXdBdlRUbVdkT09YbmZWTVMtc25kbHo2V0FvT2RGNXBPeXo5YmtoWEdSVjF0TzdvcHFSb1JpZmphc2FfT0hIcVM3Qm0zZGJ0LXRaUVF3d0FiV3p5MC00SlF1RklkNW1LMjEyWE5MWFBXdDJi?oc=5</link>
-   <guid isPermaLink="false">e48a5da6d6f2b560</guid>
-   <pubDate>Sat, 19 Dec 2026 19:00:16 +0000</pubDate>
-   <category>Forestal y medio natural</category>
-   <category>Nacional</category>
-   <source url="https://news.google.com/rss/articles/CBMi3AFBVV95cUxQczZYeVBKVjlqeHJubGhLVnJZS1pfUFRGRXlfeTBJb0N2MFY5ZHRfRXJfQ2JuSHk5SlBjOGpoZEowTDk5MVExZGlaVnMxUlVkM1J1ZzNBZzc3ZHVSTHJMNkZ3cFVEeHRpR0wwdUdMb1UyaXdBdlRUbVdkT09YbmZWTVMtc25kbHo2V0FvT2RGNXBPeXo5YmtoWEdSVjF0TzdvcHFSb1JpZmphc2FfT0hIcVM3Qm0zZGJ0LXRaUVF3d0FiV3p5MC00SlF1RklkNW1LMjEyWE5MWFBXdDJi?oc=5">Facebook</source>
-   <description>Facebook · Nacional</description>
-  </item>
-  <item>
-   <title>El tiempo en Treto (Cantabria) hoy, sábado 19 de diciembre</title>
-   <link>https://news.google.com/rss/articles/CBMiVkFVX3lxTE53NVBsaW5nZWx5X0FVSVV6UDhrUEFMeVN3YmhJVTIxZFhjZ2pyUGZrbnhoclNSYzVtV2lSOUpUM1hmN0ZMdGNwa3lVNkp1TGc5ZmJfVFB3?oc=5</link>
-   <guid isPermaLink="false">28ec6a8568277d83</guid>
-   <pubDate>Sat, 19 Dec 2026 18:29:16 +0000</pubDate>
-   <category>Química y salud ambiental</category>
-   <category>Cantabria</category>
-   <source url="https://news.google.com/rss/articles/CBMiVkFVX3lxTE53NVBsaW5nZWx5X0FVSVV6UDhrUEFMeVN3YmhJVTIxZFhjZ2pyUGZrbnhoclNSYzVtV2lSOUpUM1hmN0ZMdGNwa3lVNkp1TGc5ZmJfVFB3?oc=5">La Vanguardia</source>
-   <description>La Vanguardia · Cantabria</description>
-  </item>
-  <item>
-   <title>La Policía Local atiende una docena de incidencias por el temporal</title>
-   <link>https://news.google.com/rss/articles/CBMiswFBVV95cUxQalpabDZQYWtwa21uZmxOVUZvV2JtQVk4V1pGek5Pa2NqNHd2MWdKRjhJalBFZWtlLWZMMU5ZYnhnTFgzNGZlUWR5bXgzZzdkS203TDVWem0wUzVTWm5VUld3VUtYMXo0WGxXUi0zZklYeXZaSHpHamRUY0UtYUtCMUh5QWMwcGhvRTJHTEVLZTItNHJURVVqZDJqci1xdnY1YXlveEk5X2V2eXZOY2JhenVQOA?oc=5</link>
-   <guid isPermaLink="false">8e5b480455873fba</guid>
-   <pubDate>Sat, 19 Dec 2026 18:11:21 +0000</pubDate>
-   <category>Jardinería, floristería y paisajismo</category>
-   <category>Cantabria</category>
-   <source url="https://news.google.com/rss/articles/CBMiswFBVV95cUxQalpabDZQYWtwa21uZmxOVUZvV2JtQVk4V1pGek5Pa2NqNHd2MWdKRjhJalBFZWtlLWZMMU5ZYnhnTFgzNGZlUWR5bXgzZzdkS203TDVWem0wUzVTWm5VUld3VUtYMXo0WGxXUi0zZklYeXZaSHpHamRUY0UtYUtCMUh5QWMwcGhvRTJHTEVLZTItNHJURVVqZDJqci1xdnY1YXlveEk5X2V2eXZOY2JhenVQOA?oc=5">Europa Press</source>
-   <description>Europa Press · Cantabria</description>
-  </item>
-  <item>
-   <title>El tiempo en Isla hoy, sábado 19 de diciembre</title>
-   <link>https://news.google.com/rss/articles/CBMiVEFVX3lxTE56YTBYVk1JUGxjTUI3cjdub1Z1a3RDU21QZXM4UXpLS3dfMkZlbHRwXzBVbXR2MUt3RVBqaUNGZXpQRjVwenRQMURENU5SVDBCV2ltQg?oc=5</link>
-   <guid isPermaLink="false">e8a1f75754b14f18</guid>
-   <pubDate>Sat, 19 Dec 2026 18:00:37 +0000</pubDate>
-   <category>Química y salud ambiental</category>
-   <category>Cantabria</category>
-   <source url="https://news.google.com/rss/articles/CBMiVEFVX3lxTE56YTBYVk1JUGxjTUI3cjdub1Z1a3RDU21QZXM4UXpLS3dfMkZlbHRwXzBVbXR2MUt3RVBqaUNGZXpQRjVwenRQMURENU5SVDBCV2ltQg?oc=5">La Vanguardia</source>
-   <description>La Vanguardia · Cantabria</description>
-  </item>
-  <item>
-   <title>La XIV Copa de Navidad de Córdoba Ecuestre reúne público en jornada de Doma Vaquera</title>
-   <link>https://news.google.com/rss/articles/CBMi9AFBVV95cUxPZE90b2R3THM1U2dhQ3JLa1FhSUlMOWhDR2NnaDZxOS1GclJyZ3hvZ1pfZVVIaWNwNkdsU08yODl6MGo2R0dTRXpDbXY0dERLZmRVQm5WZ2J2LW1IM3BsTVZNWnktTG5MTU5SekZ0d0xwck9XdHJhWEZ1Q2E0aVJzYUhsV0Z3bkZHV2tKMkpFeWk0bWxoOWZ3OG9lenlzWEVBTmxFNE9BVVlTc0FObnNQalR3Wm1scXF0bEp4Wk9SS0I1amEybFVnVHo4VkQ4SGNvRFllS3pkR25OMkU2UEdoSmkyMnBfOThuaDc0Rm5LVnNaVzBS0gH6AUFVX3lxTFB0NTN0Q3ZNVThhZTNuSTJ1MDlzX05UbDZNbFMtYlZTMy16WVF1Y2dITVpJdms4WDFEVmtVQ0JwRGdabFNHSXB6d0UyZy1hNW9kQjhVaWlmaTdvcl9XOUdFTDd4aVd0TGFWX0l1eFdON2JkeHhrSnRYaGdNdVpQcjFQWk9sc3c2dUpxYVp2b3FENE9OSEdUbjBoOHE4azBsaG83Mm1XMUJKeXhCalNkMS1lUUkyczlFcTM5UEFPbVVtaU5SUVhRVUQ3YnRtdFVjSUI2SHlreWV3d0tEX2FxQlJFWERkM0FhbU1nMUpYX0NRR2NBUURhZkxJSFE?oc=5</link>
-   <guid isPermaLink="false">34a0042b76b6fdb5</guid>
-   <pubDate>Sat, 19 Dec 2026 17:49:19 +0000</pubDate>
-   <category>Actividades ecuestres</category>
-   <category>Nacional</category>
-   <source url="https://news.google.com/rss/articles/CBMi9AFBVV95cUxPZE90b2R3THM1U2dhQ3JLa1FhSUlMOWhDR2NnaDZxOS1GclJyZ3hvZ1pfZVVIaWNwNkdsU08yODl6MGo2R0dTRXpDbXY0dERLZmRVQm5WZ2J2LW1IM3BsTVZNWnktTG5MTU5SekZ0d0xwck9XdHJhWEZ1Q2E0aVJzYUhsV0Z3bkZHV2tKMkpFeWk0bWxoOWZ3OG9lenlzWEVBTmxFNE9BVVlTc0FObnNQalR3Wm1scXF0bEp4Wk9SS0I1amEybFVnVHo4VkQ4SGNvRFllS3pkR25OMkU2UEdoSmkyMnBfOThuaDc0Rm5LVnNaVzBS0gH6AUFVX3lxTFB0NTN0Q3ZNVThhZTNuSTJ1MDlzX05UbDZNbFMtYlZTMy16WVF1Y2dITVpJdms4WDFEVmtVQ0JwRGdabFNHSXB6d0UyZy1hNW9kQjhVaWlmaTdvcl9XOUdFTDd4aVd0TGFWX0l1eFdON2JkeHhrSnRYaGdNdVpQcjFQWk9sc3c2dUpxYVp2b3FENE9OSEdUbjBoOHE4azBsaG83Mm1XMUJKeXhCalNkMS1lUUkyczlFcTM5UEFPbVVtaU5SUVhRVUQ3YnRtdFVjSUI2SHlreWV3d0tEX2FxQlJFWERkM0FhbU1nMUpYX0NRR2NBUURhZkxJSFE?oc=5">Diario en Positivo</source>
-   <description>Diario en Positivo · Nacional</description>
-  </item>
-  <item>
-   <title>Reportaje | Estudiantes de la Facultad de Ciencias UCSC fortalecen su formación científica mediante pasantía de investigación en España</title>
-   <link>https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVjJXUnRUOWRvZGRpc0NJR2x2ZjV1ajY1VjVqWlRfay1xWTJtMmdsaGtSYnNPSUFzVFlxVEFSbGRRV2NNSmlUVG1mYXJyLWxYQTJYSVFobkE5SmFaMFU1R203SFk5SjZTYnRXYnBHZzBEcExYM052Ui12LUkxSDVnLW9ockt6bjNXTkRtUFZaMkFnSV9yQ3A1eHNYVkFBWkM1UVZ5TXU5R2FoTVhWczZ4cWRENEhaaWQ2VWJkWUVoc0lnank1ZG5ESlhFU3g2WlFCSFVULUQtaENocGtRa1dPY0FMUkRFdUpma0tpSE13?oc=5</link>
-   <guid isPermaLink="false">c6ee8fc961402950</guid>
-   <pubDate>Sat, 19 Dec 2026 17:35:58 +0000</pubDate>
-   <category>Química y salud ambiental</category>
-   <category>Nacional</category>
-   <source url="https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVjJXUnRUOWRvZGRpc0NJR2x2ZjV1ajY1VjVqWlRfay1xWTJtMmdsaGtSYnNPSUFzVFlxVEFSbGRRV2NNSmlUVG1mYXJyLWxYQTJYSVFobkE5SmFaMFU1R203SFk5SjZTYnRXYnBHZzBEcExYM052Ui12LUkxSDVnLW9ockt6bjNXTkRtUFZaMkFnSV9yQ3A1eHNYVkFBWkM1UVZ5TXU5R2FoTVhWczZ4cWRENEhaaWQ2VWJkWUVoc0lnank1ZG5ESlhFU3g2WlFCSFVULUQtaENocGtRa1dPY0FMUkRFdUpma0tpSE13?oc=5">Portal Educa</source>
-   <description>Portal Educa · Nacional</description>
-  </item>
-  <item>
-   <title>Desarticulada una red que introducía carne de ganado enfermo en el mercado de España y Portugal</title>
-   <link>https://news.google.com/rss/articles/CBMi3gFBVV95cUxPX25nRy1xYm94cnI2bURJMVU0aEg4Rzd5T21Ra3N0cURtNzBmVm1wSGxqdHB3cGtscUJnS09PZElyck1BeGwzWXZUdEpVTmlYZlJrWHV6bDVfOEp0OXR2Q29feW1TZURyM3o2SHpxMWhEdEJfaWVWQldvWFJPWC1uR1E2YjNfZnhhRnFlQnkwc2RiRkcxaTNDQXowTnN5aEVHN21pREtEczJUYm0tSmlJMW5FOEdJRGxBUkx3M2NSYm9yR1o4NTMyV0pSSllqN3hzVzJMZFhZbzcwU21kR1E?oc=5</link>
-   <guid isPermaLink="false">50fed8a952a3b88d</guid>
-   <pubDate>Sat, 19 Dec 2026 17:24:00 +0000</pubDate>
-   <category>Ganadería y sanidad animal</category>
-   <category>Nacional</category>
-   <source url="https://news.google.com/rss/articles/CBMi3gFBVV95cUxPX25nRy1xYm94cnI2bURJMVU0aEg4Rzd5T21Ra3N0cURtNzBmVm1wSGxqdHB3cGtscUJnS09PZElyck1BeGwzWXZUdEpVTmlYZlJrWHV6bDVfOEp0OXR2Q29feW1TZURyM3o2SHpxMWhEdEJfaWVWQldvWFJPWC1uR1E2YjNfZnhhRnFlQnkwc2RiRkcxaTNDQXowTnN5aEVHN21pREtEczJUYm0tSmlJMW5FOEdJRGxBUkx3M2NSYm9yR1o4NTMyV0pSSllqN3hzVzJMZFhZbzcwU21kR1E?oc=5">Crónica Balear</source>
-   <description>Crónica Balear · Nacional</description>
-  </item>
-  <item>
-   <title>El tiempo en Mirones hoy, sábado 19 de diciembre</title>
-   <link>https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IdlowbkdyS3RwX3VWVGZiZ0oyT2dKTV9EWlo4eTdyU3lmLTJwVlhpWHlWQ1pqaUVlSzAxQk5IZEFlR1FnR2JrdjlKWWxoc0g0TS1BTjdoWDc?oc=5</link>
-   <guid isPermaLink="false">d5ebce1e333e7637</guid>
-   <pubDate>Sat, 19 Dec 2026 15:28:49 +0000</pubDate>
-   <category>Química y salud ambiental</category>
-   <category>Cantabria</category>
-   <source url="https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IdlowbkdyS3RwX3VWVGZiZ0oyT2dKTV9EWlo4eTdyU3lmLTJwVlhpWHlWQ1pqaUVlSzAxQk5IZEFlR1FnR2JrdjlKWWxoc0g0TS1BTjdoWDc?oc=5">La Vanguardia</source>
-   <description>La Vanguardia · Cantabria</description>
-  </item>
-  <item>
-   <title>Bruselas desvela su reforma PAC: menos cargas y ayudas reorientadas para los agricultores españoles</title>
-   <link>https://news.google.com/rss/articles/CBMigAFBVV95cUxOeHZ5bUc2T0lCZm5BcWJ6X0ZZalVrNVJWY2tiYXhzS3hpV0xwNUNGNDdlZTZQX1phQjRqbVc4VFFrbF9Ra293QklKd0J5aThWaHpockF6Tklra2hlMk1ZbmlBaTdpYTJPZ2RJbERLdlpiS0Z6SHVJR3RVb1R2cmFRYw?oc=5</link>
-   <guid isPermaLink="false">c1051297cdd0248f</guid>
-   <pubDate>Sat, 19 Dec 2026 15:28:34 +0000</pubDate>
-   <category>Agricultura y agroecología</category>
-   <category>Nacional</category>
-   <source url="https://news.google.com/rss/articles/CBMigAFBVV95cUxOeHZ5bUc2T0lCZm5BcWJ6X0ZZalVrNVJWY2tiYXhzS3hpV0xwNUNGNDdlZTZQX1phQjRqbVc4VFFrbF9Ra293QklKd0J5aThWaHpockF6Tklra2hlMk1ZbmlBaTdpYTJPZ2RJbERLdlpiS0Z6SHVJR3RVb1R2cmFRYw?oc=5">MONCLOA.COM</source>
-   <description>MONCLOA.COM · Nacional</description>
-  </item>
-  <item>
-   <title>La Unne y el Ministerio de Educación firmaron un convenio en formación foresto-industrial</title>
-   <link>https://news.google.com/rss/articles/CBMisgFBVV95cUxOWGJ3TjBIRzNHaU5sUkFrSXRiTWtuYWRDVmM3Z1JteTZSMVVmTkpDMHNJZm9LQ3ZjbFFTZTdJcml0aWI4VlQ1Tm4xdWVjdW9jV3pVNExZYXNnMHJoQlAtbHdEVGk5S25SQWV5U29UdWxyVmQwSEdDb2JnaW5YWVhjN3pSSk5NX3R3M0hhakJNYnZYUktsY3NUZjk2bnFYWlRsZ1NjXzIxVFJ2UWs5Z3ZqU0d3?oc=5</link>
-   <guid isPermaLink="false">1d725d6c8bf8d631</guid>
-   <pubDate>Sat, 19 Dec 2026 14:15:59 +0000</pubDate>
-   <category>El centro y la FP</category>
-   <category>Nacional</category>
-   <source url="https://news.google.com/rss/articles/CBMisgFBVV95cUxOWGJ3TjBIRzNHaU5sUkFrSXRiTWtuYWRDVmM3Z1JteTZSMVVmTkpDMHNJZm9LQ3ZjbFFTZTdJcml0aWI4VlQ1Tm4xdWVjdW9jV3pVNExZYXNnMHJoQlAtbHdEVGk5S25SQWV5U29UdWxyVmQwSEdDb2JnaW5YWVhjN3pSSk5NX3R3M0hhakJNYnZYUktsY3NUZjk2bnFYWlRsZ1NjXzIxVFJ2UWs5Z3ZqU0d3?oc=5">Diario El Libertador de Corrientes</source>
-   <description>Diario El Libertador de Corrientes · Nacional</description>
-  </item>
-  <item>
-   <title>La quesería Fuente La Sierra, de Los Pedroches, logra el sexto puesto mundial en los World Cheese Awards y Los Peña, de Baena, suma tres medallas</title>
-   <link>https://news.google.com/rss/articles/CBMi9wFBVV95cUxNSEFYS21EeHJBTDBHc0NmNGJkX0dLT2V5SVpHcTRWWWdNVVdjZ1pmQ3Y3YjFwMlZHYXk2Q2ZlRDFpbGh0ZGxoVFYxOEZTQWtsQnNtR0dKM1BOTzQ3aERybGVfMnROWFBXUkdjUnZENEN3QXJtbnItMExyaHZLYVRuS0tvOEZHejZTNEJpOTBELS1FeklyWmlQZGVaZTBpRUtucC1YVFFFZ0hlZlVzdXpjN1Z0ekZnYXlBcDhLVVo4ZTlFZjNLWGh6c2hNdy1VajVFc3QtRTVjaE9FMDV3TFdnZG5hWlVrX3J4aXRDdDFlQmFSd1NMNGN3?oc=5</link>
-   <guid isPermaLink="false">3e29747d1524b817</guid>
-   <pubDate>Sat, 19 Dec 2026 14:13:43 +0000</pubDate>
-   <category>Industrias alimentarias (lácteos)</category>
-   <category>Nacional</category>
-   <source url="https://news.google.com/rss/articles/CBMi9wFBVV95cUxNSEFYS21EeHJBTDBHc0NmNGJkX0dLT2V5SVpHcTRWWWdNVVdjZ1pmQ3Y3YjFwMlZHYXk2Q2ZlRDFpbGh0ZGxoVFYxOEZTQWtsQnNtR0dKM1BOTzQ3aERybGVfMnROWFBXUkdjUnZENEN3QXJtbnItMExyaHZLYVRuS0tvOEZHejZTNEJpOTBELS1FeklyWmlQZGVaZTBpRUtucC1YVFFFZ0hlZlVzdXpjN1Z0ekZnYXlBcDhLVVo4ZTlFZjNLWGh6c2hNdy1VajVFc3QtRTVjaE9FMDV3TFdnZG5hWlVrX3J4aXRDdDFlQmFSd1NMNGN3?oc=5">https://cancionero.es/</source>
-   <description>https://cancionero.es/ · Nacional</description>
-  </item>
-  <item>
-   <title>El PSOE acusa a Azcón de dejar sin ayuda al 70% de los agricultores que optan a modernizar sus explotaciones</title>
-   <link>https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVnZOR1JwU2I0VXcxU29yM1V1Mnh2ZUF1Y2w0QUJCVEtjdHpzNmQyX0FjcG5GYmxyMEpwOVJkc2hsaW5HVWN2THN1eVpXZ0VOdWlmTVo1Q0xybjhRM3BTWDVRcFpNM2Y5QWUwM0xZc3RzMDBPX3BseUc2Slg5MEVTaG4zU1FnLWdqOHphS1RBcGhkY3hGbGJ4U2U5UTRET1dDRWwybnhNT0JTaUFLbWE2YUhzZVBCakpUQnA1ZndsbXJIeFpJOEduVGluQlk0VTY4UWd3?oc=5</link>
-   <guid isPermaLink="false">8a94166ba2a8a2b9</guid>
-   <pubDate>Sat, 19 Dec 2026 13:40:22 +0000</pubDate>
-   <category>Agricultura y agroecología</category>
-   <category>Cantabria</category>
-   <source url="https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVnZOR1JwU2I0VXcxU29yM1V1Mnh2ZUF1Y2w0QUJCVEtjdHpzNmQyX0FjcG5GYmxyMEpwOVJkc2hsaW5HVWN2THN1eVpXZ0VOdWlmTVo1Q0xybjhRM3BTWDVRcFpNM2Y5QWUwM0xZc3RzMDBPX3BseUc2Slg5MEVTaG4zU1FnLWdqOHphS1RBcGhkY3hGbGJ4U2U5UTRET1dDRWwybnhNT0JTaUFLbWE2YUhzZVBCakpUQnA1ZndsbXJIeFpJOEduVGluQlk0VTY4UWd3?oc=5">Europa Press</source>
-   <description>Europa Press · Cantabria</description>
-  </item>
-  <item>
-   <title>A información pública el estudio para la variante de Santullán con conexión a la A-8 en Castro Urdiales</title>
-   <link>https://news.google.com/rss/articles/CBMigAJBVV95cUxQZnNYTnlNeWl5cm1oOUtUNjlWRXJtOUoyQ0U3TXJSRUxNNEpJVnhtbjBQd0JnU09hM2g3LVBGU19xbHFVb0FOcmFqYXhaODBGS3A4QnRybXRjWEVYbVcxSTdFRUQ5cEZ2ZmZlSU1NOG5NdlJrelBtLUhPOGNyajFvaEp1QVIzT0ExWWlrMHd4Ykg0Q19ldmNNWVF4anNJU1R0V01OdjM4ZkZGZjRGQlRSbXE3aVlsWXpJZlhobXpDTGJ5ZW5XbUh3ejlDS3dGTHRjOV9iSUdiWlhnSll2Y3Iyd0JycVFET1F2cDFvQkR5NERrLXZMdzNERE9fSUNrWEds?oc=5</link>
-   <guid isPermaLink="false">629b6d8da51af2ad</guid>
-   <pubDate>Sat, 19 Dec 2026 13:36:49 +0000</pubDate>
-   <category>Química y salud ambiental</category>
-   <category>Cantabria</category>
-   <source url="https://news.google.com/rss/articles/CBMigAJBVV95cUxQZnNYTnlNeWl5cm1oOUtUNjlWRXJtOUoyQ0U3TXJSRUxNNEpJVnhtbjBQd0JnU09hM2g3LVBGU19xbHFVb0FOcmFqYXhaODBGS3A4QnRybXRjWEVYbVcxSTdFRUQ5cEZ2ZmZlSU1NOG5NdlJrelBtLUhPOGNyajFvaEp1QVIzT0ExWWlrMHd4Ykg0Q19ldmNNWVF4anNJU1R0V01OdjM4ZkZGZjRGQlRSbXE3aVlsWXpJZlhobXpDTGJ5ZW5XbUh3ejlDS3dGTHRjOV9iSUdiWlhnSll2Y3Iyd0JycVFET1F2cDFvQkR5NERrLXZMdzNERE9fSUNrWEds?oc=5">muchocastro</source>
-   <description>muchocastro · Cantabria</description>
-  </item>
-  <item>
-   <title>Los incendios forestales de 2026 dejan 22 muertos y más de 302.000 hectáreas quemadas en España</title>
-   <link>https://news.google.com/rss/articles/CBMiO0FVX3lxTE50d05TWXhkSnNScHJLXy02TTZGZ2ZZb2JVXzlNUnpzRktBVlFueF9wUEp6bTNhcWNwMDBv?oc=5</link>
-   <guid isPermaLink="false">460ee372f1c8d228</guid>
-   <pubDate>Sat, 19 Dec 2026 12:55:11 +0000</pubDate>
-   <category>Forestal y medio natural</category>
-   <category>Nacional</category>
-   <source url="https://news.google.com/rss/articles/CBMiO0FVX3lxTE50d05TWXhkSnNScHJLXy02TTZGZ2ZZb2JVXzlNUnpzRktBVlFueF9wUEp6bTNhcWNwMDBv?oc=5">Howl.link</source>
-   <description>Howl.link · Nacional</description>
-  </item>
-  <item>
-   <title>Detenidos 6 integrantes de una red que distribuía carne en mal estado en España y Portugal</title>
-   <link>https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd2xrUUU1Qkdvc19PVTB2ajJab1M1RXhTMF9IODBtSnZ5ODJoMTZ6d2VoVy0yQndsOFZUbkMwVWhaZFVfQ05tb2pFSDFsVFB2TG1aMDlNRWsyY2lRVFowVGg5Yk12VGRDblpac0RkZjAzOUFrRHlPeE5iM3BiTXhVU2JMMlRoMTNWdkFQdG1QUnQzYUwxZGEtWVIzcEpwbE9IdF9IX09lNnBTQ3pQXzZWY3JhekhSckxNeXREM2tOc2pfVmFka0F2LVV3REs5Nnk2UzRQUXF4bk9Pd9IB9AFBVV95cUxQRzhIR1I1bERrc2xWNjl2N0FNcVZpQWJwV1NoNEJBS3ZJQ1ZTOFJkZUlTWVBQYWlaNk53NFZDQnY0VWZhdDI0ckR6cGxlM0N5SnZ4SW5hcVRBUjVhX2NubEVpcmI2ZlNNVUprRGV2bF9GeWt2OG1BQ3JFem55cGtTczJNSy1VRnFTMEFPMGhDbG1adkFpY3NLQmoyYVM1NkNPYzNYSW5ueEtlVUJwVWdncXU4ZndqTzdDRzhaNE9NWnZXekNJS2xrc2dpMXU4R3Z3WGQ2YXYtc1JaemMxc0ZaWVptZjFYVVFGV0puMzhJQzh3ZU9R?oc=5</link>
-   <guid isPermaLink="false">5f821b72e5427478</guid>
-   <pubDate>Sat, 19 Dec 2026 12:48:00 +0000</pubDate>
-   <category>Ganadería y sanidad animal</category>
-   <category>Nacional</category>
-   <source url="https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd2xrUUU1Qkdvc19PVTB2ajJab1M1RXhTMF9IODBtSnZ5ODJoMTZ6d2VoVy0yQndsOFZUbkMwVWhaZFVfQ05tb2pFSDFsVFB2TG1aMDlNRWsyY2lRVFowVGg5Yk12VGRDblpac0RkZjAzOUFrRHlPeE5iM3BiTXhVU2JMMlRoMTNWdkFQdG1QUnQzYUwxZGEtWVIzcEpwbE9IdF9IX09lNnBTQ3pQXzZWY3JhekhSckxNeXREM2tOc2pfVmFka0F2LVV3REs5Nnk2UzRQUXF4bk9Pd9IB9AFBVV95cUxQRzhIR1I1bERrc2xWNjl2N0FNcVZpQWJwV1NoNEJBS3ZJQ1ZTOFJkZUlTWVBQYWlaNk53NFZDQnY0VWZhdDI0ckR6cGxlM0N5SnZ4SW5hcVRBUjVhX2NubEVpcmI2ZlNNVUprRGV2bF9GeWt2OG1BQ3JFem55cGtTczJNSy1VRnFTMEFPMGhDbG1adkFpY3NLQmoyYVM1NkNPYzNYSW5ueEtlVUJwVWdncXU4ZndqTzdDRzhaNE9NWnZXekNJS2xrc2dpMXU4R3Z3WGQ2YXYtc1JaemMxc0ZaWVptZjFYVVFGV0puMzhJQzh3ZU9R?oc=5">Infobae</source>
-   <description>Infobae · Nacional</description>
-  </item>
-  <item>
-   <title>El pueblo medieval de Cantabria que tienes que ver al menos una vez en la vida</title>
-   <link>https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaTJ1V1hXWmp3SDdnM2ZwWlZuakNVdEpETUN5WE5qOVVZMDFHbEhLRFhCZUszZExVdWRab2JfWVFXSHYyUWg3N0pvSkN5ZUhESHh6WHJ2WmNVYmhzc1ZNcWdNTGF1cklTMXNmUDNnZWdpV1B4QWlVU2xieVJBM2FaR0d2ZFNQVG9WM0Vfb3lJZ19HYVItNFVkbVdZSXZTc0NYUlU0bkZ1WmxOZVpFN2I2TmVHNVYzTUxHWkw1VWlUNkNOUllIeEFXUlktZ1FlYjNSaGVSOQ?oc=5</link>
-   <guid isPermaLink="false">a59eccf584045974</guid>
-   <pubDate>Sat, 19 Dec 2026 12:31:03 +0000</pubDate>
-   <category>Industrias alimentarias (lácteos)</category>
-   <category>Cantabria</category>
-   <source url="https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaTJ1V1hXWmp3SDdnM2ZwWlZuakNVdEpETUN5WE5qOVVZMDFHbEhLRFhCZUszZExVdWRab2JfWVFXSHYyUWg3N0pvSkN5ZUhESHh6WHJ2WmNVYmhzc1ZNcWdNTGF1cklTMXNmUDNnZWdpV1B4QWlVU2xieVJBM2FaR0d2ZFNQVG9WM0Vfb3lJZ19HYVItNFVkbVdZSXZTc0NYUlU0bkZ1WmxOZVpFN2I2TmVHNVYzTUxHWkw1VWlUNkNOUllIeEFXUlktZ1FlYjNSaGVSOQ?oc=5">Noticias del Vino</source>
-   <description>Noticias del Vino · Cantabria</description>
-  </item>
-  <item>
-   <title>Incendios en España 2026: 22 muertos y 302.131 hectáreas quemadas</title>
-   <link>https://news.google.com/rss/articles/CBMitAFBVV95cUxOekt3cWh5ZXJSRk9jUzB5ekptT09mU2NYLVZnLTZSZ2dkdUgybG1yTGh1YXU3NjBwa21GUjNHbjV6cVhkUFV1SFdTbDFqcWs5MHRlc1ZIT0VHcnFKdmFXeHVMbkd0ZnRtR2tUQmtHeXFha2R1eGlqOFVRX1dXc1F6eGRiaEVkWFVpcGFvTW03V2NleFpfYUVrQzBNN29JOHBramtyX01ILWo1bjVwYVF4RXdycVTSAboBQVVfeXFMTlMxVzhtQmpFNXhRSzh2U3E1bmhEazcxemdmZDJMd0dackZQNlZGUDlacGMzWi1GNmRPNy1mVlFfbTROTnBrT295b3hSaERQRWx1eEFWZGxCVFk1V3JRaHFzTHl6cVRCRHlCTnlfaFdMQ1lWMTA1VlI5cjBGdjN2eENLMVJaNTlyUjJPMm51Vnc1NFhVT25YNUt3MFpDZjVRc3QwWlVEZ0s1Vl9zeE9WdjAyazUtUlN0V1hR?oc=5</link>
-   <guid isPermaLink="false">01e4951cd7fb67a0</guid>
-   <pubDate>Sat, 19 Dec 2026 11:42:51 +0000</pubDate>
-   <category>Forestal y medio natural</category>
-   <category>Nacional</category>
-   <source url="https://news.google.com/rss/articles/CBMitAFBVV95cUxOekt3cWh5ZXJSRk9jUzB5ekptT09mU2NYLVZnLTZSZ2dkdUgybG1yTGh1YXU3NjBwa21GUjNHbjV6cVhkUFV1SFdTbDFqcWs5MHRlc1ZIT0VHcnFKdmFXeHVMbkd0ZnRtR2tUQmtHeXFha2R1eGlqOFVRX1dXc1F6eGRiaEVkWFVpcGFvTW03V2NleFpfYUVrQzBNN29JOHBramtyX01ILWo1bjVwYVF4RXdycVTSAboBQVVfeXFMTlMxVzhtQmpFNXhRSzh2U3E1bmhEazcxemdmZDJMd0dackZQNlZGUDlacGMzWi1GNmRPNy1mVlFfbTROTnBrT295b3hSaERQRWx1eEFWZGxCVFk1V3JRaHFzTHl6cVRCRHlCTnlfaFdMQ1lWMTA1VlI5cjBGdjN2eENLMVJaNTlyUjJPMm51Vnc1NFhVT25YNUt3MFpDZjVRc3QwWlVEZ0s1Vl9zeE9WdjAyazUtUlN0V1hR?oc=5">CLM24</source>
-   <description>CLM24 · Nacional</description>
-  </item>
-  <item>
-   <title>El viento de poniente elevará el riesgo de propagación de incendios forestales en el valle del Almanzora, mientras las lluvias lo mantendrán muy bajo en buena parte de la Península</title>
-   <link>https://news.google.com/rss/articles/CBMiO0FVX3lxTE9jVzVKM0RMM1lMYVRQUElFSFMzUlE1enBhR1pkdkpkVldaNGVKYW1SUThQMGxWTG9RbG9n?oc=5</link>
-   <guid isPermaLink="false">67baccc465d4e171</guid>
-   <pubDate>Sat, 19 Dec 2026 11:27:16 +0000</pubDate>
-   <category>Forestal y medio natural</category>
-   <category>Nacional</category>
-   <source url="https://news.google.com/rss/articles/CBMiO0FVX3lxTE9jVzVKM0RMM1lMYVRQUElFSFMzUlE1enBhR1pkdkpkVldaNGVKYW1SUThQMGxWTG9RbG9n?oc=5">Howl.link</source>
-   <description>Howl.link · Nacional</description>
-  </item>
-  <item>
-   <title>Preocupación entre los agricultores alicantinos por los posibles recortes de la PAC y el impacto de las importaciones procedentes de terceros países</title>
-   <link>https://news.google.com/rss/articles/CBMivwJBVV95cUxPSFUyM2NGampZMExfMHNQRHZnRXViYUlPUEdOcHE5Wld4VlgxZkpTWXZEeHVTNW50ZEJGYWZkRzlRZlFRTmVReVJ4UmpsWnJoSHRZekFYRnZJT3VpTGkwY0ZUdkFLMVpNM0N3SXRxd3Q1N1NubG9HTHZmMkJzdmxZU2VjY1ppOV8wNmZ2Z01aX0VpYmZoaDNTUDFFZ1VXUFBRMmFVOG1zZWFxdkZSbVZFUlN4UE5jd1RiTlJXdDUteUxkbG1CRFViMzV6UU1nM25JYzhTcVZkQ3hOU2s4OE0yckRxMkp2NHRQQXlmODVYYXhVS2NuQ05tdW53aTg4N0JIc0NBSHRBU3EyMHE5UlNVQ1JSQ1dBX3ZOT0VKZzJROFI3a01ob1VkaGtyeW9vQVI1SUVianlxT2NhVXhyaTJv0gHTAkFVX3lxTE5HTTJGOHkxOE4teGpMdGRQSUNhSzBKanpPRUJLZGc1QTVndDZRVC1ycWZnVGVqNFF2ZVpLd3I2T3AzYzFWZGptSUxteHRWQWV2bWJGMFlrVTVOQVQyY2tLZkxKZGl0eEpncTg4blVFaGtNNjV4bmRib2tEU0hWQ1oyTk5JVU1MaWFFQlB1YU5ZUnRfSzVfZ2xFVGZrZHhabHNHOUxacG1wRkZRWGJIRTlwTlBVRDBZQmxWb3FIdi1ISDBscWZxVl93NGstTVBYOFd1QzJsR09XRXRwczBxT3JmWHlZVGZkem5UVGk1aEZmQkhmTjZHd1dZYXNEQ0dOcmxFalZNek1mQktnM3FKUHQzbGhpb2d6R1d3VUVuTDNTTUxCNWU3aTFWaHo2TGhuS2VmM0RIelplVkZpbTF6MDZPN1BVc0NLQXJvUno0eUMxOUdGZw?oc=5</link>
-   <guid isPermaLink="false">6a7a0ef41cfc9625</guid>
-   <pubDate>Sat, 19 Dec 2026 10:25:14 +0000</pubDate>
-   <category>Agricultura y agroecología</category>
-   <category>Nacional</category>
-   <source url="https://news.google.com/rss/articles/CBMivwJBVV95cUxPSFUyM2NGampZMExfMHNQRHZnRXViYUlPUEdOcHE5Wld4VlgxZkpTWXZEeHVTNW50ZEJGYWZkRzlRZlFRTmVReVJ4UmpsWnJoSHRZekFYRnZJT3VpTGkwY0ZUdkFLMVpNM0N3SXRxd3Q1N1NubG9HTHZmMkJzdmxZU2VjY1ppOV8wNmZ2Z01aX0VpYmZoaDNTUDFFZ1VXUFBRMmFVOG1zZWFxdkZSbVZFUlN4UE5jd1RiTlJXdDUteUxkbG1CRFViMzV6UU1nM25JYzhTcVZkQ3hOU2s4OE0yckRxMkp2NHRQQXlmODVYYXhVS2NuQ05tdW53aTg4N0JIc0NBSHRBU3EyMHE5UlNVQ1JSQ1dBX3ZOT0VKZzJROFI3a01ob1VkaGtyeW9vQVI1SUVianlxT2NhVXhyaTJv0gHTAkFVX3lxTE5HTTJGOHkxOE4teGpMdGRQSUNhSzBKanpPRUJLZGc1QTVndDZRVC1ycWZnVGVqNFF2ZVpLd3I2T3AzYzFWZGptSUxteHRWQWV2bWJGMFlrVTVOQVQyY2tLZkxKZGl0eEpncTg4blVFaGtNNjV4bmRib2tEU0hWQ1oyTk5JVU1MaWFFQlB1YU5ZUnRfSzVfZ2xFVGZrZHhabHNHOUxacG1wRkZRWGJIRTlwTlBVRDBZQmxWb3FIdi1ISDBscWZxVl93NGstTVBYOFd1QzJsR09XRXRwczBxT3JmWHlZVGZkem5UVGk1aEZmQkhmTjZHd1dZYXNEQ0dOcmxFalZNek1mQktnM3FKUHQzbGhpb2d6R1d3VUVuTDNTTUxCNWU3aTFWaHo2TGhuS2VmM0RIelplVkZpbTF6MDZPN1BVc0NLQXJvUno0eUMxOUdGZw?oc=5">Cadena SER</source>
-   <description>Cadena SER · Nacional</description>
-  </item>
-  <item>
-   <title>2026, un año marcado por los grandes incendios forestales en Castilla-La Ma</title>
-   <link>https://news.google.com/rss/articles/CBMisAFBVV95cUxPZUthMlBVVW5hc1FsM3JvY3ZiUExLSVg3dkZQUTJCRERvaDVnMGdhYXFGTDgwN2p2bEhwS0hkenpnWlB0ZXk3cUUzbzF1dEpTUzg2RDNBc2VldEpVN3RoOXhCeTBhR0FyWjRzS1hodFRPaWQ1MTRMQ3Ytck5CYXFYclBKSVRKLWtHVFVyNldGSEVaUHBFWE1ud1VBMk5ZVVdhVDk0bVp3VW1Bb0lZUldvUQ?oc=5</link>
-   <guid isPermaLink="false">adb03cf05fe97587</guid>
-   <pubDate>Sat, 19 Dec 2026 10:04:00 +0000</pubDate>
-   <category>Forestal y medio natural</category>
-   <category>Nacional</category>
-   <source url="https://news.google.com/rss/articles/CBMisAFBVV95cUxPZUthMlBVVW5hc1FsM3JvY3ZiUExLSVg3dkZQUTJCRERvaDVnMGdhYXFGTDgwN2p2bEhwS0hkenpnWlB0ZXk3cUUzbzF1dEpTUzg2RDNBc2VldEpVN3RoOXhCeTBhR0FyWjRzS1hodFRPaWQ1MTRMQ3Ytck5CYXFYclBKSVRKLWtHVFVyNldGSEVaUHBFWE1ud1VBMk5ZVVdhVDk0bVp3VW1Bb0lZUldvUQ?oc=5">soMos Castilla-La Mancha</source>
-   <description>soMos Castilla-La Mancha · Nacional</description>
-  </item>
-  <item>
-   <title>2026, un año marcado por los grandes incendios forestales en Castilla-La Mancha</title>
-   <link>https://news.google.com/rss/articles/CBMisAFBVV95cUxPZUthMlBVVW5hc1FsM3JvY3ZiUExLSVg3dkZQUTJCRERvaDVnMGdhYXFGTDgwN2p2bEhwS0hkenpnWlB0ZXk3cUUzbzF1dEpTUzg2RDNBc2VldEpVN3RoOXhCeTBhR0FyWjRzS1hodFRPaWQ1MTRMQ3Ytck5CYXFYclBKSVRKLWtHVFVyNldGSEVaUHBFWE1ud1VBMk5ZVVdhVDk0bVp3VW1Bb0lZUldvUQ?oc=5</link>
-   <guid isPermaLink="false">dbebaaaf715889d2</guid>
-   <pubDate>Sat, 19 Dec 2026 10:04:00 +0000</pubDate>
-   <category>Forestal y medio natural</category>
-   <category>Nacional</category>
-   <source url="https://news.google.com/rss/articles/CBMisAFBVV95cUxPZUthMlBVVW5hc1FsM3JvY3ZiUExLSVg3dkZQUTJCRERvaDVnMGdhYXFGTDgwN2p2bEhwS0hkenpnWlB0ZXk3cUUzbzF1dEpTUzg2RDNBc2VldEpVN3RoOXhCeTBhR0FyWjRzS1hodFRPaWQ1MTRMQ3Ytck5CYXFYclBKSVRKLWtHVFVyNldGSEVaUHBFWE1ud1VBMk5ZVVdhVDk0bVp3VW1Bb0lZUldvUQ?oc=5">soMos Castilla-La Mancha</source>
-   <description>soMos Castilla-La Mancha · Nacional</description>
-  </item>
-  <item>
-   <title>Ganaderos y cazadores, aliados para prevenir incendios y proteger el medio rural de Castilla y León</title>
-   <link>https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWElEM19CZWJCampQeFQ1bll3NGtGZTVMcW01bjJlYzVIV3lIUFNEQ0ZidlppdndKb1J3Sk1vNFFzRU5CcmxjVDgxUS1LaFpnODMzVFBOSWxRc2pMejRJb3dtOUUxRXVzLWI5bUF6XzhHN1dmdWs4SkNPZkVNN2l3eW5GT0dWWWN1WEVFUnZVcmJVU0pNMnNJZWVkdkN3ZEZNOEo1S2VzNkNiTHp3T0dWTWRrdmV6cFFkcVhtcDlMdnFQT0trVUt6RVRBcVRqNzgzQ0x2N3BOSXpOTzNI?oc=5</link>
-   <guid isPermaLink="false">3ccf126d1a5c05c5</guid>
-   <pubDate>Sat, 19 Dec 2026 09:06:00 +0000</pubDate>
-   <category>Forestal y medio natural</category>
-   <category>Nacional</category>
-   <source url="https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWElEM19CZWJCampQeFQ1bll3NGtGZTVMcW01bjJlYzVIV3lIUFNEQ0ZidlppdndKb1J3Sk1vNFFzRU5CcmxjVDgxUS1LaFpnODMzVFBOSWxRc2pMejRJb3dtOUUxRXVzLWI5bUF6XzhHN1dmdWs4SkNPZkVNN2l3eW5GT0dWWWN1WEVFUnZVcmJVU0pNMnNJZWVkdkN3ZEZNOEo1S2VzNkNiTHp3T0dWTWRrdmV6cFFkcVhtcDlMdnFQT0trVUt6RVRBcVRqNzgzQ0x2N3BOSXpOTzNI?oc=5">La Voz de Medina</source>
-   <description>La Voz de Medina · Nacional</description>
-  </item>
-  <item>
-   <title>España suma casi el 43 % de la superficie quemada en la UE en 2026, con 22 muertos y más de 300.000 hectáreas</title>
-   <link>https://news.google.com/rss/articles/CBMinwFBVV95cUxQYmN5UEVXUTNQd1NxUTZJbFFrdkRITm5YREoxcll5amFab19XUDFnNERQdjNKeUJiSkJKdXE1Y1Awc2pHRFZIMEFCWS1CV1UwV3F4VWVkTXZLVFZtZHJmVFBWcXFFM0VsTXZjWHFVb1FRTjJIbGZTZDA2UGhoTVZEa1MyYTBienl2SHFmekpEMDlCVzBqU04ycUhWY2pRWkk?oc=5</link>
-   <guid isPermaLink="false">0656f15bf8feeeaf</guid>
-   <pubDate>Sat, 19 Dec 2026 09:04:54 +0000</pubDate>
-   <category>Forestal y medio natural</category>
-   <category>Nacional</category>
-   <source url="https://news.google.com/rss/articles/CBMinwFBVV95cUxQYmN5UEVXUTNQd1NxUTZJbFFrdkRITm5YREoxcll5amFab19XUDFnNERQdjNKeUJiSkJKdXE1Y1Awc2pHRFZIMEFCWS1CV1UwV3F4VWVkTXZLVFZtZHJmVFBWcXFFM0VsTXZjWHFVb1FRTjJIbGZTZDA2UGhoTVZEa1MyYTBienl2SHFmekpEMDlCVzBqU04ycUhWY2pRWkk?oc=5">ECOticias.com</source>
-   <description>ECOticias.com · Nacional</description>
-  </item>
-  <item>
-   <title>2026, el año en que el fuego desbordó España con 22 muertos y más de 300.000 ha quemadas</title>
-   <link>https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZmdESzRtM3dqeFlYWkNQaDlhR1FlMzdsOEVocDV0dE9Rek9GSGs2eHJkTEVOMl9la2tTeW5HTFV2Q3JrYkotay1qUWNuZTl3aVhRVC1nNWFqNk9nNk5FYUFQN3h6Q095X2hhbXhDLWV6WUpXZW05Z0JodGRGSWxmQXo2b05FdjI4QUhBanZwMmF4RFlRQWVOaXZQWW13dUR6WGhSNkREWUFxeGpETHJ0QldNUEQ2YmFlQjJoWjVkdHRScGRVUDVyWC1peWxBaFpMOGhqRtIB7wFBVV95cUxOejg0c21sSE9zQzRnNUtRS1NaemhuMGs0SVl4VTJ5S1dDaTd6UFg3RE8xNVBKbGF0TnVBN3NWSXk1SWx4ODFQWVFrdVF5RXRvZ3h4RDltcHlqOWRzcVRRajlCSmQxTHhmYWlvcS1ORnFHWWgxVWN4cWdJTkI4Zm5EazBLcENwWS1oOUo0T0JpejRHczV2dTFGeVJabmg4VnFSQzQxTXZybmNiYmJBU3hnMDQ2TGlwQThXMmhpV1hUTUdvT0RCbHl3X01uM3JXbjlmSThBR3dtYXZTblJKNUFRZF9fN1pqQmRJMlBpUHo2WQ?oc=5</link>
-   <guid isPermaLink="false">01dcbd70eb84a73d</guid>
-   <pubDate>Sat, 19 Dec 2026 08:46:00 +0000</pubDate>
-   <category>Forestal y medio natural</category>
-   <category>Nacional</category>
-   <source url="https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZmdESzRtM3dqeFlYWkNQaDlhR1FlMzdsOEVocDV0dE9Rek9GSGs2eHJkTEVOMl9la2tTeW5HTFV2Q3JrYkotay1qUWNuZTl3aVhRVC1nNWFqNk9nNk5FYUFQN3h6Q095X2hhbXhDLWV6WUpXZW05Z0JodGRGSWxmQXo2b05FdjI4QUhBanZwMmF4RFlRQWVOaXZQWW13dUR6WGhSNkREWUFxeGpETHJ0QldNUEQ2YmFlQjJoWjVkdHRScGRVUDVyWC1peWxBaFpMOGhqRtIB7wFBVV95cUxOejg0c21sSE9zQzRnNUtRS1NaemhuMGs0SVl4VTJ5S1dDaTd6UFg3RE8xNVBKbGF0TnVBN3NWSXk1SWx4ODFQWVFrdVF5RXRvZ3h4RDltcHlqOWRzcVRRajlCSmQxTHhmYWlvcS1ORnFHWWgxVWN4cWdJTkI4Zm5EazBLcENwWS1oOUo0T0JpejRHczV2dTFGeVJabmg4VnFSQzQxTXZybmNiYmJBU3hnMDQ2TGlwQThXMmhpV1hUTUdvT0RCbHl3X01uM3JXbjlmSThBR3dtYXZTblJKNUFRZF9fN1pqQmRJMlBpUHo2WQ?oc=5">Infobae</source>
-   <description>Infobae · Nacional</description>
-  </item>
-  <item>
-   <title>Casi toda España estará este sábado en aviso por viento y olas, con Asturias, Cantabria y Galicia en nivel rojo</title>
-   <link>https://news.google.com/rss/articles/CBMi8wFBVV95cUxOQWZ2M1JIaFBWOUpBanlZRGw3RmF2bmhyUXpwUWU0eVZSaDdDZmM4Y1NMbE9pYk5GSHpPREJoVEozUng2UXlBcExNcWt0RElBWmNXdEluSnlpNVg4MWxuLU85SGs3UFh5UVBNX2R1dWhjZjhaQ19qMldCdUt1dVQ4clFuMEo3MDJXV2pJYWpBcE5SZFdoWjhGQWF5ZkYyLXRLSzJQdHZweVF6M3hIMHJJWllWWGtaclFtUWQtbTg4UHE0OTJRVkQxdkVLV1RMblhuWFJmemd6TzRzSVZ2QXhOc01IVEl1LW1RdFplN1VwLW1RdE3SAYcCQVVfeXFMTzNPelgtV1dILTFLSzJ0TnRaS083NU55MTZiVUVCZVpVTHdyTzc0YlI2cHhod1JoOFFlVW9mSkdNSm8xWk10VlVFMHBnWVVBOHBjWTV4TU5hT085RmQ0NUdtYmNjTUJIMXg4Zy1qVWM3cjlQSmE0enN5R2R4LVJ6TklSN2JVclo0eFA3Sk1zMmhYclFTM3pjLWt0TVZLNnpXU1JyTzh4SUt1dVpCVU1uMnRMZm5OdDZLY3ZCTy1hMURYOGVqc0NyWnJnYl9tRXpxaUQ2ZEV3c0J3ZmtUaXhCUkJWbC1wRmM4cGlxVU91TVNoUXZ4MlFtRkQtRDVNemJQZjZsNGs3Wjg?oc=5</link>
-   <guid isPermaLink="false">d41057769df6d349</guid>
-   <pubDate>Sat, 19 Dec 2026 08:03:15 +0000</pubDate>
-   <category>Electromecánica de maquinaria</category>
-   <category>Cantabria</category>
-   <source url="https://news.google.com/rss/articles/CBMi8wFBVV95cUxOQWZ2M1JIaFBWOUpBanlZRGw3RmF2bmhyUXpwUWU0eVZSaDdDZmM4Y1NMbE9pYk5GSHpPREJoVEozUng2UXlBcExNcWt0RElBWmNXdEluSnlpNVg4MWxuLU85SGs3UFh5UVBNX2R1dWhjZjhaQ19qMldCdUt1dVQ4clFuMEo3MDJXV2pJYWpBcE5SZFdoWjhGQWF5ZkYyLXRLSzJQdHZweVF6M3hIMHJJWllWWGtaclFtUWQtbTg4UHE0OTJRVkQxdkVLV1RMblhuWFJmemd6TzRzSVZ2QXhOc01IVEl1LW1RdFplN1VwLW1RdE3SAYcCQVVfeXFMTzNPelgtV1dILTFLSzJ0TnRaS083NU55MTZiVUVCZVpVTHdyTzc0YlI2cHhod1JoOFFlVW9mSkdNSm8xWk10VlVFMHBnWVVBOHBjWTV4TU5hT085RmQ0NUdtYmNjTUJIMXg4Zy1qVWM3cjlQSmE0enN5R2R4LVJ6TklSN2JVclo0eFA3Sk1zMmhYclFTM3pjLWt0TVZLNnpXU1JyTzh4SUt1dVpCVU1uMnRMZm5OdDZLY3ZCTy1hMURYOGVqc0NyWnJnYl9tRXpxaUQ2ZEV3c0J3ZmtUaXhCUkJWbC1wRmM4cGlxVU91TVNoUXZ4MlFtRkQtRDVNemJQZjZsNGs3Wjg?oc=5">La Razón</source>
-   <description>La Razón · Cantabria</description>
-  </item>
-  <item>
-   <title>¿Cuánto gastan los cántabros en la cesta de la compra?</title>
-   <link>https://news.google.com/rss/articles/CBMiO0FVX3lxTE0zc09SeUI5Wk16aGVjR0llYWJlaHZldjNzYTBIYVBob2dnYkZDbkhwRDdJc2dPT015N0h3?oc=5</link>
-   <guid isPermaLink="false">5f9250d925376391</guid>
-   <pubDate>Sat, 19 Dec 2026 07:50:20 +0000</pubDate>
-   <category>Industrias alimentarias (lácteos)</category>
-   <category>Cantabria</category>
-   <source url="https://news.google.com/rss/articles/CBMiO0FVX3lxTE0zc09SeUI5Wk16aGVjR0llYWJlaHZldjNzYTBIYVBob2dnYkZDbkhwRDdJc2dPT015N0h3?oc=5">Howl.link</source>
-   <description>Howl.link · Cantabria</description>
-  </item>
-  <item>
-   <title>Hasta la propia Xunta empieza a asumir que los precios de la leche en los últimos contratos «son insuficientes»</title>
-   <link>https://agroinformacion.com/hasta-la-propia-xunta-empieza-a-asumir-que-los-precios-de-la-leche-en-los-ultimos-contratos-son-insuficientes/</link>
-   <guid isPermaLink="false">a204716acb7fe237</guid>
-   <pubDate>Sat, 19 Dec 2026 07:28:48 +0000</pubDate>
-   <category>Industrias alimentarias (lácteos)</category>
-   <category>Nacional</category>
-   <source url="https://agroinformacion.com/hasta-la-propia-xunta-empieza-a-asumir-que-los-precios-de-la-leche-en-los-ultimos-contratos-son-insuficientes/">Agroinformación</source>
-   <description>La Xunta ha trasladado este viernes 18 a la industria y la distribución del sector lácteo que ha constatado una subida de precios de la leche en los últimos contratos firmados, pero la considera «insuficiente», una postura que se acerca a todo el sector, que…</description>
-  </item>
-  <item>
-   <title>Ampliado hasta el 26 de diciembre el plazo de contratación de los seguros de cultivos herbáceos y la uva de vinificación</title>
-   <link>https://agroinformacion.com/ampliado-hasta-el-26-de-diciembre-el-plazo-de-contratacion-de-los-seguros-de-cultivos-herbaceos-y-la-uva-de-vinificacion/</link>
-   <guid isPermaLink="false">3911d64930e708fe</guid>
-   <pubDate>Sat, 19 Dec 2026 06:54:22 +0000</pubDate>
-   <category>Agricultura y agroecología</category>
-   <category>Nacional</category>
-   <source url="https://agroinformacion.com/ampliado-hasta-el-26-de-diciembre-el-plazo-de-contratacion-de-los-seguros-de-cultivos-herbaceos-y-la-uva-de-vinificacion/">Agroinformación</source>
-   <description>La Entidad Estatal de Seguros Agrarios (Enesa ) ha ampliado hasta el 26 de diciembre de 2026 el plazo de suscripción de determinados seguros agrarios correspondientes al 47.º Plan de Seguros Agrarios Combinados, mediante dos resoluciones de 18 de diciembre…</description>
-  </item>
-  <item>
-   <title>Charlotte Dujardin firma una Kür de oro en el CDI-W de Londres</title>
-   <link>https://news.google.com/rss/articles/CBMioAFBVV95cUxNcDBxWGJ0QzRMZ2lWclZmOWZGNjhtNjdocUNDUFFzV0pTQ0ZFTE1QMzB6aWJSRWFNMGZxTS1IdmhvaG1fOGNWRjlkeUtTYkY0Q2tSSGp1WmYzNmZ0MGJyN01keG1ZaDE2cnhoS205OGFDRFY3X1VfeWJjcF9NUy1OQk4tbGdEZWd1ZWVBRVhyXzFfOHJxWDF1N0pkZ2VBYXFY?oc=5</link>
-   <guid isPermaLink="false">eb58d8340714da48</guid>
-   <pubDate>Sat, 19 Dec 2026 05:21:04 +0000</pubDate>
-   <category>Actividades ecuestres</category>
-   <category>Nacional</category>
-   <source url="https://news.google.com/rss/articles/CBMioAFBVV95cUxNcDBxWGJ0QzRMZ2lWclZmOWZGNjhtNjdocUNDUFFzV0pTQ0ZFTE1QMzB6aWJSRWFNMGZxTS1IdmhvaG1fOGNWRjlkeUtTYkY0Q2tSSGp1WmYzNmZ0MGJyN01keG1ZaDE2cnhoS205OGFDRFY3X1VfeWJjcF9NUy1OQk4tbGdEZWd1ZWVBRVhyXzFfOHJxWDF1N0pkZ2VBYXFY?oc=5">OcioCaballo</source>
-   <description>OcioCaballo · Nacional</description>
-  </item>
-  <item>
-   <title>Donaciano Dujo, presidente de Asaja en CyL: «Nos arruinamos trabajando»</title>
-   <link>https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYzNYb2FPcTNZQmdKV1BqaXd1ekJFVEJVbEllSEFVcktzVThwMXZfMjZ2b3NhYUVBaTYwTDZQaGNDNlNoeGItVDMtVUdQa3NweGZfMVFQVkQ4aDZSMkxqZTVSVE9SS0UxX1ZnQVg1Qk1BeXhiXzEwR3JibV9QT0FWd213TEtmTE00Z3FGN2hWc0pfUDg3NWxCSldFTkZZRjRESURmMWkxR21PaWtheG51eXVmRmlZa0lJN0hCZkEzeUPSAcYBQVVfeXFMTW9RMjZ0UVY3N2lBcHFxSG5pek1CYnJkS0RtNDRUQTYzc1JMRkltdUxxNks1YXlKUUVMUkRibXhlMWRSc1ZMZDE2UExNQmFQWVAybHdPNURCRVZSQlplZ3ZlSHl5VzNtRlZGWF94dkp2UHBNMEdKMFZiNVZId3laTkZjRW55a2JQdWIxVUQ1c2pDaFFMNWVoMnlTRXNUdjRFSFpub3NJRWZlOXBTUnlRTTBYNUI4OU16RGI4NWlDbFBZaXNIWHp3?oc=5</link>
-   <guid isPermaLink="false">ecd305b77fffbf18</guid>
-   <pubDate>Sat, 19 Dec 2026 05:00:00 +0000</pubDate>
-   <category>Agricultura y agroecología</category>
-   <category>Nacional</category>
-   <source url="https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYzNYb2FPcTNZQmdKV1BqaXd1ekJFVEJVbEllSEFVcktzVThwMXZfMjZ2b3NhYUVBaTYwTDZQaGNDNlNoeGItVDMtVUdQa3NweGZfMVFQVkQ4aDZSMkxqZTVSVE9SS0UxX1ZnQVg1Qk1BeXhiXzEwR3JibV9QT0FWd213TEtmTE00Z3FGN2hWc0pfUDg3NWxCSldFTkZZRjRESURmMWkxR21PaWtheG51eXVmRmlZa0lJN0hCZkEzeUPSAcYBQVVfeXFMTW9RMjZ0UVY3N2lBcHFxSG5pek1CYnJkS0RtNDRUQTYzc1JMRkltdUxxNks1YXlKUUVMUkRibXhlMWRSc1ZMZDE2UExNQmFQWVAybHdPNURCRVZSQlplZ3ZlSHl5VzNtRlZGWF94dkp2UHBNMEdKMFZiNVZId3laTkZjRW55a2JQdWIxVUQ1c2pDaFFMNWVoMnlTRXNUdjRFSFpub3NJRWZlOXBTUnlRTTBYNUI4OU16RGI4NWlDbFBZaXNIWHp3?oc=5">Diario de León</source>
-   <description>Diario de León · Nacional</description>
-  </item>
-  <item>
-   <title>La Junta convoca 7,8 millones para programas de sanidad ganadera tras conceder 787.000 euros en Cádiz</title>
-   <link>https://news.google.com/rss/articles/CBMixAFBVV95cUxPd2RrcUgwZXlkQ3JqLXFrUHFGZHlJSzhSWXJwQmdoV2llQ2lUSThSb3lyU09QRjNEczN5ZXlrQmFhZmlKV3MxdEtjajBMc2FDUGxQMWJjVzJKSDBVakNiMm4xc3RTamxnSkxQQTZzUm80Zzk0NTZMUXFqNm9JQkhxS1FMeEVqcDA2bFlSSlZWa2tSNkpqYldCTEZpQzNKYjZtRG8xMjJvWFlhOGMyaWxYNjJPdENDY3BNbVJublN4R2ZkV0lM?oc=5</link>
-   <guid isPermaLink="false">ced4fb0cedaba475</guid>
-   <pubDate>Sat, 19 Dec 2026 03:19:07 +0000</pubDate>
-   <category>Ganadería y sanidad animal</category>
-   <category>Nacional</category>
-   <source url="https://news.google.com/rss/articles/CBMixAFBVV95cUxPd2RrcUgwZXlkQ3JqLXFrUHFGZHlJSzhSWXJwQmdoV2llQ2lUSThSb3lyU09QRjNEczN5ZXlrQmFhZmlKV3MxdEtjajBMc2FDUGxQMWJjVzJKSDBVakNiMm4xc3RTamxnSkxQQTZzUm80Zzk0NTZMUXFqNm9JQkhxS1FMeEVqcDA2bFlSSlZWa2tSNkpqYldCTEZpQzNKYjZtRG8xMjJvWFlhOGMyaWxYNjJPdENDY3BNbVJublN4R2ZkV0lM?oc=5">Cadiznoticias</source>
-   <description>Cadiznoticias · Nacional</description>
-  </item>
-  <item>
-   <title>El tiempo en Bádames hoy, sábado 19 de diciembre</title>
-   <link>https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yYmRTdW03Zi1sRVhxc0xMUW5CRnRCSWdTcVpxMHFlblhrTm5oV0QtRVVMQkVlREMwNjZleVl5UUctb2E2dVBuWnRveHpCN2JfVnpvLXQzUmU?oc=5</link>
-   <guid isPermaLink="false">cc03729db009588d</guid>
-   <pubDate>Sat, 19 Dec 2026 03:00:30 +0000</pubDate>
-   <category>Química y salud ambiental</category>
-   <category>Cantabria</category>
-   <source url="https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yYmRTdW03Zi1sRVhxc0xMUW5CRnRCSWdTcVpxMHFlblhrTm5oV0QtRVVMQkVlREMwNjZleVl5UUctb2E2dVBuWnRveHpCN2JfVnpvLXQzUmU?oc=5">La Vanguardia</source>
-   <description>La Vanguardia · Cantabria</description>
-  </item>
-  <item>
-   <title>El tiempo en Ucieda de Arriba hoy, sábado 19 de diciembre</title>
-   <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EcjJ5UlpJMUNua0ROQjdSdndsZkltcHBVb01FbGpnYXJFOUxqM0pjclI4OUVxN2owb19pUmNrYTlZOFBmTjRtX3FNVkVLZWFKM003VW50N2EwRXR5Y3lsaXVsWk4?oc=5</link>
-   <guid isPermaLink="false">1ffa31c0127e0a7f</guid>
-   <pubDate>Sat, 19 Dec 2026 02:32:32 +0000</pubDate>
-   <category>Química y salud ambiental</category>
-   <category>Cantabria</category>
-   <source url="https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EcjJ5UlpJMUNua0ROQjdSdndsZkltcHBVb01FbGpnYXJFOUxqM0pjclI4OUVxN2owb19pUmNrYTlZOFBmTjRtX3FNVkVLZWFKM003VW50N2EwRXR5Y3lsaXVsWk4?oc=5">La Vanguardia</source>
-   <description>La Vanguardia · Cantabria</description>
-  </item>
-  <item>
-   <title>De los oficios tradicionales a los drones: El Puesto cerró el año y proyecta nuevos cursos para 2027 en Plottier</title>
-   <link>https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTnJBVDI4a1V4WWQyRHN3QWZkTmM3VHFxTDV3WW5INUxSVGp5X01XbU9pNjA4SVNlZHVqUkFMVm8yRlRYVmZ4MHRhRC1LaU5yWklwWUQ0MW9pTHRHdDJ3Y09ldUE2SG1wX2syNUdEdjh6NTZyYThFXzBvSzJMU2xlcERQQm5oUlkxWEo4STQwV21YMzJzb2JzN2R4cE5fRjRqNWR1YlhaMTBRYjlZSHRPTUxObXo4WGtYNXlZamNEY1VWaFdBQmU2NzExOHJDVlRyd016czJhQS0yZlhO0gHiAUFVX3lxTFBYSnhKQXFjbmV2Uk5fbk5VbjBPSmhWRnlPMlZtMVh3dzNkWFQ2dmYyeldCTE4yeVlNTDItVURudWEwZUVtRDdoRHdrS0c3eHlRVFBhaGZFREVpNGMycXh2RzlEWTgxUEhtQ1hURFhQZHluNnNib0VmS3JCdHpVbHNWd2VGOVhJWHFSVGZmcjE0NU5PZVJsRWViLVFXYVRZR3RTSTdLaGZSN1J1eWJIeE9mZ0pPMl9uc3RoT29uN2t3QlJZbWMxaFBTZ0hteW9BcXRLQkxVV2N6VjRQQkFqSlBIVmc?oc=5</link>
-   <guid isPermaLink="false">c2d3e361ff6ec02f</guid>
-   <pubDate>Sat, 19 Dec 2026 00:14:00 +0000</pubDate>
-   <category>Electromecánica de maquinaria</category>
-   <category>Nacional</category>
-   <source url="https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTnJBVDI4a1V4WWQyRHN3QWZkTmM3VHFxTDV3WW5INUxSVGp5X01XbU9pNjA4SVNlZHVqUkFMVm8yRlRYVmZ4MHRhRC1LaU5yWklwWUQ0MW9pTHRHdDJ3Y09ldUE2SG1wX2syNUdEdjh6NTZyYThFXzBvSzJMU2xlcERQQm5oUlkxWEo4STQwV21YMzJzb2JzN2R4cE5fRjRqNWR1YlhaMTBRYjlZSHRPTUxObXo4WGtYNXlZamNEY1VWaFdBQmU2NzExOHJDVlRyd016czJhQS0yZlhO0gHiAUFVX3lxTFBYSnhKQXFjbmV2Uk5fbk5VbjBPSmhWRnlPMlZtMVh3dzNkWFQ2dmYyeldCTE4yeVlNTDItVURudWEwZUVtRDdoRHdrS0c3eHlRVFBhaGZFREVpNGMycXh2RzlEWTgxUEhtQ1hURFhQZHluNnNib0VmS3JCdHpVbHNWd2VGOVhJWHFSVGZmcjE0NU5PZVJsRWViLVFXYVRZR3RTSTdLaGZSN1J1eWJIeE9mZ0pPMl9uc3RoT29uN2t3QlJZbWMxaFBTZ0hteW9BcXRLQkxVV2N6VjRQQkFqSlBIVmc?oc=5">Lmneuquen.com</source>
-   <description>Lmneuquen.com · Nacional</description>
-  </item>
-  <item>
-   <title>El tiempo en Pechón hoy, sábado 19 de diciembre</title>
-   <link>https://news.google.com/rss/articles/CBMiV0FVX3lxTE0yNkFWTmNsXzdHbmdTZ0tfR2hqSWhNY1BTZHJVUXZzMkhOT3JXaW9fMmZOY1lSVDNTZkNkQ1E1T2R2cjU4eUhITFhKRVp5bDhPcmdDcjUyNA?oc=5</link>
-   <guid isPermaLink="false">2dc7692049cf9731</guid>
-   <pubDate>Fri, 18 Dec 2026 23:45:47 +0000</pubDate>
-   <category>Química y salud ambiental</category>
-   <category>Cantabria</category>
-   <source url="https://news.google.com/rss/articles/CBMiV0FVX3lxTE0yNkFWTmNsXzdHbmdTZ0tfR2hqSWhNY1BTZHJVUXZzMkhOT3JXaW9fMmZOY1lSVDNTZkNkQ1E1T2R2cjU4eUhITFhKRVp5bDhPcmdDcjUyNA?oc=5">La Vanguardia</source>
-   <description>La Vanguardia · Cantabria</description>
-  </item>
-  <item>
-   <title>El declive del SEPRONA deja a la España rural sin prevención frente a los incendios forestales</title>
-   <link>https://news.google.com/rss/articles/CBMivwFBVV95cUxNM1dtaGpMVlg1cXVTaGdJRzBUWmpsc3ZKSFdRTnFNeUJNT3AwVmNFeHF1NFA3aHRxSDRxbEduODY4V3dxQzJQUWpyZFFiWG9NZ05BQ04tLXZQZktQYVhxaEgxdHBYSTN5Skc5TXVkTTlhb1NGcjJhNmZKdzV0NDRSRzZVSDdDMnNKelFjQm1jTWtOaXpCUElWNXlzYUFYR1V3Q3hYbVdhckxNVVBlT3lOaDZfMjUxNzZVSEdvRWNpYw?oc=5</link>
-   <guid isPermaLink="false">2d7f325d4b1b118a</guid>
-   <pubDate>Fri, 18 Dec 2026 22:54:48 +0000</pubDate>
-   <category>Forestal y medio natural</category>
-   <category>Nacional</category>
-   <source url="https://news.google.com/rss/articles/CBMivwFBVV95cUxNM1dtaGpMVlg1cXVTaGdJRzBUWmpsc3ZKSFdRTnFNeUJNT3AwVmNFeHF1NFA3aHRxSDRxbEduODY4V3dxQzJQUWpyZFFiWG9NZ05BQ04tLXZQZktQYVhxaEgxdHBYSTN5Skc5TXVkTTlhb1NGcjJhNmZKdzV0NDRSRzZVSDdDMnNKelFjQm1jTWtOaXpCUElWNXlzYUFYR1V3Q3hYbVdhckxNVVBlT3lOaDZfMjUxNzZVSEdvRWNpYw?oc=5">La pauta</source>
-   <description>La pauta · Nacional</description>
-  </item>
-  <item>
-   <title>El tiempo en Cóbreces hoy, viernes 18 de diciembre</title>
-   <link>https://news.google.com/rss/articles/CBMiWkFVX3lxTE83ejEwTzQ2b1ljQkN2VTNjTW80T3hDdDl4Slkwa1R0ODlsbWY0RE1nVmZ1dk5kZDRwN2N1Q3I1MXFNOWNPZHc3aHNsMjE4ZHpoVVZPbzJ4aUs0UQ?oc=5</link>
-   <guid isPermaLink="false">c89dc6e7f35a9540</guid>
-   <pubDate>Fri, 18 Dec 2026 22:41:28 +0000</pubDate>
-   <category>Química y salud ambiental</category>
-   <category>Cantabria</category>
-   <source url="https://news.google.com/rss/articles/CBMiWkFVX3lxTE83ejEwTzQ2b1ljQkN2VTNjTW80T3hDdDl4Slkwa1R0ODlsbWY0RE1nVmZ1dk5kZDRwN2N1Q3I1MXFNOWNPZHc3aHNsMjE4ZHpoVVZPbzJ4aUs0UQ?oc=5">La Vanguardia</source>
-   <description>La Vanguardia · Cantabria</description>
-  </item>
-  <item>
-   <title>Jalisco, gigante agroalimentario: UTEG impulsa la formación de profesionales para el futuro del campo</title>
-   <link>https://news.google.com/rss/articles/CBMi2wFBVV95cUxNU2NvaEU3TmZMWW53R19VRmFRenU5c1pTTFJNUFM2bmpYa3JSRGdlbHFULTBUQmZxZ1h3a25qUERVLXdXLUpTN2RXSWVUXzA0UnFkQXFYbng5RzlaSmdRUTluTEp3WHZyMlFiLUVKazRVQmtoeG9wcFdHVEh1ZGdvTl8zWFhnNkJackk5R3FvNTRuQUhOWEdENmxEZVpWNWRlRWtvY1dFLUJFTWUtMnBfV2NPVGdVckgtT3A4Sm1BR3FFN2lGZFRoTDBzeUlVM2lCcHJ1Z3NVV1puajDSAeABQVVfeXFMUEg2ZFBFVlFibUp1WGNINVo1SjFlX2dfRGJyVksxYXc4bVlFT2twWjVHaXZjZUltWHY5ZjExWXc1R2JoSkJtVDhOcXNDYUpQNmlETTh4V1MyMk90dWp4LUxrdFctRml4c1NSMTBFcnNNZ0pnbXlKNUd3QUpTaUJwdlJVOWRWRzRJSS1yOUNQb2JfUm9SUE1mV09CY2IzVUd0eW9HY3NVV0YxMy1HTUtpTEg3Tm1QVTJSMklqdnVUWG1jS1pJQWlxOWF5SzFielFjeldXVkt0ZnptdllYRkdJMGg?oc=5</link>
-   <guid isPermaLink="false">66ced61c3f1b0b81</guid>
-   <pubDate>Fri, 18 Dec 2026 22:07:50 +0000</pubDate>
-   <category>Industrias alimentarias (lácteos)</category>
-   <category>Nacional</category>
-   <source url="https://news.google.com/rss/articles/CBMi2wFBVV95cUxNU2NvaEU3TmZMWW53R19VRmFRenU5c1pTTFJNUFM2bmpYa3JSRGdlbHFULTBUQmZxZ1h3a25qUERVLXdXLUpTN2RXSWVUXzA0UnFkQXFYbng5RzlaSmdRUTluTEp3WHZyMlFiLUVKazRVQmtoeG9wcFdHVEh1ZGdvTl8zWFhnNkJackk5R3FvNTRuQUhOWEdENmxEZVpWNWRlRWtvY1dFLUJFTWUtMnBfV2NPVGdVckgtT3A4Sm1BR3FFN2lGZFRoTDBzeUlVM2lCcHJ1Z3NVV1puajDSAeABQVVfeXFMUEg2ZFBFVlFibUp1WGNINVo1SjFlX2dfRGJyVksxYXc4bVlFT2twWjVHaXZjZUltWHY5ZjExWXc1R2JoSkJtVDhOcXNDYUpQNmlETTh4V1MyMk90dWp4LUxrdFctRml4c1NSMTBFcnNNZ0pnbXlKNUd3QUpTaUJwdlJVOWRWRzRJSS1yOUNQb2JfUm9SUE1mV09CY2IzVUd0eW9HY3NVV0YxMy1HTUtpTEg3Tm1QVTJSMklqdnVUWG1jS1pJQWlxOWF5SzFielFjeldXVkt0ZnptdllYRkdJMGg?oc=5">El Economista</source>
-   <description>El Economista · Nacional</description>
   </item>
  </channel>
 </rss>
