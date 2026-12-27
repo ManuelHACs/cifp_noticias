@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T23:40:07+00:00",
+ "actualizado": "2026-12-27T11:47:03+00:00",
  "areas": {
   "agricultura": "Agricultura y agroecología",
   "ganaderia": "Ganadería y sanidad animal",
@@ -13,14 +13,157 @@
  },
  "noticias": [
   {
+   "id": "726d9a4020713cc1",
+   "titulo": "El PP continúa con su ofensiva contra Sánchez pese a que dejará el Gobierno: acusa al Ejecutivo en funciones de ocultar datos sobre los presupuestos europeos",
+   "resumen": "",
+   "fecha": "2026-12-27T11:16:32+00:00",
+   "area": "agricultura",
+   "ambito": "nacional",
+   "fuente": "El Constitucional",
+   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQVW1hWkZNUElXbjJtWlBtQ2hrNnV1R2kyNnk5c3RzMjVjQWIwRTdiMlFCTUV3R1dBdHE2TjhsUW1hd2kwQjNBRjlpcWY1RkJTczFMTFFaZ3c4eVlwS1luWnk1VEhDUld5eHVGcF9rYTlMUE1jMkhfellrWFpLSWJ4ZmQ4Uk9yRUNGN0FlU21BN1R6R0pSR3dCal9FbEJISmpfNTFoblRvcXVScWtXOHJ1TUI2Wm80MVRrRzh5REdjakEtcnhBOEE0TUNfSXlYa09qUWNuMm9BSjVRbkVpeWZ6cHRNaUdDNGRQaC1TSFI0STRKYi1TX3lLWG9YNG0wakxMc0lnZzdWOEQtLUFMWUdzMHB4MzNoQTRxR2NVc3FR?oc=5",
+   "imagen": null
+  },
+  {
+   "id": "0a7972b01a9048bc",
+   "titulo": "El Principado invierte 104.000 euros en mejorar los montes de la sierra de Prelo, en Boal",
+   "resumen": "",
+   "fecha": "2026-12-27T11:09:52+00:00",
+   "area": "forestal",
+   "ambito": "cantabria",
+   "fuente": "Europa Press",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPU2NqU0JmWmQyQzlFYkljWEV0dkcwNC1obnluZHd4Z21QUFVnN2VsNS1kZzJuSmhIdUU2cUpsZVVNT2p5dFNQaUpJM3p4NFlMaUZsX2NOdm5nTkNJVDVTeV9LWEhfb0xjcXBRYVVVanJSenZWUnh2NFBZMXpmQUtlaDhDdi1IOWJselo4bnJadGV1OGlzTWwzUXYtTnNQV20taXpIOXBvVGxRQzlCcG8wcVZieXdTNmdJQl9OcHlldTBvUFdrXzd6WFVjMDhia203TFd6dkJyMVpFUkR1ZEVqck5Oc0g?oc=5",
+   "imagen": null
+  },
+  {
+   "id": "f42ec18a94640705",
+   "titulo": "Tractores que nunca llegan: las estafas en la venta de maquinaria agrícola en Castilla-La Mancha",
+   "resumen": "",
+   "fecha": "2026-12-27T10:59:00+00:00",
+   "area": "maquinaria",
+   "ambito": "nacional",
+   "fuente": "ENCLM",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQbzBmaklNVmVmcnBxcy1FZEhLcmt2ZGF3WGdra0ZwY1o4bmxXLUVRNkR0aFkxNldKUTAtQ0hBQjJVQnZTTWxkR2JtQVZaeFdkcjdxN1V3aGd1UGJDVDNJTUlHYnZsVUxKTVJjVUZwOENqZmpoaVhVaWNERFlwdWJqY2o1ZWZ3cUdXOU5zb2FHSU1XSDRZZmx1UUw2QWZlU2dGU3VINk9Fd0hDX05pWUNiVER1VEd2STNYVFYxeDY0cWgwQ1VGMnJnV2JOLVMyREo4TWV0TmFMaU5iSzY0X3ZmR0FTSHN3UlhUTTA0RTR4ekFOZw?oc=5",
+   "imagen": null
+  },
+  {
+   "id": "d49ab40a843d25ef",
+   "titulo": "El nuevo emisario submarino de la depuradora de Sóller costará 4,8 millones de euros",
+   "resumen": "",
+   "fecha": "2026-12-27T10:34:48+00:00",
+   "area": "quimica",
+   "ambito": "cantabria",
+   "fuente": "Europa Press",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOY2NNNjVPczQ0UnJGN2cwZ0NnaVNBUFBPMENmMG5zYlVSSElNX3lmbXFlY213ejdiQUdKN1lnbWlTWUdXOTV1TGp0LXh1cUxYc0MwUFp2QW51ZkFzSjV0NWJUZ3VOM2FuczcyUXR0VGtPRElXXzlKYldjajcxYTFRd0Y2eWJTM0FiSk16cTY1X0pBZGhCTlVodkJuQV9aNERRVjVxUVBJSWZjRjdMNktXbUN6TWlFYVE5YVFHMzg2ZGt1cnpwQXF1RWxXNEJrTXI5enJZ?oc=5",
+   "imagen": null
+  },
+  {
+   "id": "e6aed9c916ce61c5",
+   "titulo": "Cortada la N-122 en Traspinedo (Valladolid) tras una colisión entre un turismo y un camión de residuos",
+   "resumen": "",
+   "fecha": "2026-12-27T10:04:36+00:00",
+   "area": "quimica",
+   "ambito": "cantabria",
+   "fuente": "Europa Press",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYmpJemNyZnFHSUQxa2ZfcWxXcE5iVW13dllPdjV0ZjJrYkhURlphX1hxenlobzBjcnc0UHFpR2tqZ3psdU1SVW9WUy1LY0t0N3Q5Umk4cjg2cWlsdWlXX19oMkFOaFo3eDd6WFdjQjktQVZDbVI2ZDZ0ZjNGd2k2dVZQMGJKbjBXYTU0TUE4S0N4VzJ6RTFWb2taU1ppSTJ6NmREdzJQcExGeG5vU295QjhDWmJTSjg0VEhwa1BURi1MZkY2RUpEN2xPVnRqenpIR2JZ?oc=5",
+   "imagen": null
+  },
+  {
+   "id": "c09630801398f7c6",
+   "titulo": "Pese al rechazo mayoritario del sector, llega en 2027 el registro electrónico obligatorio para el uso de pesticidas en la agricultura",
+   "resumen": "Pese a un rechazo mayoritario del sector, que reclama más tiempo para adaptarse, los agricultores estarán obligados a registrar electrónicamente sus tratamientos fitosanitarios desde el 1 de enero y a dejar de anotarlos en papel, porque se aplicará una norma…",
+   "fecha": "2026-12-27T09:39:36+00:00",
+   "area": "agricultura",
+   "ambito": "nacional",
+   "fuente": "Agroinformación",
+   "url": "https://agroinformacion.com/pese-al-rechazo-mayoritario-del-sector-llega-en-2027-el-registro-electronico-obligatorio-para-el-uso-de-pesticidas-en-la-agricultura/",
+   "imagen": null
+  },
+  {
+   "id": "2250dcf000deb675",
+   "titulo": "Así ha sido 2026 para el campo en España",
+   "resumen": "",
+   "fecha": "2026-12-27T09:25:44+00:00",
+   "area": "ganaderia",
+   "ambito": "nacional",
+   "fuente": "Diario de Gastronomía",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfZDNxQWlnZy1YeF8zYi1fY052d3lpOHdod2VCd3p5Q1RrX2QyWEFWSTFCQzJ0dFpIekFwRjVzN2Q1eXowVFgyam14UE5zUG1uVXBHNEJ6cU1Dc0syMDBlNll5UVVtTi1a?oc=5",
+   "imagen": null
+  },
+  {
+   "id": "bac8581ff85da2fb",
+   "titulo": "Llega el registro digital de fitosanitarios obligatorio para los agricultores en 2027",
+   "resumen": "Los agricultores estarán obligados a registrar electrónicamente sus tratamientos fitosanitarios a partir del 1 de enero y a dejar de anotarlos en papel, con la entrada en vigor de una norma de la Unión Europea (UE) .",
+   "fecha": "2026-12-27T08:30:12+00:00",
+   "area": "agricultura",
+   "ambito": "nacional",
+   "fuente": "EFEAgro",
+   "url": "https://efeagro.com/registro-digital-de-fitosanitarios/",
+   "imagen": null
+  },
+  {
+   "id": "e58d7f4d778701e4",
+   "titulo": "Mauricio García de Quevedo: \"Queremos el reconocimiento del carácter esencial del sector\"",
+   "resumen": "",
+   "fecha": "2026-12-27T07:21:58+00:00",
+   "area": "alimentarias",
+   "ambito": "nacional",
+   "fuente": "Revista Alimentaria",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQc2RhczZKaFJKb3FFTWM0Q1B5Nzh6WHZMY3doM0pwdy00SlJWcGpzZ1dwLXhXUVVhOXJIejhOTF91UnZCMURpYU9KejhuVW0zei1TNXlyNUlmV3l1eUFtME1jU0Vhbi1LTVB0SExFWkJsZWVQVW4yd19zTFpKVHpEY3haYTNkWHBLa0hRRGZ2NkhvbndDdzZDZGRYZzhpb2FPU1dJVC1fNFNZaTJTa2hqVnF2ckV5MVk0RDdyb2F4QVhjaXJPa0I1Ulg5bHI?oc=5",
+   "imagen": null
+  },
+  {
+   "id": "0abb269685dbb4c4",
+   "titulo": "La doma de los nativos americanos vuelve a estar en tendencia: una especialista en doma natural da a conocer esta práctica ancestral",
+   "resumen": "No siempre la innovación viene de la tecnología, a veces, sólo hay que buscar en el pasado y en las tradiciones para conseguir un proyecto innovador. Es el caso de Elena Violet, que protagoniza un nuevo programa de ‘Pioneros’ de Jerez Televisión. Ella es…",
+   "fecha": "2026-12-27T06:10:25+00:00",
+   "area": "ecuestre",
+   "ambito": "nacional",
+   "fuente": "Agroinformación",
+   "url": "https://agroinformacion.com/la-doma-de-los-nativos-americanos-vuelve-a-estar-en-tendencia-una-especialista-en-doma-natural-da-a-conocer-esta-practica-ancestral/",
+   "imagen": null
+  },
+  {
+   "id": "4dbda60ecceb1a6c",
+   "titulo": "IES ABIERTO: Lo que hacemos, lo que somos",
+   "resumen": "",
+   "fecha": "2026-12-27T05:02:00+00:00",
+   "area": "centro",
+   "ambito": "nacional",
+   "fuente": "- hoyunclick",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE50d1gzOVdCcTljV29vUEVvZWIyeHM5MmtFeUUyUlN4UXByY2xTcGZBd3lLQU1UREE2Ukt4MjhZZDJMSGRHLUk3MmVDYV9oSmQ4cFFHSkdMOFQ4Ymg4Q1RYcnFxb3ZoOHZUTlRPS2dYN0Z0UQ?oc=5",
+   "imagen": null
+  },
+  {
    "id": "b65466e127a59d52",
    "titulo": "Cesefor prueba robots autónomos y drones en Soria para modernizar el sector forestal",
    "resumen": "",
-   "fecha": "2026-12-26T20:23:00+00:00",
+   "fecha": "2026-12-26T23:10:00+00:00",
    "area": "maquinaria",
    "ambito": "nacional",
    "fuente": "Tribuna de Soria.",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNamdpMktLQ3ZBMUFKeUlRaXVlUThuYXR5eG5maVdmbUptOE5XdWo5aHJzNHZGWnhvekdsYTJwdUE4YmtRUU5CUHdPYzZjRVFjejlEbElEeVVJTVNwTUZaa1VfSk4waElFLTJnc1dEV0tOZWE3a2Z6OHM5c2RqejB5bnJkNTZCVDNvY09vX0tkQTM1Ml9qN0JyTE1Lc1BBZU01dFZiMEExUVFuZFFNajFCa1djV3JSMzBZb2hJcWptQXA0UFhPQ1diag?oc=5",
+   "imagen": null
+  },
+  {
+   "id": "886b1c68035e9c22",
+   "titulo": "El tiempo en Treto (Cantabria) hoy, sábado 26 de diciembre",
+   "resumen": "",
+   "fecha": "2026-12-26T21:02:41+00:00",
+   "area": "quimica",
+   "ambito": "cantabria",
+   "fuente": "La Vanguardia",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53NVBsaW5nZWx5X0FVSVV6UDhrUEFMeVN3YmhJVTIxZFhjZ2pyUGZrbnhoclNSYzVtV2lSOUpUM1hmN0ZMdGNwa3lVNkp1TGc5ZmJfVFB3?oc=5",
+   "imagen": null
+  },
+  {
+   "id": "551f5633ad6fff18",
+   "titulo": "La Junta mejora las condiciones de trabajo frente a incendios forestales",
+   "resumen": "",
+   "fecha": "2026-12-26T20:30:13+00:00",
+   "area": "forestal",
+   "ambito": "nacional",
+   "fuente": "La Razón",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdG1CZzVPX00wQ1ZOMUFOQktZZVZFYzFVMUR1NlUxcGFFZGNGRXhSOVdvaUc0aGxBVmg1ajVjdWdxY3prUjdMUTVzRll5Sm56bDN4RXA2S0k4RkNDU2RTb1Y4dlZrZHlQczQ2ZDVodmwyMWk4VXFvS0lSMG1yQ0hxTXFZS0RpaEo2amtyS1hfWlh2aTJkWEhBZEV6V3hpY09XU29fMldsNlhHZ2JXdUwzQlZKVzRuMFFNUTY1THZ2SDhXNzJkalRxSlh3MjU2UUtUcjN30gHnAUFVX3lxTE9uRlotdEJBbnJPVEsxamxaNGhFXy11akJiNkE4UWF1WGVCdmVERVBZV3hkWnFVdVFndGxzNV9EdmJWZFdsTDVLeTNjVFFEOHNFalQ4Y0lvUmFZSi1ERTNLUC0zTWZmbGNSNWhBZGVfS2ZfNXVHdXZBX3MyeDRvWXlHai1sQjN4SlRDSDFxWmZMNDR3VkoxYnVzQTh5VnNmTmJ0Z0lWTkxEXzhHMDhGd2ttdm1uUlZwams0R0VacW1yTXhfdUI3RzBGa3NmeTkxdWRFbGthRXR0ZUVSVl9kdDRGMUJDUEdRRQ?oc=5",
    "imagen": null
   },
   {
@@ -43,6 +186,28 @@
    "ambito": "cantabria",
    "fuente": "Castro Punto Radio",
    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPcG5YcWFSZkl6dWJyaFJ2V2cwbThRcFhUQ251bjNqdmtwNWVrRTd5M0JBb1lRRHJFdXNwN045Y3lnQU5nRi1CSk15WUtfRUY0Y3FjWVNMTTU0V1NoUG1sbGRmTGdlU0ZnU3hhSlNfR3czdjhBNnVlRWtreVFSb2x5c1hRZUctczk3UFhyd1VDRFo2bkFBMDRnOHZHekdma2RrVVBJN1Z2UmFwVlJza2VSNFR2enV3UktING5BRF92UWgtcXNfNC1DOWc2ZE5VVU94TDBuVmx5MWRRSXljaUJvVWhoYm5DdXhGa2F6TnVYNzZSRzc2MF93SVNoN1lDVUU?oc=5",
+   "imagen": null
+  },
+  {
+   "id": "a997c6bd81f49c79",
+   "titulo": "Túnez pone en marcha un programa de almacenamiento de aceite de oliva y prevé medidas de apoyo a los productores",
+   "resumen": "",
+   "fecha": "2026-12-26T18:15:00+00:00",
+   "area": "agricultura",
+   "ambito": "nacional",
+   "fuente": "Olive Oil Times",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRk1rZXIzQWFYeS04MUZHQU5Wak9jZjVpWXBWOFFyRkVVQlRJRThJSUFRWFBNYjFKVHl2MGxJZ0pZYlhhUlQxOFZxbjQ0VG5qOFluS1pHWnlPUTNwMHgwYloyQS1XWEZfb1p2UFdjZmNVMHZnSzBldTFwMGFNNXNEUm9lcExBdExYSGNEd3c5TVhTUUNkMTY5LXJEVlcwTTlaS1RPbzMzSXVGME1DODVqWWNDZGI?oc=5",
+   "imagen": null
+  },
+  {
+   "id": "ca6dfc4fdace410b",
+   "titulo": "El pueblo escondido en la montaña riojana donde manda el queso",
+   "resumen": "",
+   "fecha": "2026-12-26T18:00:03+00:00",
+   "area": "alimentarias",
+   "ambito": "nacional",
+   "fuente": "Noticias del Vino",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMXJEOV9WVFByNVRyODY1UjVzQkJ5S3BzUnVjY25QcmVWOGhxaFoyOUpVZWcyd2xzZVphVVJJODNHcUxMR21kQWFZaTVOTHdtYkZhcWttZzNycVdvRHlRT19PU1VoT3JwU3JBUU5PZ20xbEdnSmF2ZV9PYXZTT1BZT21WTHppZUQtZjZFb1BhbzdndkxUcFFaTUN0cW9HMFIyTDNkV0lzdjZ5Z1Z1Zkx6VThnOWJ5dTJFc0V1X3l6QnpCNVl1VWNtZWVWQzBxWDVGYWs2UA?oc=5",
    "imagen": null
   },
   {
@@ -167,6 +332,17 @@
    "imagen": null
   },
   {
+   "id": "1c4b590988c1819d",
+   "titulo": "El IMIDRA y el Gregorio Marañón prorrogan su acuerdo científico",
+   "resumen": "",
+   "fecha": "2026-12-26T12:07:56+00:00",
+   "area": "agricultura",
+   "ambito": "cantabria",
+   "fuente": "boletinbien.com",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQV1NBdEhuM1dQbG9VXy1sZmpsREttTGFsTW10UVRnZ0tMOHJ3Y2FzVHhZV1ZqWlViUFFaX2VkOWJ4cVlCUFdyUU50RGFPYVVXWGhaLVlVcXY3RnRkVWdYbVUtczRRSGZxS0l5dUsyX1BSYUNSaDVRMXdnaGlFYl9aeWNWV0xCaVlqbVNlN2ZUaXZOZWdRdXdpWlR2Wks5Zlp2aHdXbTdTRW5qTlhKNXhZaURfbkVvZll5V05rMjBydGlpakh2cjc1Wg?oc=5",
+   "imagen": null
+  },
+  {
    "id": "133631975e79fe72",
    "titulo": "El Gobierno de Aragón acerca las salidas laborales del sector forestal al IES Pirineos de Jaca",
    "resumen": "",
@@ -241,6 +417,17 @@
    "ambito": "cantabria",
    "fuente": "Europa Press",
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdGxYbWhtWTZUOHhGRDVnLU5NZHNOdUVzLXUyNUxEME8xTkEyUlUwMkZ5SVpSWkI4R09NT3FUSnhmZjVvQUd4Z3VmMERld0YtNWM5cC1LcVFsZWlHcGMwOS1pS3F3WFdISnlGa2dBekMtMzF5Z0R1TFVhN0FCaDAtdE1oOUNaeXR1czliNFktWXRNTzY2eWZBT2FDZUdnQUF0NTJQaXZpNjV5VVJzXzZ2V0JGcEIwWWV1MEttc2E1MF9GU2NLdVpfb3VEbWE4dmlnS1J4bzBrcnd0TVdlOHFWWXhEa0tXYVR5?oc=5",
+   "imagen": null
+  },
+  {
+   "id": "9afa4b83717d44f7",
+   "titulo": "Del aula al bosque: los jóvenes de Jaca descubren nuevas oportunidades laborales",
+   "resumen": "",
+   "fecha": "2026-12-26T10:48:13+00:00",
+   "area": "forestal",
+   "ambito": "nacional",
+   "fuente": "Aragón Digital",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNDVmQjhhRnVCN3JnNUNhcEJKUVBoSGc4UUZSUmpSeFZKSU9CVzlpTVBwaHhDU1dRMG1yTk9zS3pkeFNjMGVVRmo1QlhsYXlicTBVUWhBWG5sYm5BVy1lM096M2xHcGQwWjBja0w3aFZXUnZKcnRXUmRtZ09tNm5WckZyOGE5al93akU0anZ1dGJkUXNuUmhhdk4zcEFnVFVwUV9oeUkxUVVYbEZUUDdhekozdE9LOTVuRDFBeFlNcHJmSDJ1TVlqWEt4MFMzdzJHTktv0gHYAUFVX3lxTE96NmJ6UWNzUktxQzIzOU1ZMkZnTTBEdk1qYkZQV243cmlxVThQX3pERmJSbFhuRDZSV2ZxWnVsZVNDcW81NFpnOEh0ODNZbVVKdHRHZ1g3SWtYeXVHNFdPTHFoZGlGWXZ5UkdoM2ZGeXFrYURMeGlLS3lvWkNLVy1neXF2M3o0NE5SblV3dWlnZU5sNFhwUlB2X0doaWJlcWxqdHFZOTB6SVdIYml0T3RkQ3g3cGpqanhPeVhmdWpsblZjM21USmxlRUIxczlfWGtqMmFGUlp1Yw?oc=5",
    "imagen": null
   },
   {
@@ -351,6 +538,17 @@
    "ambito": "cantabria",
    "fuente": "El Diario Montañés",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOamd2eDl1UE1mM2dRUk1ZemEtdnQtNXoxZ3NXRXFZc292enQtSkxCNWpxV2NXTWtzY0UyZDdRSC1lcEcxWm9sSENyYWlKNFVublRmVE1rVkhqYWFYQ1NVcDVCQjliZzhUejF2VHdUUVRnN0JSU25odnNxaUdrSU8wTEtBSzJSTE1qVDF6S0RwdlM3OEtYeWJ1VTNOQlhULUZPYjhEMUltTk00aVdzUU43QWZBQ1BTd0laSkFaRl9VaENnZw?oc=5",
+   "imagen": null
+  },
+  {
+   "id": "5a7650dbae8405ab",
+   "titulo": "El tiempo en Potes hoy, sábado 26 de diciembre",
+   "resumen": "",
+   "fecha": "2026-12-26T06:09:15+00:00",
+   "area": "quimica",
+   "ambito": "cantabria",
+   "fuente": "La Vanguardia",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vRWo4ZHRBNnMyZXVkRUNxZDhnSlJTMlYxM09TbjNhYVdLVDdnY2dXS2M1UmtGSlRUbVV0V0o1UEFpaXlmaDlzdWVMMGNuZ2J3Y3B0MmFR?oc=5",
    "imagen": null
   },
   {
@@ -662,6 +860,17 @@
    "imagen": null
   },
   {
+   "id": "8953a80b526a67a6",
+   "titulo": "Por tercer año consecutivo, reclaman la activación de la cosecha en verde en Aragón para regular la producción y garantizar la rentabilidad",
+   "resumen": "La Unión de Agricultores y Ganaderos de Aragón, UAGA-COAG, vuelve a reclamar al Departamento de Agricultura del Gobierno de Aragón la activación de la cosecha en verde para la próxima campaña vitivinícola. La organización agraria considera que esta medida…",
+   "fecha": "2026-12-25T10:47:50+00:00",
+   "area": "agricultura",
+   "ambito": "nacional",
+   "fuente": "Agroinformación",
+   "url": "https://agroinformacion.com/por-tercer-ano-consecutivo-reclaman-la-activacion-de-la-cosecha-en-verde-en-aragon-para-regular-la-produccion-y-garantizar-la-rentabilidad/",
+   "imagen": null
+  },
+  {
    "id": "e5232f7dab2eb457",
    "titulo": "Del \"enfrentamiento\" al \"abrazo\", el rey Felipe VI apela a la \"convivencia\" y al \"respeto\" frente a la \"división\" en su discurso de Navidad",
    "resumen": "",
@@ -926,6 +1135,28 @@
    "imagen": null
   },
   {
+   "id": "7345b5dd7ef09a1e",
+   "titulo": "El alcalde Galán pidió no usar pólvora para prevenir los incendios forestales que han afectado a Bogotá: “Necesitamos compromiso”",
+   "resumen": "",
+   "fecha": "2026-12-24T19:40:06+00:00",
+   "area": "forestal",
+   "ambito": "nacional",
+   "fuente": "Infobae",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPV1kzRm9jTW52VlZVOUZrLTVxT0dJTkFDNjFFV3FHT0xPcHNxZGtpMDBkN0xubFU3WVJHQXR5a3gwUktTeER3R2NMZ0RfamJ6azkzUjVYbXhiRkFZZk1rSVgwcm8tTS1QbGY3eXEwemVKUG5kcHRUM3ZPNHg2Y0ktNnhWRXJUUzFONmYyRDR2RTFvZS1IeUNwRmE5bkVwdnE2UHdZYi1XX2hncTBtNjZkYW5xVFRPZ1NLY1ZLc181YXM5UDIycUNZOWgxQll3XzhhVHZGbnNJNjZBcXh6S3NxSkY1dWJ3Y3M3TkhzREs0OFhUOEx6SGNYeXBBbkRsVDZjZTNnN3lDN0xoU3py0gGnAkFVX3lxTFB4dUFKY1R4QlNpa0YxVmxnRllLeVVrcDFiLXcxTklrbWpxRU5ybURfVDBNME5BV3EyWV8ySlVXbFpwV0habXlOZWstNG1lVTZkNk5HbVA4aGlaTVpyRGJuVE5hT2MzZE85bkt1b3RnMl9BMDBlSkZVMkNkXzVvZVlDcGNEWDhrMTk3ZVB0QjhQTXZWZXF2eW1FZHdvUVVSbmstb2M1ZmlRa2RTN3BBenJJci1yMURzWFFoZnZUODhqdUJ5bXdRMmtWWjZjaTJSYTZaVk82aUFLbXU3YTViUlFzWWp2ZDhwSjdZY2hQczVicDIyWWtSUFhSZkhxRmVtcTFOTnREcV9oZnVpVWMybFRSQVlnZTlHaGJ5cEF0UzllbnJDWG9HRnc?oc=5",
+   "imagen": null
+  },
+  {
+   "id": "5019cabbab3d76ce",
+   "titulo": "Incendios forestales en Bogotá y Sopó: bomberos atienden emergencias en plena Navidad",
+   "resumen": "",
+   "fecha": "2026-12-24T19:27:17+00:00",
+   "area": "forestal",
+   "ambito": "nacional",
+   "fuente": "Minuto60",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ1VEa1RQaWVaYzduaTNDbHlkNG9YRjFHMW9pbTYyeHJFSGlsZ21SbHJMTGVSb3pOZnAybVV5Nm83MTZaNXNmUGpZbDZRRS16XzloX2NFQVhPdWRxSFpTVW9scE14T0lWSmgtYjJtTmdLQzc2NnFraDBaNzVySmtqME9ZTjhNLXM1NHhkb01fRU1RREhSSmJLYlB0bnRVb1Jk?oc=5",
+   "imagen": null
+  },
+  {
    "id": "b1e8b32df2b24294",
    "titulo": "El tiempo en Pechón hoy, jueves 24 de diciembre",
    "resumen": "",
@@ -945,17 +1176,6 @@
    "ambito": "cantabria",
    "fuente": "EDATV News",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcEFFdGE1RkM5ZzZITHNHWk1wTmFQWkxud0RBQXlOWFNpT2tGVlh1cEpWSWhuU2NWMWkzdVpKcUdhRTBfMzFwU2lpaVBQMzNIdGotdkpFSnFkQ0NMSm5yTzJJcHNzc042VHRWOGdMVExHUXpBdkJoTm9JRXU5a01kMFdVT3V1aXZpbnJzSDlReVZNaUFvMVVZX3B2ejZiMkcxSkR2ZmJTWmZsd0pjcEhDZHBn?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "ca6dfc4fdace410b",
-   "titulo": "El pueblo escondido en la montaña riojana donde manda el queso",
-   "resumen": "",
-   "fecha": "2026-12-24T18:00:04+00:00",
-   "area": "alimentarias",
-   "ambito": "nacional",
-   "fuente": "Noticias del Vino",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOME53ZGZNRGMzbzZ1bXhGYjhQdllpVC1HZFRnZTljdFpXdmRDdjl2MFhGb3ZQTnZlRzBuLU5VMElNU2xra0xhTDNTdGI2QlBQdWM0N2E2VUs5R29CN0UyaG11ZUtpRFBvRE4wMWtMLU94UFl3Nl9OWkI4WkJiR1NBV0NrT3F4eHVDTExtZHpPZXBESkJVcUw2LWExazlKSzVaUWZqQTRfdHN5Q2JCOXo3ZmI2dTU5MkRsTWpiVmJuaGh6blpOT2ZOMms0NlBqRE9QdWtDLQ?oc=5",
    "imagen": null
   },
   {
@@ -1454,14 +1674,14 @@
    "imagen": null
   },
   {
-   "id": "0da99d9049d27820",
-   "titulo": "Muere piloto español que denunció impedimentos para cargar agua durante incendios en Yumbel",
+   "id": "e993e460bc357594",
+   "titulo": "Soterramiento de la línea Logroño-Anguiano: alegaciones",
    "resumen": "",
-   "fecha": "2026-12-24T03:32:59+00:00",
-   "area": "forestal",
-   "ambito": "nacional",
-   "fuente": "La Tribuna",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSzZ2bDVRc0RYeXlRZ2w0YzhrbWdLQWtwNHFxdkxXWXJBY29OUTJ5cFJCZUtGVm5lSWgzUHdsbG9CMTBydjA5V0VLVHRiU1dNUldNSjhRVkFzSUlhUGZhNW54aDZqaksxdkRtSE1ZLWY5U0dLUHdtemVRbFl1ZXZ2Z090SnI5UGZrR1NpLV9jU19CaFZWYks0M2dDc0dMOXlNQ0pQTFJreHotel9ENHExUVgwbmVwaVB3dWNDLU1IRk95T3ZkWFZqV3prUmhXZmhEekc0U2pGZUl1bzFDVmttZ3ljREPSAewBQVVfeXFMT1JyWmdTV1BuVWQzd1N2c2Y0R0JreFlzX3JZMDhkRGZ2TXJqcF85Y28xaW9vaFdiREpKSnRnT3Q2eU9KMldXbk5OTWN3R0NYLWQwSFRVT2E1cVViby1iUkhFYkxuTFNPMzc0Qi1ZUjlhdU9EcXJOX1c3N2pLcTFLb3BPN3pQMUg3VE9yaHN1ZnVybVBjRFVCMGRnZXJOZ0FvY1NOdXEyNTZjVDRQLVR1aXRRa2MxdUNCZGNscTBsRVBzSzdkSl9JTFpldnpidGlaQmV1MGN3bURRWUFGVVNKTmJRby0yNGMzSnlKRGU?oc=5",
+   "fecha": "2026-12-24T03:51:50+00:00",
+   "area": "agricultura",
+   "ambito": "cantabria",
+   "fuente": "boletinbien.com",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVXMyU3ZxYTFBaDgtSUtzanZXQVNMV0hPZjk1OFdFaWowUklhcFp4RmRDWXFpcmJnUXVuTzRLemFCY2FWUDFiTmNWY0oxNW5XSmZSX0diQzdfVGNXR3N0MjdWaTZGdFRra2dFbS1OSC03WWwyZmZOenNudjdnWXRDNjBidGlGTThjcjdzYll2bkpJRTVYemk0ekxjd1JOeS1iRkx4SmNHQjlrQzRLS3dZa2psaDlOd3NsejJEN1VB?oc=5",
    "imagen": null
   },
   {
@@ -1836,6 +2056,17 @@
    "ambito": "cantabria",
    "fuente": "La Nueva España",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdm5menoyR1FUZTcySzFYZTJpUWFQdGtoV1ZjSXZLaWdCRnJwWFNqaUNPZm1CcHNEWTJfaUNoMkFzXzlXZmJvNFpWeDlybGwxclJfd2wxOEF1N3BSbS1HME40Mnd5enlTN2lnRGJRRkQ3SXJjbTNaU3YyUDJqSWlhM0FIZ3RBNHg1VC1RMTR0TXLSAZYBQVVfeXFMT0pBSlVaTlk1NU9vbWJXU1pYQXV6aDRmNl9ndGZMeXFLNGhhbUJ6Q3hYTWNjT1NkWkF5LTZJdFlMV3NkbzBMWDZTN09zdHF5MEVqS1RCeW1FV25qVmtpYlh3a2V0Y1Uyb2k3bnV0bVVpV2ctdE03bVlPVUl0bzFHSUE1TEhGUEp5d2VEWlVhazl5SjFWNVpn?oc=5",
+   "imagen": null
+  },
+  {
+   "id": "0da99d9049d27820",
+   "titulo": "Muere piloto español que denunció impedimentos para cargar agua durante incendios en Yumbel",
+   "resumen": "",
+   "fecha": "2026-12-23T15:32:59+00:00",
+   "area": "forestal",
+   "ambito": "nacional",
+   "fuente": "La Tribuna",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSzZ2bDVRc0RYeXlRZ2w0YzhrbWdLQWtwNHFxdkxXWXJBY29OUTJ5cFJCZUtGVm5lSWgzUHdsbG9CMTBydjA5V0VLVHRiU1dNUldNSjhRVkFzSUlhUGZhNW54aDZqaksxdkRtSE1ZLWY5U0dLUHdtemVRbFl1ZXZ2Z090SnI5UGZrR1NpLV9jU19CaFZWYks0M2dDc0dMOXlNQ0pQTFJreHotel9ENHExUVgwbmVwaVB3dWNDLU1IRk95T3ZkWFZqV3prUmhXZmhEekc0U2pGZUl1bzFDVmttZ3ljREPSAewBQVVfeXFMT1JyWmdTV1BuVWQzd1N2c2Y0R0JreFlzX3JZMDhkRGZ2TXJqcF85Y28xaW9vaFdiREpKSnRnT3Q2eU9KMldXbk5OTWN3R0NYLWQwSFRVT2E1cVViby1iUkhFYkxuTFNPMzc0Qi1ZUjlhdU9EcXJOX1c3N2pLcTFLb3BPN3pQMUg3VE9yaHN1ZnVybVBjRFVCMGRnZXJOZ0FvY1NOdXEyNTZjVDRQLVR1aXRRa2MxdUNCZGNscTBsRVBzSzdkSl9JTFpldnpidGlaQmV1MGN3bURRWUFGVVNKTmJRby0yNGMzSnlKRGU?oc=5",
    "imagen": null
   },
   {
@@ -2437,10 +2668,21 @@
    "titulo": "Cantabria aprueba 919.173 euros en ayudas a 833 ganaderos de zonas con presencia de lobo",
    "resumen": "",
    "fecha": "2026-12-23T08:54:44+00:00",
-   "area": "ganaderia",
+   "area": "forestal",
    "ambito": "cantabria",
    "fuente": "Demócrata",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeThHY2liNEFnOXlydEYyTlFfQjU1bXo3SGtaeF9ZNFRoaDdHMW9vRm9VOEZzSHY3VWtjY0JPVUVZTTgwYXY3SjJwU1g2a2RTR3JKWHg0SmNLdlNQWjhuYVlqNW15T2NyZWZfandXM2lQdm5vTkxvVXVzcDV0WFpQMUoybnVTY3hOdjdYcWFDamM2ZDdubXF3dlBPTVpORjZ5RUdULWRWckpiVEdjbUNZb2I5OHpOQllpX3VUSVNUYXJZNTJWNmkxN3k2SW9NUF9Xb2xzOE9n0gHbAUFVX3lxTE44dzVfa0tVMXUtdmcyRm9wd2RuRUdhYWVvWE9Db1ZLNWh3Rl9yV0RYdmdzaURGOWhRZ2ZhRXJHcmNhOG9IeW9sMXR1NjNqajBDSFUwQnlLcXlKVjQwZ2hpNVRLeWFmQVJJQXZEcTVWNmc4V3gtZ2tCbHNkcngzb0poVlBzUFZCTVk0dzlQNXZNTnlYTnNvWUhmaVNJU2VvcG9jdllUQjZDRDE1ZWNQTkJhdUtRUDNQR3hPcTJmTUJMcGZuMV85cnRWUFRSd1lrb2V0NmJ3RklJaWlEWQ?oc=5",
+   "imagen": null
+  },
+  {
+   "id": "a171f1cf480f35d8",
+   "titulo": "Los regalos de Navidad 'envenenados' del Parlamento Europeo contra la PAC: un 10% del desarrollo rural a medidas no agrícolas y mantener el gasto de la biodiversidad",
+   "resumen": "",
+   "fecha": "2026-12-23T08:53:51+00:00",
+   "area": "agricultura",
+   "ambito": "nacional",
+   "fuente": "Agroinformacion",
+   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNQ1VTb3BNRXQ2OG45Y1BNTGU2cVlVYjBKUVJuYmFzSVNUUEJIU0MzUmNYU01nLXk1Xzl1UXA2dTVQeVBKYmVQTW9tazl5RVJ2elpSSmFnUG9DcnJiUEhVM0dkdmpPT3NIVm11THVQV0tFcXpRVGxEYlY1V1ZJenkya2t5emFHdXd0RHFQSndkQl9DUzdzR3JYVG1LWEhoVl9tTXhjeWh5R3Zmb2w4UHFiZzN1UnFEcEVuNmpzOWtvNkNFbFNNZDRFOXhrbjFPNTRYWFpVV0pDYzdJZnlUTFdTNkk5bXMyc0lNTkt3M0JLb1Fwdk9hQS1jdjdMRDhMYXlNdFpOR1oySnd3OHNWTThpbUprQTVWVjJQ?oc=5",
    "imagen": null
   },
   {
@@ -2463,248 +2705,6 @@
    "ambito": "cantabria",
    "fuente": "Europa Press",
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQN1QzcUV4MHFDMm1FMHRzOHlRWm1yZ0F5MU5GQmxQeHNENHhlcC1zaGRJd2F6MjdtbV8zejFfc3FHT1ZYN3dRRWdCbGZqYmQ4NEg5TjhvNVFWSEFzVVZhcmFSVXVMdUVSbVNvbXE3a2NZcDJqeWNsLWw5OU9MamFmTENqMDRUUms1WXE5bUdHMzlNTWUzck01RWxfRTlhUzlPTFBRa1JoNlpJWXplSzdZaGZGeEZpRjJKcGxrT2VKNlNLZFhVZ05XVk1wVTRfb0p4WEhlWXlyNkxNYmJ3?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "9684780cdad0326c",
-   "titulo": "El Gobierno destina casi un millón de euros a 833 ganaderos de zonas con presencia del lobo",
-   "resumen": "",
-   "fecha": "2026-12-23T08:53:03+00:00",
-   "area": "forestal",
-   "ambito": "cantabria",
-   "fuente": "Europa Press",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQN1QzcUV4MHFDMm1FMHRzOHlRWm1yZ0F5MU5GQmxQeHNENHhlcC1zaGRJd2F6MjdtbV8zejFfc3FHT1ZYN3dRRWdCbGZqYmQ4NEg5TjhvNVFWSEFzVVZhcmFSVXVMdUVSbVNvbXE3a2NZcDJqeWNsLWw5OU9MamFmTENqMDRUUms1WXE5bUdHMzlNTWUzck01RWxfRTlhUzlPTFBRa1JoNlpJWXplSzdZaGZGeEZpRjJKcGxrT2VKNlNLZFhVZ05XVk1wVTRfb0p4WEhlWXlyNkxNYmJ3?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "b6d48105fb416494",
-   "titulo": "Asaja Toledo reclama a la Junta medidas extraordinarias por las pérdidas de las enfermedades víricas en vacuno de carne",
-   "resumen": "",
-   "fecha": "2026-12-23T08:44:56+00:00",
-   "area": "ganaderia",
-   "ambito": "cantabria",
-   "fuente": "Europa Press",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPeFhZdUFFSmUtb0g4eXc5UG5oNlFqTzBzd2w0UjNGVEhrellpT0F6dU96QjRRa2RqbFRRRFlUWmJrTW1PTUFRVmpUWGhNVjRReFp1UHRQUU9aNGc2T0F3SGFqNGtDVGRtSTNqRmxIWXZXQ0lRbXNnSmtraWxNWDVKd2dTaGlMemotQnIwdHloR3E0bmk0bzRDNXR6QmV6eWpGTGEtTDdoN3lDSm4xemlXRFV1a0hTM3FueFh6N1V4Y0pPaVlTMUd4eVZmaGw1VGhtSTRBX1NXZkNFZkZpVUUtd1FNbENFcUlzYlNKMEE5QkRzRVhtODduTEJR?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "a171f1cf480f35d8",
-   "titulo": "Los regalos de Navidad ‘envenenados’ del Parlamento Europeo contra la PAC: un 10% del desarrollo rural a medidas no agrícolas y mantener el gasto de la biodiversidad",
-   "resumen": "Las organizaciones Farm Europe y Eat Europe, de las que forma parte ASAJA, denuncian que, en los últimos días antes de las vacaciones de Navidad, tres comisiones del Parlamento Europeo votaron a favor de enviar «regalos de Navidad envenenados», adoptando…",
-   "fecha": "2026-12-23T08:44:04+00:00",
-   "area": "agricultura",
-   "ambito": "nacional",
-   "fuente": "Agroinformación",
-   "url": "https://agroinformacion.com/los-regalos-de-navidad-envenenado-del-parlamento-europeo-contra-la-pac-un-10-del-desarrollo-rural-a-medidas-no-agricolas-y-mantener-el-gasto-de-la-biodiversidad/",
-   "imagen": null
-  },
-  {
-   "id": "f7244c86d2ad4c08",
-   "titulo": "La Unión Europea vigila la nueva ley agrícola de EE.UU. por su posible impacto en las indicaciones geográficas",
-   "resumen": "La Comisión Europea ha asegurado que examina \"muy de cerca\" las disposiciones de la nueva ley agrícola de Estados Unidos y su posible impacto sobre la protección de las indicaciones geográficas europeas en terceros países.",
-   "fecha": "2026-12-23T08:31:26+00:00",
-   "area": "agricultura",
-   "ambito": "nacional",
-   "fuente": "EFEAgro",
-   "url": "https://efeagro.com/ley-agricola-eeuu-union-europea/",
-   "imagen": null
-  },
-  {
-   "id": "aab9ed5748980350",
-   "titulo": "Aprobada el fin de la vacunación por la Dermatosis Nodular Contagiosa mientras la lengua azul continúa extendiéndose por toda España",
-   "resumen": "",
-   "fecha": "2026-12-23T08:28:51+00:00",
-   "area": "ganaderia",
-   "ambito": "nacional",
-   "fuente": "Agroinformacion",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQ0N4QXU0TGdZYmlnVTlLUkVjcmNLSmlybnNTVUtfcG5zcGJpOU96bDhfV01NRXNkQzQ3NmlidGF3LXVSaW5NaXBwUFV6RXF5eEZzSFE4TWdTRWZPSjlDTFg2eHhQVGZzSm12a3pxS05XTk8zdklCbEdLTGF4SVpLVGczV1dLcEpmYndWbm92b0NNQVduZlNyQV84eGpTa3lvcmpLTklxSDBNUV8wUnQ1WVh3Rl9hQXc4d3l1ZnB1NGROeHozSkdQUnJDd0pXaHAyeGVnaGFPUFAxcTM3Y0E?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "2c6cbacfa615532b",
-   "titulo": "¿En qué punto está la reforma de la PAC? Balance de 2026 y resultados finales de la encuesta ThinkPAC",
-   "resumen": "",
-   "fecha": "2026-12-23T08:27:55+00:00",
-   "area": "agricultura",
-   "ambito": "nacional",
-   "fuente": "Plataforma Tierra",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNa0tQNTF2cjc2MDNDTDgwek85OWQ2R1FicDlHQURNNHh6VTZZRUd6UEp0c29UUERHV1NmckZkV28tZFppUTFVZEpuRzlZWVJyb1IxTWZWZU1EWW9pcWNRWnR6WlJRZ09jWkJzWExOcnByMTljYjNTQkg5TmUtejAyNXZTLTdiZ19KdTBxTlhZOXBJR3RpUUgwSjBaYlNqa2EtZEpfNmozaXRERmdsX2w4UnJNSjJ2cVlIYWY3Sy1GTVZZWkpwNXc?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "e67fd849ab2a1967",
-   "titulo": "Aragón creará 50 plazas de agentes de protección de la",
-   "resumen": "",
-   "fecha": "2026-12-23T08:20:28+00:00",
-   "area": "forestal",
-   "ambito": "nacional",
-   "fuente": "ECOticias.com",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON190UUJhWHd2eTgyeTJVQi1mVGFOOFljWUVqc2tGZHE2cU00akVWYU5oWGtBTXZ5SXBIc0NuaVM5OWtCNWhScUdEdU9TSy10NnNCOVlvVDV3Um4waGdoS1MtVDc4eFUxY1JtYmNvam1QNlFmZ1YyNGFwN3NBZ21uVXBER3VDZ2JNczQ2b1Jmd0lhZFRmMXFKcTY2aEpyaTg?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "68b6206276dda3b8",
-   "titulo": "La economía del sector agrario crece un 1,4 % y lidera la subida del PIB en el tercer trimestre",
-   "resumen": "El Producto Interior Bruto (PIB) del sector primario creció un 1,4 % en el tercer trimestre de 2026 en comparación con el segundo. Es la actividad con más alza en este periodo, según el Instituto Nacional de Estadística (INE) .",
-   "fecha": "2026-12-23T08:18:30+00:00",
-   "area": "agricultura",
-   "ambito": "nacional",
-   "fuente": "EFEAgro",
-   "url": "https://efeagro.com/sector-agrario-pib-economia/",
-   "imagen": null
-  },
-  {
-   "id": "73d0348b90200e6b",
-   "titulo": "ASAJA estima pérdidas de más de 300 millones en el campo de Castilla y León en 2026",
-   "resumen": "",
-   "fecha": "2026-12-23T08:16:18+00:00",
-   "area": "agricultura",
-   "ambito": "nacional",
-   "fuente": "Interempresas Media",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ON3hIeXFKaHltWVU4VmFMZ2Q1SUlsYllLRVFORlVaeUtjdnE3Qk41RjlPWVFZanVWUDhGNWtYOWZIQW54Z2p0TEFJdzdCUQ?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "faea27cd7d1ddc08",
-   "titulo": "La 14ª edición de Free From Functional Food regresa a Barcelona en junio de 2027 con una oferta de exposición ampliada",
-   "resumen": "",
-   "fecha": "2026-12-23T08:00:00+00:00",
-   "area": "alimentarias",
-   "ambito": "nacional",
-   "fuente": "TecnoAlimen",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOLWppbFAwOEo2aUpiSGlQWG1wbVdzcF9INi1WMElNUDFqR3Z5RWxvaFZEWDJOY1pSV3d0Y3g1bEhFblhHN3BtVmhjOFN0YksyTDhISGZmbTk5dVRoRS1LNUwtb2JFRXcxVEI5LUxrZzhQU2tSV3hXWDA1MnZuSE5RajM3WFF3eVBMcTd2S0pxbTBjXzNyQnJ3VGExU0dwR1hHSWNnV3lTU1JVeGxMMXk0M2pSTnJqeUZXNnNKbUVPSUp1aDlZQXNMWldCNUVVQWloakJwWW9B?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "67e96e0836f421f8",
-   "titulo": "Cantabria incorpora un segundo helicóptero para reforzar la respuesta ante emergencias, incendios forestales e inundaciones",
-   "resumen": "",
-   "fecha": "2026-12-23T08:00:00+00:00",
-   "area": "forestal",
-   "ambito": "cantabria",
-   "fuente": "112 Cantabria",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbDRvZjdqa3hnWThIV01Cd2E3RERWQVNqR3N1SnFVM3c2TGNZS1BkOGZveWJxR3AtcUtMRlhiMXJrZ0RaQkhKYlpCTVlCcWdxYi1wVWl0U3hUazZacXBGZ1dtdnlOdGRnRVVxc0laLTZqNV83ZHJ6VnJmZjhFUnE0dXQ0eTQ3bE02QnZBYThESVNvUDNTVFpkOVNIN1hGUXRkdHBJRHR3VXFIVnBPQldCWldJSkVCV0hvcWlKQk56R2RqNHJzNlZOdmdRVk1DaU44MXdWSkhZaExndUdFaXZiS0Vra2c0OXdpbmtrOTJn?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "ec37abafb07b21df",
-   "titulo": "No hay incendios forestales activos en Cantabria y los efectivos realizan labores preventivas y de extinción en León y Palencia",
-   "resumen": "",
-   "fecha": "2026-12-23T08:00:00+00:00",
-   "area": "forestal",
-   "ambito": "cantabria",
-   "fuente": "112 Cantabria",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPOFhWVXNPUUEtcVZRRy1jb29kbENDb1JZSzlGMUhpbk1KZENzV0NXZzRkVHJOQk1PYmhJVU5oTzRBSGl3QmNiMzg2QVFRMGFSRVhkMHp6Z0lwQXBMWGJQLVR4alZyZmJfdjRSbmVWUXVZdmpTNGNLY29fVWppNW1GYUFSMHlkenIzV0E5YUlyNjhNenpQOFZ4Z2NIUGNIS013ZUY5Y1A2VFVhNzIyaXRtUEw1eENaZnl5TDdfd1I4ZlJhRFVWVlRxTXJJYkN3TGhzVnA5cG9JS3V4VFVLaUtQWWVhdnV3bk90RnA4TUgtWDktRTg?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "6eaca11ec5ad6fc4",
-   "titulo": "La CHG abre la consulta pública de los nuevos planes hidrológicos del Guadalquivir, Ceuta y Melilla para el periodo 2028-2033",
-   "resumen": "La Confederación Hidrográfica del Guadalquivir (CHG), organismo adscrito al Ministerio para la Transición Ecológica y Reto Demográfico somete a consulta pública los proyectos de planes hidrológicos de cuarto ciclo (2028-2033) correspondientes a las…",
-   "fecha": "2026-12-23T07:55:07+00:00",
-   "area": "agricultura",
-   "ambito": "nacional",
-   "fuente": "Agroinformación",
-   "url": "https://agroinformacion.com/la-chg-abre-la-consulta-publica-de-los-nuevos-planes-hidrologicos-del-guadalquivir-ceuta-y-melilla-para-el-periodo-2028-2033/",
-   "imagen": null
-  },
-  {
-   "id": "bdef29abe784ade3",
-   "titulo": "La tramontana y la baja humedad de los combustibles elevan el riesgo de propagación de incendios forestales en el Alt Empordà y el Rosellón",
-   "resumen": "",
-   "fecha": "2026-12-23T07:47:54+00:00",
-   "area": "forestal",
-   "ambito": "nacional",
-   "fuente": "Howl.link",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1wMGY2U01yZ0xFWFczRnI4d01ITjRmRnVYRDFhb0xlUGVYMlJ2Wk5rS25QMWhBTUNGM2w4?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "c5e3641e04d29f09",
-   "titulo": "El MAPA anuncia el cese de vacunación por dermatosis nodular contagiosa tras estabilizarse la situación",
-   "resumen": "",
-   "fecha": "2026-12-23T07:26:28+00:00",
-   "area": "ganaderia",
-   "ambito": "nacional",
-   "fuente": "Revista Frisona Española",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTW5sUEVReFFLNlBtdjlIazNJbXctTDVWREpRYU02QjNjRTlKN2diNVB4VWg2VTc2aE4tQ1d3clVQRTBZcF9HTXphZlJpYVl2d2VBcEdSNENKM2xDbV9TdFZSRTRCSHBxcU10TnNsbXYxRjFGSWNDeEhaeGx3ZlMyYnYzOUFhbEp2eGxhZjc0QkM5WjBEQV9SS1hlZlZKeWhhTkhDV3Eyc3JwYWJBMUk0bDFLOHpkd092cnJ3c2JGUWVxMkhSRmlhd1plbHNRZ1pYVFFadFBRanNyZw?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "e5f9520861530d96",
-   "titulo": "Ayudas por presencia de lobo en Cantabria: 833 beneficiarios",
-   "resumen": "",
-   "fecha": "2026-12-23T07:16:07+00:00",
-   "area": "forestal",
-   "ambito": "cantabria",
-   "fuente": "boletinbien.com",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMk1ETFNOTlh6Wm9zejBGU1U1LVpRcGpUdmFqTUVxeFBHLTBfa2dUUkh4NXZtckZzamFodVRpN3loRjJOS1VxWnkzeGVGWVZUOUp3TkJ2dlZULWdvcUJsSjVyT0hUcnR2NE1Gajl4WFZYTUxYdnptME1Cek5HNWdKMVpYakd2UXVlaTlGaDFkcU9fUXRVZ01oN2hYV0N2S1RTd2UxRHB4dUNYWEdOdHRkY2I0RXU?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "fb6e7f634f955394",
-   "titulo": "La Diputación amplía sus medios para prevenir y extinguir incendios forestales",
-   "resumen": "",
-   "fecha": "2026-12-23T06:37:49+00:00",
-   "area": "forestal",
-   "ambito": "nacional",
-   "fuente": "El Norte de Castilla",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWXhBOVVocEd1SEpRVWN4SzhfcGljYnRKXzNVN0dzcmFXa2RHZms0ZFVlazdCcU01Z0IxbWFSTFlGM0MxUTlQQzlkdkMyc1NwSXdlRDc3RUJndnJ0dVlQcmRTVmk2ZDB0RFJIV19aemZQWDdsR2RLOGg4NWYxREN4OFpkb3pheW4xXzNHWFlpYmxZUEtsbGlqY09BOUIteUxsM3gwZG44bFZXWWtDTHExTFExQ0tRRUZ6NWVzXzJmY0preEZKbXln0gHMAUFVX3lxTFAzOVV3RVBkSjQ1RzZVNnpNSTBBUzRkYUFwaS1ocWJaNWM5bnUyTGg0QjNpNkFsOHNwUlBQMTNpV2pGU2VudHc3a0M1TXRFb3RhM01Hd2Z0MHZLalZmcFYzQkc4UFI0dmpvOThtdWJHSFA0VEtVeWNQS2xNc0lYMnpZcFVheW9FMGpPRmx6WGVoVDNfUmJkVHJ3algwcXg0a05xWVpEUWNtNTZTQ3FoUlJ3MElfa1pQNkRya1NJWDJnR0hFT1FKUElTVWhCZw?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "bada07d18cdb596d",
-   "titulo": "Gonzalo Anguita: “Falta aún conocimiento de cómo funciona el ecosistema forestal”",
-   "resumen": "",
-   "fecha": "2026-12-23T06:30:21+00:00",
-   "area": "forestal",
-   "ambito": "nacional",
-   "fuente": "EL ASOMBRARIO & Co.",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQT2ZNc1AyWEUxZ1k0MTYzRmJ3T0psNkJLMzYzOFhib0RiSkRqVzRRTlQ3ajFlNm5RN0Z0cGpMS3RKU0hKQ1M2bVE0cXZzdmxrTV92Z1lzbFVqNmdhTXRfZFR1Q0wyd202Ym1SeDZDMDVfNG92Q1pGOHFPWEhQWVlHVG5DeFN2OU45X3FGNUFlaVlneUUtRVU4U3Z2akQ?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "cf7a3129ad71cf24",
-   "titulo": "La agricultura soriana escribe también su carta a los Reyes Magos",
-   "resumen": "",
-   "fecha": "2026-12-23T06:16:33+00:00",
-   "area": "agricultura",
-   "ambito": "nacional",
-   "fuente": "El Día de Soria",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYldiNmZ4OE83MEZhZzlFekVXcEp2R0NwalhWb1FhNzRtRHRWaHdEcFpoYVRkYVpURktmbHpIUmF4Y1VTMGttWmRvOG93VmtGRzhraVUtSE4xclkyNWhiNDh0a1lHUzZvY3Z5V1J2UURnUG5VMkVETFhvblRXUmZJbjVnZ2VXNGxBdUZrYUoxQW9pSEQwNF9mbmJiaU53STYxbWlncUM4dTVxR0lPYVJDc0VQX0tobW1WTHhWelctSTJXcTFyN25oc1ZGRjUtbFlTaGR5TW53?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "99974fffeb0b0d54",
-   "titulo": "Lengua azul: 2 nuevos focos y 3 serotipos en España",
-   "resumen": "",
-   "fecha": "2026-12-23T06:00:39+00:00",
-   "area": "ganaderia",
-   "ambito": "nacional",
-   "fuente": "Agronews Castilla y León",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRzNtNXNvZ2otNllXSzdQakwxTHJ6NjFJd0VQSDg3cXVhLV94VUNUd2lRZGo0Nkh2YUpXTmo4cTI0NG5wUmVVQ05Ca0hFWlVVQ1RzQ1JBM0k0cnk0SHFNNzhmbjVyWmlDX2VCTFRWSTlodEVKeHVWYXlyUVhRQVVneEJpNHNBV0ZTd3NQTA?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "e35875273f2bfbb4",
-   "titulo": "La temporada 2027 ya tiene calendario y llega con nuevo formato",
-   "resumen": "",
-   "fecha": "2026-12-23T05:36:43+00:00",
-   "area": "ecuestre",
-   "ambito": "nacional",
-   "fuente": "OcioCaballo",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQY0w2dnpLRWNpMDUwaUR3ODhzZWs5a2g0YnNFMFJWS3ZoWmltc1l2OTJmbmhkWkVqWTd4ZklyN0lSRkxmb3JNN043bm9DRFp5UUFSdGhiaFpuT0ZuejExNTJ0bkVXMEdaTk56a2ZHZkhWMEI2VDVlc25BZTQ0cHJKbk00S2pQQTFxekg5MHI2UmJGdWFuVExrREt0VFZnOXNUR0E?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "af1e1c25604d668b",
-   "titulo": "Burgos reparte 400.000 euros en ayudas al comercio rural",
-   "resumen": "",
-   "fecha": "2026-12-23T05:18:11+00:00",
-   "area": "quimica",
-   "ambito": "cantabria",
-   "fuente": "boletinbien.com",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOURvbTF0YkxzRlRNcHl4Y2hDZEtIYzdDUzM5SmNRTGpWYlBwc3hsRkRtLVAzbGtGOWJNbXl4cHZIQXRCWGNBRDFGMGt1Mkp1SDltcGhmSzVrWUh4bG0yMFBkcVZ2QVhiZ1A4TlNpU3ZKQkZpS2t1b3BhakU3OC1ZSG5xMElLTWhwbERZb0JrcmVqNFpSRUE?oc=5",
    "imagen": null
   },
   {
