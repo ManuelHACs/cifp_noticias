@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T23:34:44+00:00",
+ "actualizado": "2026-12-31T13:05:54+00:00",
  "areas": {
   "agricultura": "Agricultura y agroecología",
   "ganaderia": "Ganadería y sanidad animal",
@@ -12,6 +12,28 @@
   "centro": "El centro y la FP"
  },
  "noticias": [
+  {
+   "id": "2028d7163148fdb4",
+   "titulo": "La cadena alimentaria, tensionada por los costes, se esforzó en 2026 por contener precios",
+   "resumen": "A continuación, un resumen de lo que ha sido el año para los distintos sectores.",
+   "fecha": "2026-12-31T09:30:51+00:00",
+   "area": "alimentarias",
+   "ambito": "nacional",
+   "fuente": "EFEAgro",
+   "url": "https://efeagro.com/resumen-cadena-alimentaria-2026/",
+   "imagen": null
+  },
+  {
+   "id": "88f9ddb98bab2246",
+   "titulo": "Repetición en todas las cotizaciones de la lonja de León para cerrar un año marcado por conflictos que condicionaron los mercados cerealistas",
+   "resumen": "La lonja de León cerró con una repetición en todas cotizaciones, similar a la semana pasada, para cerrar un año marcado por los conflictos geopoliticos que han condicionado los mercados de cereales. La guerra entre EE. UU e Irán disparó los costes de…",
+   "fecha": "2026-12-31T06:32:44+00:00",
+   "area": "agricultura",
+   "ambito": "nacional",
+   "fuente": "Agroinformación",
+   "url": "https://agroinformacion.com/repeticion-en-todas-las-cotizaciones-de-la-lonja-de-leon-para-cerrar-un-ano-marcado-por-conflictos-que-condicionaron-los-mercados-cerealistas/",
+   "imagen": null
+  },
   {
    "id": "2025e21a5203bdaf",
    "titulo": "Dermatosis nodular en Aragón: la UE rebaja a nivel I las restricciones y flexibiliza el movimiento del ganado bovino",
@@ -2683,28 +2705,6 @@
    "ambito": "nacional",
    "fuente": "Maquinac",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPN3k1ajl2NWRMYzVmNTgxbkExMTVoVkZWUV9VNWpDUzR2UnZUbmF5MldsQkx4MGhzLU5zUTFtVFlId2JHSWg4Mk80REREV3pwWHNENnlBZk10bGZDUzlDWXFuM0hqREpSX1o1TkpmeGZvanNYOTZtQnFycDBSalBCZ3FTNmNLYmdkUVRpUUY3SXliZw?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "892f4ace63ca0f66",
-   "titulo": "Andorra destina 35.000 euros a proyectos de investigación que responden a los retos del país",
-   "resumen": "",
-   "fecha": "2026-12-28T17:08:59+00:00",
-   "area": "quimica",
-   "ambito": "cantabria",
-   "fuente": "Europa Press",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPenBHb2lfaWdqeEcxLUk0U3NDZnNGZmNiUEt0b2JQVkZYRVpWQU9RWWxja2RVVmg3RjRfN3dqMWE4SU1meTN2UTlCbjlHdkZtQjF0dXZJRklqd3Y0eEI0NmhjdGM0MzJXODBBV0k3QzBqWVVzSmNXVGJIMEVXTF9ndmNTUkx4UXoxTFBpb0NSaG5MRjJsbHM3ZWNDOThfeWItTkJub1VFT1VIZDZ1RVhudzBWdzhldFQ4YnF4MXM1TFQyYWEyQk80dll0UzFvWDNkelJnaURPN2NpYVRqcTk1emQyajRSQQ?oc=5",
-   "imagen": null
-  },
-  {
-   "id": "abc36974c001027b",
-   "titulo": "Pepe Cano, «el sector del aceite de oliva tiene que unirse y hacer una gran promoción mundial para defender nuestro producto»",
-   "resumen": "",
-   "fecha": "2026-12-28T16:54:25+00:00",
-   "area": "agricultura",
-   "ambito": "nacional",
-   "fuente": "https://cancionero.es/",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUXlkaXlmSERhb1BNNW9ZZDY5VkpzaTJDWld0MVh5U1FablBhYUUyUy1kYXZPMTR3aDBkQkh0YXZZWlAzME5CUmRSUW92T3J5VnlUdjFoVlFfU2NrZzNMWV9IbTlWSElaWGF6dEVrZk1DTFE4YzFNeGZObnN3Si1sdDRtZ25hTEd2Y0M1MTM0S2l2SVJyTUo2cG9SSHhuQy1JU3JNSUROU3pJRVMzT1RETWMteFRBVUprdmlLb2syQm94OG03Z1hWeGdmLTJPM1ktc3ZVc3ZETnRaZldOQkE?oc=5",
    "imagen": null
   },
   {
